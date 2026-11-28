@@ -550,14 +550,14 @@ msgstr "Maksutapa ei ole käytettävissä POS-maksussa."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Tilausta ei löytynyt."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Valitettavasti sinulla ei ole oikeutta muokata tätä tilausta."
 
@@ -823,11 +823,11 @@ msgid ""
 msgstr ""
 "Star CloudPRNT -tulostimet edellyttävät tilaukseen perustuvia mallipohjaisia tulostustöitä tai raakadataa."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Releen vahvistusta ei odoteta."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Sinulla ei ole oikeutta hallita tulostustöitä."
 
@@ -1154,15 +1154,19 @@ msgstr "Virheellinen _woocommerce_pos_uuid-meta-arvo."
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "Kokoelmaa ”%1$s” ei tarjota tämän reitin kautta. Tuetut: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Et voi tarkastella kuponkityyppejä."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Et voi hallinnoida tilausten maksuja."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Maksun on oltava objekti."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1170,15 +1174,15 @@ msgstr "Maksun on oltava objekti."
 msgid "Payment method not found."
 msgstr "Maksutapaa ei löytynyt."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Arvojen on oltava objekti ja yrityksen tunnisteen UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "Yrityksen tunnisteen on vastattava peruutettavaa lähetettyä yritystä."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Virheelliset maksutoiminnon parametrit."
 
@@ -1469,16 +1473,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Asiakkaan odotustilan tyhjentäminen"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Tätä komennon tunnusta on jo käytetty eri pyynnössä."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Tämä yritys peruutettiin tai korvattiin kassalla."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "Tilaus on muuttunut komennon luomisen jälkeen; lue se uudelleen."
 
@@ -1829,6 +1833,10 @@ msgid ""
 msgstr ""
 "WCPOS-maksu %1$s: summan %2$s katevaraus vanheni sen jälkeen, kun tilaus merkittiin maksetuksi, eikä sitä koskaan veloitettu — vaatii huomiota."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr "Kauppa hylkäsi tämän maksun. Tarkista tilaus ja yritä uudelleen."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Odottavaa maksuvahvistusta ei voitu tallentaa."
@@ -1930,25 +1938,25 @@ msgstr "Sulkemisen numero on liian kaukana kassan järjestysnumeron edellä."
 msgid "The closure number precedes the register sequence."
 msgstr "Sulkemisen numero edeltää kassan järjestysnumeroa."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print on poistettu käytöstä tällä sivustolla."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print edellyttää, että sivustosi käyttää HTTPS-yhteyttä. Aseta sivuston osoitteeksi (URL) kohdassa Asetukset > Yleinen https://-alkuinen osoite ja yritä uudelleen."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Välityksen vahvistustunnusta ei voitu luoda."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Releen rekisteröinti epäonnistui."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Releen rekisteröinti palautti virheelliset valtuustiedot."
 

@@ -550,14 +550,14 @@ msgstr "درگاه پرداخت برای تسویه POS در دسترس نیست
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "سفارش پیدا نشد."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "متأسفیم، اجازه ویرایش این سفارش را ندارید."
 
@@ -822,11 +822,11 @@ msgid ""
 msgstr ""
 "پرینترهای Star CloudPRNT به کارهای قالبی مبتنی بر سفارش یا payload خام نیاز دارند."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "هیچ تأیید رله ای در انتظار نیست."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "متأسفانه، شما نمی‌توانید وظایف چاپ را مدیریت کنید."
 
@@ -1151,15 +1151,19 @@ msgstr "مقدار متادیتای _woocommerce_pos_uuid نامعتبر است.
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "مجموعه «%1$s» از این مسیر ارائه نمی‌شود. موارد پشتیبانی‌شده: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "متأسفیم، نمی‌توانید انواع کوپن را ببینید."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "متأسفیم، اجازه مدیریت پرداخت‌های سفارش را ندارید."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "پرداخت باید یک شیء باشد."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1167,16 +1171,16 @@ msgstr "پرداخت باید یک شیء باشد."
 msgid "Payment method not found."
 msgstr "روش پرداخت پیدا نشد."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "مقادیر باید یک شیء و شناسهٔ تلاش یک UUID باشد."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr ""
 "شناسهٔ تلاش باید مربوط به تلاش ارسال‌شده‌ای باشد که می‌خواهید لغو کنید."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "پارامترهای عملیات پرداخت نامعتبر است."
 
@@ -1467,16 +1471,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "پاک کردن وضعیت انتظار برای مشتری"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "این شناسهٔ فرمان قبلاً با درخواست دیگری استفاده شده است."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "این تلاش در صندوق لغو شد یا جایگزین شد."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "سفارش از زمان ساخت این فرمان تغییر کرده است؛ دوباره آن را بخوانید."
 
@@ -1827,6 +1831,11 @@ msgid ""
 msgstr ""
 "پرداخت WCPOS %1$s: مجوز %2$s پس از علامت‌گذاری سفارش به‌عنوان پرداخت‌شده منقضی شد و هرگز دریافت نشد — نیازمند رسیدگی است."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"فروشگاه این پرداخت را نپذیرفت. سفارش را بررسی کنید و دوباره تلاش کنید."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "ذخیره تأیید پرداخت در انتظار ممکن نشد."
@@ -1928,25 +1937,25 @@ msgstr "شمارهٔ بستن صندوق از توالی صندوق بسیار �
 msgid "The closure number precedes the register sequence."
 msgstr "شماره بستن صندوق از توالی صندوق عقب‌تر است."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print در این سایت غیرفعال است."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print به استفاده سایت شما از HTTPS نیاز دارد. نشانی سایت (URL) را در تنظیمات > عمومی به نشانی https:// تغییر دهید و دوباره تلاش کنید."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "رمز تأیید رله ایجاد نشد."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "ثبت رله انجام نشد."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "ثبت رله اعتبار نامعتبر را برگرداند."
 

@@ -554,14 +554,14 @@ msgstr "La passerelle de paiement n’est pas disponible pour le paiement POS."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Commande introuvable."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Désolé, vous n’avez pas l’autorisation de modifier cette commande."
 
@@ -830,11 +830,11 @@ msgid ""
 msgstr ""
 "Les imprimantes Star CloudPRNT nécessitent des tâches de modèle basées sur les commandes ou une charge utile brute."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Aucune vérification de relais n'est en attente."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Désolé, vous ne pouvez pas gérer les tâches d’impression."
 
@@ -1160,15 +1160,19 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "La collection « %1$s » n’est pas prise en charge par cette route. Collections prises en charge : %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Désolé, vous ne pouvez pas afficher les types de codes promo."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Désolé, vous ne pouvez pas gérer les paiements des commandes."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Le paiement doit être un objet."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1176,15 +1180,15 @@ msgstr "Le paiement doit être un objet."
 msgid "Payment method not found."
 msgstr "Mode de paiement introuvable."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Les valeurs doivent être un objet et l’ID de tentative, un UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "L’ID de tentative doit désigner la tentative envoyée à annuler."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Paramètres d’opération de paiement invalides."
 
@@ -1478,17 +1482,17 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Effacement de l’état d’attente du client"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr ""
 "Cet identifiant d’instruction a déjà été utilisé avec une autre requête."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Cette tentative a été annulée ou remplacée à la caisse."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "La commande a changé depuis la création de cette instruction ; relisez-la."
@@ -1846,6 +1850,10 @@ msgid ""
 msgstr ""
 "Paiement WCPOS %1$s : l’autorisation de %2$s a expiré après que la commande a été marquée comme payée et n’a jamais été capturée — intervention requise."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr "La boutique a refusé ce paiement. Vérifiez la commande et réessayez."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Impossible d’enregistrer la confirmation de paiement en attente."
@@ -1950,25 +1958,25 @@ msgstr ""
 msgid "The closure number precedes the register sequence."
 msgstr "Le numéro de fermeture précède la séquence de la caisse."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print est désactivé sur ce site."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print nécessite que votre site utilise HTTPS. Dans Réglages > Général, indiquez une adresse du site (URL) commençant par https://, puis réessayez."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Impossible de créer un jeton de vérification de relais."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "L'enregistrement du relais a échoué."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr ""
 "L'enregistrement relais a renvoyé des informations d'identification non valides."

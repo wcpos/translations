@@ -552,14 +552,14 @@ msgstr "O gateway de pagamento não está disponível para o checkout POS."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Encomenda não encontrada."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Lamentamos, não tem permissão para editar esta encomenda."
 
@@ -827,11 +827,11 @@ msgid ""
 msgstr ""
 "As impressoras Star CloudPRNT requerem trabalhos de modelo baseados em encomendas ou um payload bruto."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Nenhuma verificação de relé está pendente."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Desculpe, não pode gerir trabalhos de impressão."
 
@@ -1158,15 +1158,19 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "A coleção «%1$s» não é disponibilizada por esta rota. Suportadas: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Não pode ver os tipos de cupão."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Não tem autorização para gerir pagamentos de pedidos."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "O pagamento tem de ser um objeto."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1174,16 +1178,16 @@ msgstr "O pagamento tem de ser um objeto."
 msgid "Payment method not found."
 msgstr "Método de pagamento não encontrado."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr ""
 "Os valores têm de ser um objeto e o ID da tentativa tem de ser um UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "O ID da tentativa tem de identificar a tentativa enviada a cancelar."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Parâmetros de operação de pagamento inválidos."
 
@@ -1476,16 +1480,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "A limpar o estado de espera do cliente"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Este ID de comando já foi utilizado noutro pedido."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Esta tentativa foi cancelada ou substituída na caixa."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "A encomenda foi alterada desde a criação deste comando. Leia-a novamente."
@@ -1844,6 +1848,11 @@ msgid ""
 msgstr ""
 "Pagamento %1$s do WCPOS: a autorização de %2$s expirou depois de o pedido ter sido marcado como pago, sem que o pagamento tivesse sido cobrado — requer atenção."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"A loja recusou este pagamento. Verifique a encomenda e tente novamente."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Não foi possível guardar a confirmação de pagamento pendente."
@@ -1946,25 +1955,25 @@ msgstr ""
 msgid "The closure number precedes the register sequence."
 msgstr "O número de fecho é anterior à sequência da caixa."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print está desativado neste site."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "O WCPOS Cloud Print requer que o seu site utilize HTTPS. Defina o endereço do site (URL) em Definições > Geral como um endereço https:// e tente novamente."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Não foi possível criar um token de verificação de retransmissão."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "O registro do relé falhou."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "O registro de retransmissão retornou credenciais inválidas."
 

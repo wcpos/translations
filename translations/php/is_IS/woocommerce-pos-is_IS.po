@@ -551,14 +551,14 @@ msgstr "Greiðslugáttin er ekki tiltæk fyrir POS-afgreiðslu."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Pöntun fannst ekki."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Því miður hefurðu ekki heimild til að breyta þessari pöntun."
 
@@ -825,11 +825,11 @@ msgid ""
 msgstr ""
 "Star CloudPRNT-prentarar krefjast pöntunartengdra sniðmátsverka eða hrárrar gagnasendingar."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Engin gengisstaðfesting er í bið."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Því miður geturðu ekki stjórnað prentverkum."
 
@@ -1156,16 +1156,20 @@ msgstr "Ógilt gildi fyrir _woocommerce_pos_uuid í meta_data."
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "Þessi leið þjónar ekki safninu „%1$s“. Studd söfn: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Því miður geturðu ekki skoðað tegundir afsláttarmiða."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr ""
 "Því miður hefurðu ekki heimild til að hafa umsjón með greiðslum pantana."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Greiðslan verður að vera hlutur."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1173,16 +1177,16 @@ msgstr "Greiðslan verður að vera hlutur."
 msgid "Payment method not found."
 msgstr "Greiðslumátinn fannst ekki."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Gildin verða að vera hlutur og tilraunaauðkennið UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr ""
 "Tilraunaauðkennið verður að vísa til sendu tilraunarinnar sem á að hætta við."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Ógildar færibreytur greiðsluaðgerðar."
 
@@ -1474,16 +1478,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Hreinsa biðstöðu viðskiptavinar"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Þetta auðkenni skipunar hefur þegar verið notað með annarri beiðni."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Þessi tilraun var afturkölluð eða leyst af hólmi við kassann."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "Pöntunin hefur breyst síðan skipunin var búin til; lestu hana aftur."
 
@@ -1835,6 +1839,11 @@ msgid ""
 msgstr ""
 "WCPOS-greiðsla %1$s: heimildin fyrir %2$s rann út eftir að pöntunin var merkt greidd og var aldrei innheimt — þarfnast athygli."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"Verslunin hafnaði þessari greiðslu. Athugaðu pöntunina og reyndu aftur."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Ekki tókst að vista biðandi greiðslustaðfestingu."
@@ -1935,25 +1944,25 @@ msgstr "Lokunarnúmerið er of langt á undan númeraröð kassans."
 msgid "The closure number precedes the register sequence."
 msgstr "Lokunarnúmerið er á undan númeraröð kassans."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print er óvirkt á þessari síðu."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print krefst þess að vefsvæðið þitt noti HTTPS. Stilltu vefslóðina (URL) undir Stillingar > Almennt á https://-slóð og reyndu svo aftur."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Gat ekki búið til gengisstaðfestingarlykilinn."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Gengisskráning mistókst."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Relay skráning skilaði ógildum skilríkjum."
 

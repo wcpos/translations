@@ -553,14 +553,14 @@ msgstr "Платіжний шлюз недоступний для оформле
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Замовлення не знайдено."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "На жаль, у вас немає дозволу редагувати це замовлення."
 
@@ -827,11 +827,11 @@ msgid ""
 msgstr ""
 "Принтерам Star CloudPRNT потрібні завдання на основі шаблону замовлення або необроблений payload."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Перевірка реле не очікується."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Вибачте, ви не можете керувати завданнями друку."
 
@@ -1157,15 +1157,19 @@ msgstr "Недійсне значення метаданих _woocommerce_pos_uu
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "Колекція «%1$s» не обслуговується цим маршрутом. Підтримуються: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Ви не можете переглядати типи купонів."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Вибачте, ви не можете керувати платежами замовлення."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Платіж має бути об’єктом."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1173,15 +1177,15 @@ msgstr "Платіж має бути об’єктом."
 msgid "Payment method not found."
 msgstr "Спосіб оплати не знайдено."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Значення мають бути об’єктом, а ID спроби — UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "ID спроби має вказувати на надіслану спробу, яку потрібно скасувати."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Недійсні параметри операції з платежем."
 
@@ -1475,16 +1479,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Очищення стану очікування клієнта"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Цей ID команди вже використовувався в іншому запиті."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Цю спробу скасовано на касі або замінено іншою."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "Після створення цієї команди замовлення змінилося. Прочитайте його ще раз."
@@ -1838,6 +1842,11 @@ msgid ""
 msgstr ""
 "Платіж WCPOS %1$s: термін дії авторизації на суму %2$s минув після позначення замовлення як оплаченого, а кошти так і не було списано — потрібна увага."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"Магазин відхилив цей платіж. Перевірте замовлення та спробуйте ще раз."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Не вдалося зберегти очікуване підтвердження платежу."
@@ -1939,25 +1948,25 @@ msgstr "Номер закриття надто випереджає послід
 msgid "The closure number precedes the register sequence."
 msgstr "Номер закриття передує послідовності каси."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print вимкнено на цьому сайті."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "Для роботи WCPOS Cloud Print ваш сайт має використовувати HTTPS. У розділі Налаштування > Загальні вкажіть адресу сайту (URL), що починається з https://, а потім спробуйте ще раз."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Не вдалося створити маркер перевірки ретрансляції."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Помилка реєстрації реле."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Реєстрація реле повернула недійсні облікові дані."
 

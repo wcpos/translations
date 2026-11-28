@@ -552,14 +552,14 @@ msgstr "Mokėjimo būdas negalimas POS atsiskaitymui."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Užsakymas nerastas."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Atsiprašome, neturite teisės redaguoti šio užsakymo."
 
@@ -824,11 +824,11 @@ msgid ""
 msgstr ""
 "„Star CloudPRNT“ spausdintuvams reikalingos pagal užsakymą paruoštos šablono užduotys arba neapdorotas duomenų paketas."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Relės patvirtinimo nelaukiama."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Atsiprašome, šių spausdinimo užduočių valdyti negalite."
 
@@ -1155,15 +1155,19 @@ msgstr "Neteisinga _woocommerce_pos_uuid meta_data reikšmė."
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "Šis maršrutas neteikia rinkinio „%1$s“. Palaikomi: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Atsiprašome, negalite peržiūrėti kuponų tipų."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Deja, negalite tvarkyti užsakymų mokėjimų."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Mokėjimas turi būti objektas."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1171,15 +1175,15 @@ msgstr "Mokėjimas turi būti objektas."
 msgid "Payment method not found."
 msgstr "Mokėjimo būdas nerastas."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Reikšmės turi būti objektas, o bandymo ID – UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "Bandymo ID turi nurodyti išsiųstą bandymą, kurį reikia atšaukti."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Netinkami mokėjimo operacijos parametrai."
 
@@ -1471,16 +1475,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Kliento laukimo būsenos išvalymas"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Šis komandos ID jau buvo panaudotas kitai užklausai."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Šis bandymas kasoje atšauktas arba pakeistas kitu."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "Sukūrus šią komandą užsakymas pasikeitė. Įkelkite jį iš naujo."
 
@@ -1833,6 +1837,11 @@ msgid ""
 msgstr ""
 "WCPOS mokėjimo %1$s sumos %2$s autorizacijos galiojimas baigėsi po to, kai užsakymas buvo pažymėtas kaip apmokėtas, tačiau mokėjimo suma nebuvo nurašyta — reikia atkreipti dėmesį."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"Parduotuvė atmetė šį mokėjimą. Patikrinkite užsakymą ir bandykite dar kartą."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Nepavyko išsaugoti laukiančio mokėjimo patvirtinimo."
@@ -1934,25 +1943,25 @@ msgstr "Uždarymo numeris per daug lenkia kasos seką."
 msgid "The closure number precedes the register sequence."
 msgstr "Uždarymo numeris yra ankstesnis už kasos sekos numerį."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print šioje svetainėje išjungtas."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "Kad veiktų WCPOS Cloud Print, jūsų svetainė turi naudoti HTTPS. Nustatymuose > Bendrieji nustatykite svetainės adresą (URL) su https:// ir bandykite dar kartą."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Nepavyko sukurti perdavimo patvirtinimo prieigos rakto."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Relės registracija nepavyko."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Relės registracija grąžino neteisingus kredencialus."
 

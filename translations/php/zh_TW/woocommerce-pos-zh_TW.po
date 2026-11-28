@@ -541,14 +541,14 @@ msgstr "付款閘道不適用於 POS 結帳。"
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "找不到訂單。"
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "抱歉，您無權編輯此訂單。"
 
@@ -806,11 +806,11 @@ msgid ""
 "Star CloudPRNT printers require order-based template jobs or a raw payload."
 msgstr "Star CloudPRNT 印表機需要以訂單為基礎的範本列印工作或原始資料負載。"
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "沒有待處理的中繼驗證。"
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "抱歉，您無法管理列印工作。"
 
@@ -1130,15 +1130,19 @@ msgstr "無效的 _woocommerce_pos_uuid meta_data 值。"
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "此路由不提供「%1$s」集合。支援的集合：%2$s。"
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "抱歉，您無法檢視優惠券類型。"
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "抱歉，您無權管理訂單付款。"
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "付款必須是物件。"
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1146,15 +1150,15 @@ msgstr "付款必須是物件。"
 msgid "Payment method not found."
 msgstr "找不到付款方式。"
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "值必須是物件，嘗試 ID 必須是 UUID。"
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "嘗試 ID 必須是要取消的已送出嘗試。"
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "付款作業參數無效。"
 
@@ -1437,16 +1441,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "正在清除等待顧客狀態"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "此命令 ID 已用於其他請求。"
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "此嘗試已在收銀台取消或遭後續操作取代。"
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "建立此命令後，訂單已變更；請重新讀取訂單。"
 
@@ -1785,6 +1789,10 @@ msgid ""
 "WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention."
 msgstr "WCPOS 付款 %1$s：訂單標記為已付款後，%2$s 的授權已過期且從未請款 — 需要處理。"
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr "商店拒絕了這筆付款。請檢查訂單後再試一次。"
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "無法儲存待處理的付款確認。"
@@ -1883,25 +1891,25 @@ msgstr "關帳編號遠超收銀機序號。"
 msgid "The closure number precedes the register sequence."
 msgstr "交班編號早於收銀機序號。"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "此網站已停用 WCPOS Cloud Print。"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print 要求您的網站使用 HTTPS。請在「設定」>「一般」中將網站位址（URL）設為以 https:// 開頭的位址，然後再試。"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "無法建立中繼驗證令牌。"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "中繼註冊失敗。"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "中繼註冊傳回無效憑證。"
 

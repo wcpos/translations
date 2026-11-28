@@ -554,14 +554,14 @@ msgstr ""
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Comanda no trobada."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "No teniu permís per editar aquesta comanda."
 
@@ -830,11 +830,11 @@ msgid ""
 msgstr ""
 "Les impressores Star CloudPRNT requereixen tasques de plantilla basades en comandes o una càrrega útil en brut."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "No hi ha cap verificació del relay pendent."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "No tens permís per gestionar tasques d'impressió."
 
@@ -1164,15 +1164,19 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "Aquesta ruta no ofereix la col·lecció «%1$s». Col·leccions admeses: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "No podeu veure els tipus de cupó."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Ho sentim, no pots gestionar els pagaments de les comandes."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "El pagament ha de ser un objecte."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1180,17 +1184,17 @@ msgstr "El pagament ha de ser un objecte."
 msgid "Payment method not found."
 msgstr "No s'ha trobat el mètode de pagament."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr ""
 "Els valors han de ser un objecte i l’ID de l’intent ha de ser un UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr ""
 "L’ID de l’intent ha d’identificar l’intent enviat que es vol cancel·lar."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Paràmetres de l'operació de pagament no vàlids."
 
@@ -1483,16 +1487,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "S'està esborrant l'estat d'espera del client"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Aquest ID d'ordre ja s'ha fet servir amb una sol·licitud diferent."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Aquest intent s’ha cancel·lat o substituït a la caixa."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "La comanda ha canviat des que s'ha creat aquesta ordre; torneu-la a llegir."
@@ -1851,6 +1855,11 @@ msgid ""
 msgstr ""
 "Pagament %1$s de WCPOS: l'autorització de %2$s ha caducat després de marcar la comanda com a pagada i no s'ha capturat mai; cal revisar-ho."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"La botiga ha rebutjat aquest pagament. Comproveu la comanda i torneu-ho a provar."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "No s'ha pogut desar la confirmació de pagament pendent."
@@ -1954,25 +1963,25 @@ msgstr ""
 msgid "The closure number precedes the register sequence."
 msgstr "El número de tancament és anterior a la seqüència de la caixa."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "La impressió al núvol de WCPOS està desactivada en aquest lloc."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print necessita que el vostre lloc utilitzi HTTPS. Canvieu l'adreça del lloc (URL) a Configuració > General per una adreça https:// i torneu-ho a provar."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "No s'ha pogut crear un token de verificació del relay."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "El registre del relay ha fallat."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "El registre del relay ha retornat unes credencials no vàlides."
 

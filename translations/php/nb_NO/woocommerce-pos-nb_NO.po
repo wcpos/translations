@@ -552,14 +552,14 @@ msgstr "Betalingsgateway er ikke tilgjengelig for POS-utsjekking."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Ordre ble ikke funnet."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Beklager, du har ikke tillatelse til å redigere denne bestillingen."
 
@@ -825,11 +825,11 @@ msgid ""
 msgstr ""
 "Star CloudPRNT-skrivere krever bestillingsbaserte maljobber eller en rå payload."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Ingen reléverifisering venter."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Beklager, du kan ikke administrere utskriftsjobber."
 
@@ -1156,15 +1156,19 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "Samlingen «%1$s» leveres ikke av denne ruten. Støttede samlinger: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Du kan dessverre ikke vise kupongtyper."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Beklager, du kan ikke administrere ordrebetalinger."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Betalingen må være et objekt."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1172,15 +1176,15 @@ msgstr "Betalingen må være et objekt."
 msgid "Payment method not found."
 msgstr "Betalingsmetode ikke funnet."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Verdiene må være et objekt, og forsøks-ID-en må være en UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "Forsøks-ID-en må angi det sendte forsøket som skal avbrytes."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Ugyldige parametere for betalingsoperasjonen."
 
@@ -1471,16 +1475,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Tømmer statusen for ventende kunde"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Denne kommando-ID-en er allerede brukt med en annen forespørsel."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Dette forsøket ble avbrutt eller erstattet i kassen."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "Ordren er endret siden denne kommandoen ble opprettet. Les den inn på nytt."
@@ -1835,6 +1839,10 @@ msgid ""
 msgstr ""
 "WCPOS-betaling %1$s: autorisasjonen for %2$s utløp etter at ordren ble markert som betalt, og beløpet ble aldri belastet – krever oppfølging."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr "Butikken avviste denne betalingen. Kontroller ordren og prøv igjen."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Kunne ikke lagre den ventende betalingsbekreftelsen."
@@ -1936,25 +1944,25 @@ msgstr "Dagsoppgjørsnummeret ligger for langt foran kassens nummersekvens."
 msgid "The closure number precedes the register sequence."
 msgstr "Dagsoppgjørsnummeret kommer før kassens nummerserie."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print er deaktivert på dette nettstedet."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print krever at nettstedet bruker HTTPS. Angi en adresse som begynner med https:// som nettstedets adresse (URL) under Innstillinger > Generelt, og prøv igjen."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Kunne ikke opprette et reléverifiseringstoken."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Reléregistrering mislyktes."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Reléregistrering returnerte ugyldig legitimasjon."
 

@@ -551,14 +551,14 @@ msgstr "Cổng thanh toán không khả dụng cho thanh toán POS."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Không tìm thấy đơn hàng."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Rất tiếc, bạn không có quyền chỉnh sửa đơn hàng này."
 
@@ -823,11 +823,11 @@ msgid ""
 msgstr ""
 "Máy in Star CloudPRNT yêu cầu tác vụ mẫu dựa trên đơn hàng hoặc payload thô."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Không có xác minh chuyển tiếp nào đang chờ xử lý."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Xin lỗi, bạn không có quyền quản lý tác vụ in."
 
@@ -1152,15 +1152,19 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "Bộ sưu tập “%1$s” không được phục vụ qua tuyến này. Được hỗ trợ: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Bạn không thể xem các loại mã giảm giá."
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "Rất tiếc, bạn không thể quản lý thanh toán đơn hàng."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "Khoản thanh toán phải là một đối tượng."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1168,15 +1172,15 @@ msgstr "Khoản thanh toán phải là một đối tượng."
 msgid "Payment method not found."
 msgstr "Không tìm thấy phương thức thanh toán."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Các giá trị phải là một đối tượng và ID lần thử phải là UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "ID lần thử phải xác định lần thử đã gửi cần hủy."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "Tham số thao tác thanh toán không hợp lệ."
 
@@ -1465,16 +1469,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Đang xóa trạng thái chờ khách hàng"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "ID lệnh này đã được dùng cho một yêu cầu khác."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Lần thử này đã bị hủy hoặc thay thế tại quầy."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "Đơn hàng đã thay đổi kể từ khi lệnh này được tạo. Hãy đọc lại đơn hàng."
@@ -1832,6 +1836,11 @@ msgid ""
 msgstr ""
 "Thanh toán WCPOS %1$s: ủy quyền cho %2$s đã hết hạn sau khi đơn hàng được đánh dấu đã thanh toán và chưa từng được thu — cần xử lý."
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr ""
+"Cửa hàng đã từ chối khoản thanh toán này. Hãy kiểm tra đơn hàng và thử lại."
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "Không thể lưu xác nhận thanh toán đang chờ."
@@ -1932,25 +1941,25 @@ msgstr "Số phiên chốt vượt quá xa số thứ tự của quầy thu ngâ
 msgid "The closure number precedes the register sequence."
 msgstr "Số phiên chốt đứng trước số thứ tự của máy tính tiền."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print bị vô hiệu hóa trên trang này."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print yêu cầu trang web của bạn sử dụng HTTPS. Đặt Địa chỉ trang web (URL) trong Cài đặt > Tổng quan thành địa chỉ bắt đầu bằng https://, rồi thử lại."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Không thể tạo mã thông báo xác minh chuyển tiếp."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Đăng ký chuyển tiếp không thành công."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Đăng ký chuyển tiếp trả lại thông tin đăng nhập không hợp lệ."
 

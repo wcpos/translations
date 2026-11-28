@@ -550,14 +550,14 @@ msgstr "पेमेंट गेटवे POS checkout के लिए उप�
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:502
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "ऑर्डर नहीं मिला।"
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:506
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "क्षमा करें, आपको इस ऑर्डर को संपादित करने की अनुमति नहीं है।"
 
@@ -823,11 +823,11 @@ msgid ""
 msgstr ""
 "Star CloudPRNT प्रिंटर के लिए ऑर्डर-आधारित टेम्पलेट जॉब या रॉ पेलोड आवश्यक है।"
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "कोई रिले सत्यापन लंबित नहीं है."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "क्षमा करें, आप प्रिंट जॉब प्रबंधित नहीं कर सकते।"
 
@@ -1156,15 +1156,19 @@ msgstr "अमान्य _woocommerce_pos_uuid meta_data मान।"
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "कलेक्शन \"%1$s\" इस रूट से उपलब्ध नहीं है। समर्थित: %2$s।"
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "क्षमा करें, आप कूपन के प्रकार नहीं देख सकते।"
+
+#: includes/API/V2/Payments_Controller.php:177
 msgid "Sorry, you cannot manage order payments."
 msgstr "क्षमा करें, आप ऑर्डर के भुगतान प्रबंधित नहीं कर सकते।"
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Payment must be an object."
 msgstr "भुगतान एक ऑब्जेक्ट होना चाहिए।"
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:268
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
@@ -1172,15 +1176,15 @@ msgstr "भुगतान एक ऑब्जेक्ट होना चा�
 msgid "Payment method not found."
 msgstr "भुगतान विधि नहीं मिली।"
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:274
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "मान एक ऑब्जेक्ट होना चाहिए और प्रयास ID UUID होना चाहिए।"
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:279
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "प्रयास ID से रद्द किए जाने वाले भेजे गए प्रयास की पहचान होनी चाहिए।"
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:409
 msgid "Invalid payment operation parameters."
 msgstr "भुगतान कार्रवाई के अमान्य पैरामीटर।"
 
@@ -1470,17 +1474,17 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "ग्राहक प्रतीक्षा स्थिति साफ़ की जा रही है"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "यह कमांड ID पहले ही किसी अन्य अनुरोध के साथ उपयोग किया जा चुका है।"
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr ""
 "यह प्रयास काउंटर पर रद्द कर दिया गया या इसकी जगह दूसरा प्रयास शुरू हुआ।"
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr "यह कमांड बनाए जाने के बाद ऑर्डर बदल गया है; इसे फिर से पढ़ें।"
 
@@ -1832,6 +1836,10 @@ msgid ""
 msgstr ""
 "WCPOS भुगतान %1$s: ऑर्डर को भुगतान किया हुआ चिह्नित करने के बाद %2$s का प्राधिकरण समाप्त हो गया और भुगतान कभी कैप्चर नहीं हुआ — ध्यान देना आवश्यक है।"
 
+#: includes/Payments/Contract/Payment_Veto.php:109
+msgid "The store refused this payment. Check the order and try again."
+msgstr "स्टोर ने यह भुगतान अस्वीकार कर दिया। ऑर्डर जाँचें और फिर कोशिश करें।"
+
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
 msgstr "लंबित भुगतान पुष्टि सहेजी नहीं जा सकी।"
@@ -1934,25 +1942,25 @@ msgstr "क्लोज़र संख्या रजिस्टर के �
 msgid "The closure number precedes the register sequence."
 msgstr "क्लोज़र संख्या रजिस्टर के क्रम से पहले की है।"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "इस साइट पर WCPOS Cloud Print अक्षम है।"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print के लिए आपकी साइट का HTTPS का उपयोग करना ज़रूरी है। सेटिंग्स > सामान्य में साइट का पता (URL) https:// वाले पते पर सेट करें, फिर दोबारा कोशिश करें।"
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "रिले सत्यापन टोकन नहीं बनाया जा सका."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "रिले पंजीकरण विफल रहा."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "रिले पंजीकरण ने अमान्य क्रेडेंशियल लौटाए।"
 
