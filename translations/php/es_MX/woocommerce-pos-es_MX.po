@@ -38,7 +38,7 @@ msgid "http://wcpos.com"
 msgstr "http://wcpos.com"
 
 #. translators: 1: Minimum PHP version, 2: Update URL.
-#: includes/Activator.php:1051
+#: includes/Activator.php:1088
 #, php-format
 msgid ""
 "<strong>WCPOS</strong> requires PHP %1$s or higher. Read more information about <a href=\"%2$s\">how you can update</a>"
@@ -46,7 +46,7 @@ msgstr ""
 "<strong>WCPOS</strong> requiere PHP %1$s o superior. Lea más información sobre <a href=\"%2$s\">cómo puede actualizar</a>"
 
 #. translators: 1: WooCommerce URL, 2: Minimum WC version, 3: Plugins URL.
-#: includes/Activator.php:1075
+#: includes/Activator.php:1112
 #, php-format
 msgid ""
 "<strong>WCPOS</strong> requires <a href=\"%1$s\">WooCommerce %2$s or higher</a>. Please <a href=\"%3$s\">install and activate WooCommerce</a>"
@@ -54,14 +54,14 @@ msgstr ""
 "<strong>WCPOS</strong> requiere <a href=\"%1$s\">WooCommerce %2$s o superior</a>. Por favor <a href=\"%3$s\">instale y active WooCommerce</a>"
 
 #. translators: Plugin activation notice label.
-#: includes/Activator.php:1097
+#: includes/Activator.php:1134
 msgid ""
 "<strong>WooCommerce REST API</strong> requires <em>pretty</em> permalinks to work correctly"
 msgstr ""
 "<strong>WooCommerce REST API</strong> requiere enlaces permanentes <em>bonitos</em> para funcionar correctamente"
 
 #. translators: Plugin activation notice label.
-#: includes/Activator.php:1098
+#: includes/Activator.php:1135
 msgid "Enable permalinks"
 msgstr "Habilitar enlaces permanentes"
 
@@ -69,17 +69,17 @@ msgstr "Habilitar enlaces permanentes"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt label for the POS cashier/operator who served the customer.
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Activator.php:1351
+#: includes/Activator.php:1387
 #: includes/Services/Receipt_Data_Schema.php:327
-#: includes/Services/Receipt_I18n_Labels.php:114
+#: includes/Services/Receipt_I18n_Labels.php:113
 #: includes/Services/Reports_Registry.php:188
-#: includes/Templates/Payment.php:432
+#: includes/Templates/Payment.php:395
 #: templates/receipt.php:203
 msgid "Cashier"
 msgstr "Cajero"
 
 #. translators: 1: WCPOS Pro URL, 2: Minimum Pro version, 3: Plugins URL.
-#: includes/Activator.php:1578
+#: includes/Activator.php:1614
 #, php-format
 msgid ""
 "<strong>WCPOS</strong> requires <a href=\"%1$s\">WCPOS Pro %2$s or higher</a>. Please <a href=\"%3$s\">install and activate WCPOS Pro</a>"
@@ -176,7 +176,7 @@ msgid "Search for a cashier&hellip;"
 msgstr "Buscar un cajero&hellip;"
 
 #: includes/Admin/Orders/Single_Order.php:117
-#: includes/API/V2/Writers/Order_Writer.php:967
+#: includes/API/V2/Writers/Order_Writer.php:843
 msgid ""
 "POS cashier or store change was not applied because its change record could not be written. Try again."
 msgstr ""
@@ -311,13 +311,11 @@ msgstr ""
 #: includes/Admin/Settings.php:60
 #: includes/Form_Handler.php:61
 #: includes/Form_Handler.php:73
-#: includes/Form_Handler.php:136
-#: includes/Form_Handler.php:146
-#: includes/Templates/Payment.php:204
-#: includes/Templates/Payment.php:217
-#: includes/Templates/Payment.php:240
-#: includes/Templates/Payment.php:574
-#: includes/Templates/Received.php:98
+#: includes/Form_Handler.php:138
+#: includes/Form_Handler.php:159
+#: includes/Templates/Payment.php:203
+#: includes/Templates/Payment.php:537
+#: includes/Templates/Received.php:92
 msgid "Error"
 msgstr "Error"
 
@@ -425,12 +423,12 @@ msgstr ""
 "Se restablecieron las identidades de cuenta de WCPOS. Usuarios afectados: %d."
 
 #. translators: REST API schema field label or error message.
-#: includes/API.php:438
+#: includes/API.php:439
 #: includes/API/V1/Cashier.php:124
 msgid "Authentication required."
 msgstr "Autenticación requerida."
 
-#: includes/API.php:445
+#: includes/API.php:446
 msgid "You do not have permission to access the POS."
 msgstr "No tienes permiso para acceder al POS."
 
@@ -555,14 +553,14 @@ msgstr ""
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:434
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "No se encontró el pedido."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:438
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Lo sentimos, no tiene permiso para editar este pedido."
 
@@ -928,11 +926,11 @@ msgstr "No se pudo leer el documento del recibo."
 msgid "Sorry, you cannot view receipts."
 msgstr "Lo sentimos, no puedes ver comprobantes."
 
-#: includes/API/V1/Settings.php:188
+#: includes/API/V1/Settings.php:187
 msgid "This payment method does not list terminals."
 msgstr "Este método de pago no muestra terminales."
 
-#: includes/API/V1/Settings.php:436
+#: includes/API/V1/Settings.php:419
 msgid "Settings section not registered."
 msgstr "La sección de ajustes no está registrada."
 
@@ -1158,38 +1156,42 @@ msgstr "Lo sentimos, no puedes actualizar plantillas."
 msgid "Invalid _woocommerce_pos_uuid meta_data value."
 msgstr "Valor no válido en los metadatos _woocommerce_pos_uuid."
 
+#: includes/API/V2/Changes_Controller.php:382
+msgid "Order changes could not be read."
+msgstr "No se pudieron leer los cambios del pedido."
+
 #. translators: 1: the requested collection, 2: the supported collections.
-#: includes/API/V2/Changes_Controller.php:782
+#: includes/API/V2/Changes_Controller.php:861
 #, php-format
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "La colección «%1$s» no está disponible en esta ruta. Admitidas: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Payments_Controller.php:128
 msgid "Sorry, you cannot manage order payments."
 msgstr "Lo sentimos, no puedes administrar los pagos de pedidos."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:148
 msgid "Payment must be an object."
 msgstr "El pago debe ser un objeto."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:219
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
-#: includes/Payments/Contract/Ledger.php:1680
+#: includes/Payments/Contract/Ledger.php:1671
 msgid "Payment method not found."
 msgstr "No se encontró el método de pago."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:225
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Los valores deben ser un objeto y el ID del intento, un UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:230
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr ""
 "El ID del intento debe corresponder al intento enviado que quieres cancelar."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:341
 msgid "Invalid payment operation parameters."
 msgstr "Parámetros de operación de pago no válidos."
 
@@ -1203,7 +1205,7 @@ msgstr "Lo sentimos, no puedes inicializar los métodos de pago."
 
 #: includes/API/V2/Payment_Methods_Controller.php:116
 #: includes/Payments/Contract/Gateway_Submission.php:52
-#: includes/Payments/Contract/Ledger.php:3287
+#: includes/Payments/Contract/Ledger.php:3077
 msgid "Payment capture mode is unsupported."
 msgstr "El modo de captura de pago no es compatible."
 
@@ -1304,18 +1306,12 @@ msgid "The session request could not be completed."
 msgstr "No se pudo completar la solicitud de sesión."
 
 #. translators: 1: line name, 2: units.
-#: includes/API/V2/Writers/Order_Writer.php:599
+#: includes/API/V2/Writers/Order_Writer.php:590
 #, php-format
 msgid ""
 "WCPOS: stock for %1$s could not be adjusted by %2$s; reconcile the product's stock manually."
 msgstr ""
 "WCPOS: no se pudo ajustar el inventario de %1$s en %2$s; ajuste manualmente el inventario del producto."
-
-#: includes/API/V2/Writers/Order_Writer.php:898
-msgid ""
-"POS sale day change was not applied because its change record could not be written. Try again."
-msgstr ""
-"No se aplicó el cambio del día de venta del POS porque no se pudo escribir el registro del cambio. Inténtalo de nuevo."
 
 #. translators: Checkout/payment form error message shown when the order cannot be found.
 #: includes/Form_Handler.php:59
@@ -1328,13 +1324,12 @@ msgid "Order key mismatch."
 msgstr "Incompatibilidad de clave de pedido."
 
 #. translators: Checkout/payment form error message shown when no cashier token is provided.
-#: includes/Form_Handler.php:134
+#: includes/Form_Handler.php:136
 msgid "Token not provided."
 msgstr "Token no proporcionado."
 
 #. translators: Checkout/payment form error message shown when the cashier token does not match.
-#: includes/Form_Handler.php:144
-#: includes/Templates/Payment.php:215
+#: includes/Form_Handler.php:157
 msgid "Cashier token mismatch."
 msgstr "Incompatibilidad de token de cajero."
 
@@ -1387,9 +1382,9 @@ msgstr "Monto recibido"
 #: includes/Gateways/Cash.php:93
 #: includes/Services/Receipt_Data_Schema.php:813
 #: includes/Services/Receipt_Data_Schema.php:928
-#: includes/Services/Receipt_Data_Schema.php:1638
-#: includes/Services/Receipt_Data_Schema.php:1684
-#: includes/Services/Receipt_I18n_Labels.php:238
+#: includes/Services/Receipt_Data_Schema.php:1629
+#: includes/Services/Receipt_Data_Schema.php:1675
+#: includes/Services/Receipt_I18n_Labels.php:237
 #: templates/receipt.php:367
 msgid "Change"
 msgstr "Cambio"
@@ -1471,14 +1466,14 @@ msgid "This payment capture mode does not support that operation."
 msgstr "Este modo de captura de pago no admite esa operación."
 
 #. translators: 1: attempt id, 2: payment method title.
-#: includes/Payments/Contract/Attempts.php:339
+#: includes/Payments/Contract/Attempts.php:320
 #, php-format
 msgid ""
 "WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged."
 msgstr ""
 "Intento de pago %1$s en WCPOS: se desconoce el resultado y %2$s no puede confirmar si se cobró el monto. Verifica el pago con el proveedor y, si no se cobró nada, cancela el intento en caja."
 
-#: includes/Payments/Contract/Attempts.php:420
+#: includes/Payments/Contract/Attempts.php:409
 msgid "Clearing the awaiting-customer state"
 msgstr "Borrando el estado de espera del cliente"
 
@@ -1486,12 +1481,12 @@ msgstr "Borrando el estado de espera del cliente"
 msgid "This command ID was already used with a different request."
 msgstr "Este ID de comando ya se usó con otra solicitud."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:244
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Este intento se canceló o fue reemplazado en la caja."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:270
 msgid "The order changed since this command was built; read it again."
 msgstr "El pedido cambió desde que se creó este comando; vuelve a leerlo."
 
@@ -1507,7 +1502,7 @@ msgstr ""
 "WCPOS: No se pudo registrar la finalización %d; realice la conciliación manualmente."
 
 #: includes/Payments/Contract/Completion_Stamp.php:183
-#: includes/Payments/Contract/Completion_Stamp.php:208
+#: includes/Payments/Contract/Completion_Stamp.php:205
 msgid ""
 "WCPOS: the reopen could not be recorded on the completion history; reconcile manually."
 msgstr ""
@@ -1653,80 +1648,80 @@ msgstr "Elige una de las opciones de la lista."
 msgid "Check the payment fields."
 msgstr "Revisa los campos de pago."
 
-#: includes/Payments/Contract/Ledger.php:560
+#: includes/Payments/Contract/Ledger.php:558
 msgid ""
 "This till asked for a reader connection the store does not allow for this payment method."
 msgstr ""
 "Esta caja solicitó una conexión con un lector que la tienda no permite para este método de pago."
 
-#: includes/Payments/Contract/Ledger.php:592
-#: includes/Payments/Contract/Ledger.php:800
+#: includes/Payments/Contract/Ledger.php:590
+#: includes/Payments/Contract/Ledger.php:798
 msgid "This payment was started on a different reader connection."
 msgstr "Este pago se inició con una conexión diferente al lector."
 
-#: includes/Payments/Contract/Ledger.php:617
+#: includes/Payments/Contract/Ledger.php:615
 msgid ""
 "This payment method cannot be recorded; it has to run its own payment leg."
 msgstr ""
 "No se puede registrar este método de pago; debe procesar su propio pago."
 
-#: includes/Payments/Contract/Ledger.php:623
+#: includes/Payments/Contract/Ledger.php:621
 msgid "Recorded payments must be captured or authorized."
 msgstr "Los pagos registrados deben capturarse o autorizarse."
 
-#: includes/Payments/Contract/Ledger.php:631
-#: includes/Payments/Contract/Ledger.php:635
+#: includes/Payments/Contract/Ledger.php:629
+#: includes/Payments/Contract/Ledger.php:633
 msgid "Tendered amount is invalid for this payment method."
 msgstr "El monto entregado no es válido para este método de pago."
 
-#: includes/Payments/Contract/Ledger.php:863
+#: includes/Payments/Contract/Ledger.php:861
 msgid "Payment method is disabled."
 msgstr "El método de pago está desactivado."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1741
-#: includes/Payments/Contract/Ledger.php:1802
+#: includes/Payments/Contract/Ledger.php:869
+#: includes/Payments/Contract/Ledger.php:1732
+#: includes/Payments/Contract/Ledger.php:1793
 msgid "The order is already paid."
 msgstr "El pedido ya está pagado."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1742
+#: includes/Payments/Contract/Ledger.php:869
+#: includes/Payments/Contract/Ledger.php:1733
 msgid "Payment amount exceeds the order balance."
 msgstr "El monto del pago supera el saldo del pedido."
 
-#: includes/Payments/Contract/Ledger.php:883
-#: includes/Payments/Contract/Ledger.php:1744
-#: includes/Payments/Contract/Ledger.php:1918
+#: includes/Payments/Contract/Ledger.php:881
+#: includes/Payments/Contract/Ledger.php:1735
+#: includes/Payments/Contract/Ledger.php:1909
 msgid "Another payment is already in progress on this order."
 msgstr "Ya hay otro pago en curso para este pedido."
 
-#: includes/Payments/Contract/Ledger.php:1127
+#: includes/Payments/Contract/Ledger.php:1125
 msgid "Tip"
 msgstr "Propina"
 
 #. translators: 1: payment ID, 2: expected amount/currency, 3: confirmed amount/currency.
-#: includes/Payments/Contract/Ledger.php:1183
+#: includes/Payments/Contract/Ledger.php:1181
 #, php-format
 msgid "WCPOS payment %1$s amount mismatch: expected %2$s, confirmed %3$s."
 msgstr ""
 "El monto del pago %1$s de WCPOS no coincide: se esperaba %2$s y se confirmó %3$s."
 
-#: includes/Payments/Contract/Ledger.php:1279
+#: includes/Payments/Contract/Ledger.php:1273
 msgid "Refund must belong to this order."
 msgstr "El reembolso debe pertenecer a este pedido."
 
-#: includes/Payments/Contract/Ledger.php:1282
-#: includes/Payments/Contract/Ledger.php:1297
-#: includes/Payments/Contract/Ledger.php:1352
+#: includes/Payments/Contract/Ledger.php:1276
+#: includes/Payments/Contract/Ledger.php:1291
+#: includes/Payments/Contract/Ledger.php:1346
 msgid "Refund amount cannot be allocated to this payment."
 msgstr "El monto del reembolso no se puede asignar a este pago."
 
-#: includes/Payments/Contract/Ledger.php:1315
+#: includes/Payments/Contract/Ledger.php:1309
 msgid "The refund could not be reserved; retry."
 msgstr "No se pudo reservar el reembolso; vuelva a intentarlo."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1406
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s was sent to %3$s; confirm it with the provider before retrying."
@@ -1734,90 +1729,69 @@ msgstr ""
 "WCPOS: el reembolso #%1$d de %2$s se envió a %3$s; confírmelo con el proveedor antes de volver a intentarlo."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1406
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s did not go through %3$s but its reservation could not be removed; check the payment before retrying."
 msgstr ""
 "WCPOS: el reembolso #%1$d de %2$s no se procesó a través de %3$s, pero no se pudo eliminar la reserva; verifique el pago antes de volver a intentarlo."
 
-#: includes/Payments/Contract/Ledger.php:1487
-#: includes/Payments/Contract/Ledger.php:1655
+#: includes/Payments/Contract/Ledger.php:1481
+#: includes/Payments/Contract/Ledger.php:1646
 #: includes/Payments/Contract/Settlement.php:51
 msgid "Payment id must be a UUID."
 msgstr "El ID del pago debe ser un UUID."
 
-#: includes/Payments/Contract/Ledger.php:1508
-#: includes/Payments/Contract/Ledger.php:1720
+#: includes/Payments/Contract/Ledger.php:1502
+#: includes/Payments/Contract/Ledger.php:1711
 msgid "Payment id conflicts with an existing payment."
 msgstr "El ID del pago coincide con un pago existente."
 
-#: includes/Payments/Contract/Ledger.php:1550
+#: includes/Payments/Contract/Ledger.php:1544
 msgid "Refund status is invalid."
 msgstr "El estado del reembolso no es válido."
 
-#: includes/Payments/Contract/Ledger.php:1658
-#: includes/Payments/Contract/Ledger.php:1662
+#: includes/Payments/Contract/Ledger.php:1649
+#: includes/Payments/Contract/Ledger.php:1653
 msgid "Payment amount must be positive."
 msgstr "El monto del pago debe ser positivo."
 
-#: includes/Payments/Contract/Ledger.php:1667
+#: includes/Payments/Contract/Ledger.php:1658
 msgid "Payment currency must match the order."
 msgstr "La moneda del pago debe coincidir con la del pedido."
 
-#: includes/Payments/Contract/Ledger.php:1743
+#: includes/Payments/Contract/Ledger.php:1734
 msgid "Provider-confirmed amount or currency does not match the payment."
 msgstr ""
 "El monto o la moneda confirmados por el proveedor no coinciden con el pago."
 
-#: includes/Payments/Contract/Ledger.php:1849
+#: includes/Payments/Contract/Ledger.php:1840
 msgid "The order is not covered by its payments."
 msgstr "Los pagos no cubren el importe del pedido."
 
 #. translators: %s: payment row uuid.
-#: includes/Payments/Contract/Ledger.php:1995
+#: includes/Payments/Contract/Ledger.php:1986
 #, php-format
 msgid "WCPOS payment %s voided."
 msgstr "Se anuló el pago %s de WCPOS."
 
 #. translators: 1: payment row uuid, 2: void reason given by the cashier.
-#: includes/Payments/Contract/Ledger.php:1997
+#: includes/Payments/Contract/Ledger.php:1988
 #, php-format
 msgid "WCPOS payment %1$s voided: %2$s"
 msgstr "Se anuló el pago %1$s de WCPOS: %2$s"
 
-#: includes/Payments/Contract/Ledger.php:2038
-msgid "Tender correction is not available while a fiscal module is active."
-msgstr ""
-"La corrección del método de pago no está disponible mientras haya un módulo fiscal activo."
-
-#: includes/Payments/Contract/Ledger.php:2075
-msgid "This payment cannot be corrected."
-msgstr "No se puede corregir este pago."
-
-#. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount.
-#: includes/Payments/Contract/Ledger.php:2140
-#, php-format
-msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s)"
-msgstr "Pago de WCPOS %1$s corregido: de %2$s a %3$s (%4$s)"
-
-#. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount, 5: reference the cashier gave.
-#: includes/Payments/Contract/Ledger.php:2142
-#, php-format
-msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s), reference %5$s"
-msgstr "Pago de WCPOS %1$s corregido: de %2$s a %3$s (%4$s), referencia %5$s"
-
 #. translators: %s: what the deferred work was for.
-#: includes/Payments/Contract/Ledger.php:2893
+#: includes/Payments/Contract/Ledger.php:2684
 #, php-format
 msgid "WCPOS: %s did not complete; reconcile manually."
 msgstr "WCPOS: %s no se completó; concilie manualmente."
 
-#: includes/Payments/Contract/Ledger.php:3282
+#: includes/Payments/Contract/Ledger.php:3072
 msgid "Payment not found."
 msgstr "No se encontró el pago."
 
-#: includes/Payments/Contract/Ledger.php:3292
+#: includes/Payments/Contract/Ledger.php:3082
 msgid "Payment transition is invalid."
 msgstr "La transición del pago no es válida."
 
@@ -1875,13 +1849,13 @@ msgstr "La clave de idempotencia se reutilizó con una solicitud diferente."
 msgid "An identical request is already being processed."
 msgstr "Ya se está procesando una solicitud idéntica."
 
-#: includes/Services/Auth.php:389
-#: includes/Services/Auth.php:484
+#: includes/Services/Auth.php:405
+#: includes/Services/Auth.php:500
 msgid "JWT is not configured properly, please contact the admin"
 msgstr ""
 "JWT no está configurado correctamente, por favor contacta al administrador"
 
-#: includes/Services/Auth.php:539
+#: includes/Services/Auth.php:555
 msgid "The sign-in could not be saved, please try again."
 msgstr "No se pudo guardar el inicio de sesión. Inténtelo de nuevo."
 
@@ -1919,19 +1893,19 @@ msgstr "El movimiento ya se anuló o no está disponible."
 msgid "This movement id is already used by another session."
 msgstr "Otra sesión ya utiliza este ID de movimiento."
 
-#: includes/Services/Closure_Store.php:647
+#: includes/Services/Closure_Store.php:642
 #: includes/Services/Session_Carry.php:28
 #: includes/Services/Session_Carry.php:155
 msgid "The session cannot be closed."
 msgstr "No se puede cerrar la sesión."
 
-#: includes/Services/Closure_Store.php:709
+#: includes/Services/Closure_Store.php:704
 msgid ""
 "This session already has a closure; the count was recorded as a recount."
 msgstr ""
 "Esta sesión ya tiene un cierre; el conteo se registró como un nuevo conteo."
 
-#: includes/Services/Closure_Store.php:726
+#: includes/Services/Closure_Store.php:721
 #: includes/Services/Register_Session_Store.php:341
 #: includes/Services/Register_Session_Store.php:507
 #: includes/Services/Session_Carry.php:31
@@ -1940,12 +1914,12 @@ msgstr ""
 msgid "The session state has changed."
 msgstr "El estado de la sesión cambió."
 
-#: includes/Services/Closure_Store.php:752
+#: includes/Services/Closure_Store.php:747
 msgid "The closure number is too far ahead of the register sequence."
 msgstr ""
 "El número de cierre está demasiado adelantado respecto a la secuencia de la caja."
 
-#: includes/Services/Closure_Store.php:763
+#: includes/Services/Closure_Store.php:758
 msgid "The closure number precedes the register sequence."
 msgstr "El número de cierre es anterior a la secuencia de la caja."
 
@@ -1981,7 +1955,6 @@ msgid "WCPOS file integrity"
 msgstr "Integridad de los archivos de WCPOS"
 
 #: includes/Services/File_Integrity.php:272
-#: includes/Sync/Integrity_Digest.php:466
 msgid "WCPOS"
 msgstr "WCPOS"
 
@@ -2046,23 +2019,17 @@ msgid "Invalid receipt document."
 msgstr "Documento de recibo no válido."
 
 #. translators: %s: fiscal record type (sale, refund, void, cancellation).
-#: includes/Services/Fiscal_Record_Writers.php:127
-#: includes/Services/Fiscal_Record_Writers.php:479
+#: includes/Services/Fiscal_Record_Writers.php:114
+#: includes/Services/Fiscal_Record_Writers.php:407
 #, php-format
 msgid "POS fiscal %s record could not be written; it will need recovery."
 msgstr ""
 "No se pudo escribir el registro fiscal %s del POS; deberá recuperarse."
 
-#: includes/Services/Fiscal_Record_Writers.php:328
-#: includes/Services/Fiscal_Record_Writers.php:463
+#: includes/Services/Fiscal_Record_Writers.php:267
+#: includes/Services/Fiscal_Record_Writers.php:391
 msgid "POS fiscal sale record recovered."
 msgstr "Se recuperó el registro fiscal de la venta de POS."
-
-#: includes/Services/Fiscal_Record_Writers.php:1180
-msgid ""
-"POS fiscal tender correction record could not be written; it will need recovery."
-msgstr ""
-"No se pudo guardar el registro de corrección del método de pago fiscal del POS; será necesario recuperarlo."
 
 #. translators: Short WCPOS UI label; keep concise.
 #: includes/Services/Opening_Hours_Formatter.php:200
@@ -2087,8 +2054,8 @@ msgstr "Desconocido"
 #. translators: Customer name shown in an order note for a guest checkout.
 #. translators: Short WCPOS UI label; keep concise.
 #: includes/Services/Order_Notes.php:42
-#: includes/Services/Receipt_Data_Builder.php:636
-#: includes/Templates/Payment.php:450
+#: includes/Services/Receipt_Data_Builder.php:631
+#: includes/Templates/Payment.php:413
 #: tests/includes/Templates/Test_Receipt_Renderers.php:298
 msgid "Guest"
 msgstr "Invitado"
@@ -2097,8 +2064,8 @@ msgstr "Invitado"
 #. translators: %d: Historical POS store ID that no longer exists.
 #. translators: %d: store ID.
 #: includes/Services/Order_Notes.php:61
-#: includes/Services/Receipt_Data_Builder.php:616
-#: includes/Services/Receipt_Data_Builder.php:1053
+#: includes/Services/Receipt_Data_Builder.php:611
+#: includes/Services/Receipt_Data_Builder.php:1054
 #: tests/includes/Services/Test_Receipt_Data_Builder.php:2170
 #, php-format
 msgid "Store #%d"
@@ -2116,20 +2083,8 @@ msgstr "Pedido creado mediante POS por %1$s en %2$s."
 msgid "POS cashier changed from %1$s to %2$s."
 msgstr "Cajero POS cambiado de %1$s a %2$s."
 
-#. translators: 1: corrected sale date, 2: reason.
-#: includes/Services/Order_Notes.php:96
-#, php-format
-msgid "POS sale day set to %1$s. Reason: %2$s"
-msgstr "El día de venta del POS se estableció en %1$s. Motivo: %2$s"
-
-#. translators: 1: previous sale date, 2: corrected sale date, 3: reason.
-#: includes/Services/Order_Notes.php:99
-#, php-format
-msgid "POS sale day changed from %1$s to %2$s. Reason: %3$s"
-msgstr "El día de venta del POS cambió de %1$s a %2$s. Motivo: %3$s"
-
 #. translators: 1: the person who attempted the change (not the previous cashier), 2: the user they tried to make the cashier, 3: the cashier who stays on the order.
-#: includes/Services/Order_Notes.php:108
+#: includes/Services/Order_Notes.php:94
 #, php-format
 msgid ""
 "%1$s tried to change the POS cashier to %2$s. This was refused: they may not assign this sale to that user. %3$s remains the cashier."
@@ -2137,35 +2092,91 @@ msgstr ""
 "%1$s intentó cambiar al cajero del POS por %2$s. Se rechazó: no puede asignar esta venta a ese usuario. %3$s sigue siendo el cajero."
 
 #. translators: 1: old POS store, 2: new POS store.
-#: includes/Services/Order_Notes.php:120
+#: includes/Services/Order_Notes.php:106
 #, php-format
 msgid "POS store changed from %1$s to %2$s."
 msgstr "La tienda del POS cambió de %1$s a %2$s."
 
 #. translators: 1: POS cashier, 2: POS store.
-#: includes/Services/Order_Notes.php:131
+#: includes/Services/Order_Notes.php:117
 #, php-format
 msgid "Order re-opened via POS by %1$s at %2$s."
 msgstr "Pedido reabierto mediante POS por %1$s en %2$s."
 
 #. translators: 1: old customer, 2: new customer.
-#: includes/Services/Order_Notes.php:142
+#: includes/Services/Order_Notes.php:128
 #, php-format
 msgid "Customer changed from %1$s to %2$s via WCPOS."
 msgstr "El cliente cambió de %1$s a %2$s mediante WCPOS."
 
 #. translators: 1: old customer, 2: new customer.
-#: includes/Services/Order_Notes.php:153
+#: includes/Services/Order_Notes.php:139
 #, php-format
 msgid "Customer changed from %1$s to %2$s."
 msgstr "El cliente cambió de %1$s a %2$s."
 
 #. translators: 1: cash amount tendered, 2: change given.
-#: includes/Services/Order_Notes.php:167
+#: includes/Services/Order_Notes.php:153
 #, php-format
 msgid "Cash payment received — amount tendered: %1$s, change given: %2$s."
 msgstr ""
 "Pago en efectivo recibido — monto entregado: %1$s, cambio entregado: %2$s."
+
+#: includes/Services/Permission_Registry.php:144
+msgid "Use the POS"
+msgstr "Usar el POS"
+
+#: includes/Services/Permission_Registry.php:145
+msgid "Manage POS settings in WP Admin"
+msgstr "Administrar los ajustes del POS en WP Admin"
+
+#: includes/Services/Permission_Registry.php:146
+msgid "Open and close the register, cash in and out"
+msgstr "Abrir y cerrar la caja, ingresar y retirar efectivo"
+
+#: includes/Services/Permission_Registry.php:147
+msgid "Reports"
+msgstr "Informes"
+
+#: includes/Services/Permission_Registry.php:148
+msgid "Approve a variance or recount"
+msgstr "Aprobar una diferencia o hacer un nuevo conteo"
+
+#: includes/Services/Permission_Registry.php:149
+msgid "Reassign a sale's cashier"
+msgstr "Reasignar el cajero de una venta"
+
+#: includes/Services/Permission_Registry.php:150
+msgid "See cost, profit and margin"
+msgstr "Ver costo, ganancia y margen"
+
+#: includes/Services/Permission_Registry.php:151
+msgid "Add a customer"
+msgstr "Agregar un cliente"
+
+#: includes/Services/Permission_Registry.php:152
+msgid "Edit products"
+msgstr "Editar productos"
+
+#: includes/Services/Permission_Registry.php:153
+msgid "Delete products"
+msgstr "Eliminar productos"
+
+#: includes/Services/Permission_Registry.php:154
+msgid "Edit a customer"
+msgstr "Editar un cliente"
+
+#: includes/Services/Permission_Registry.php:155
+msgid "Manage categories"
+msgstr "Administrar categorías"
+
+#: includes/Services/Permission_Registry.php:156
+msgid "Manage coupons"
+msgstr "Administrar cupones"
+
+#: includes/Services/Permission_Registry.php:157
+msgid "Delete coupons"
+msgstr "Eliminar cupones"
 
 #: includes/Services/Permission_Rules.php:536
 msgid "Sorry, you are not allowed to give users that role."
@@ -2208,9 +2219,9 @@ msgstr "Recibo de IVA"
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
 #: includes/Services/Preview_Receipt_Builder.php:849
-#: includes/Services/Receipt_I18n_Labels.php:131
-#: includes/Services/Receipt_I18n_Labels.php:159
-#: includes/Services/Receipt_I18n_Labels.php:188
+#: includes/Services/Receipt_I18n_Labels.php:130
+#: includes/Services/Receipt_I18n_Labels.php:158
+#: includes/Services/Receipt_I18n_Labels.php:187
 #: includes/Services/Tax_Id_Types.php:300
 msgid "Tax ID"
 msgstr "RFC"
@@ -2235,7 +2246,7 @@ msgstr ""
 #. translators: Sample receipt label or value used in receipt template previews.
 #. translators: Receipt footer message thanking the customer for a completed purchase.
 #: includes/Services/Preview_Receipt_Builder.php:913
-#: includes/Services/Receipt_I18n_Labels.php:280
+#: includes/Services/Receipt_I18n_Labels.php:279
 #: templates/receipt.php:379
 msgid "Thank you for your purchase!"
 msgstr "¡Gracias por su compra!"
@@ -2246,8 +2257,8 @@ msgstr "¡Gracias por su compra!"
 #: includes/Services/Preview_Receipt_Builder.php:1230
 #: includes/Services/Preview_Receipt_Builder.php:1255
 #: includes/Services/Receipt_Data_Schema.php:835
-#: includes/Services/Receipt_Data_Schema.php:1525
-#: includes/Services/Receipt_I18n_Labels.php:234
+#: includes/Services/Receipt_Data_Schema.php:1524
+#: includes/Services/Receipt_I18n_Labels.php:233
 #: includes/Services/Reports_Registry.php:243
 #: templates/closure.php:47
 msgid "Tax"
@@ -2350,19 +2361,19 @@ msgstr ""
 "El código de descuento rápido «%s» pertenece a un cupón de la tienda. Usa otro código."
 
 #. translators: %s: closed session number.
-#: includes/Services/Receipt_Data_Builder.php:310
+#: includes/Services/Receipt_Data_Builder.php:305
 #, php-format
 msgid "Session %s"
 msgstr "Sesión %s"
 
 #. translators: Receipt label for discount amount or discount line.
-#: includes/Services/Receipt_Data_Builder.php:775
-#: includes/Services/Receipt_I18n_Labels.php:210
+#: includes/Services/Receipt_Data_Builder.php:770
+#: includes/Services/Receipt_I18n_Labels.php:209
 msgid "Discount"
 msgstr "Descuento"
 
 #. translators: %s: Discount percentage.
-#: includes/Services/Receipt_Data_Builder.php:777
+#: includes/Services/Receipt_Data_Builder.php:772
 #, php-format
 msgid "Discount (%s%%)"
 msgstr "Descuento (%s%%)"
@@ -2371,7 +2382,7 @@ msgstr "Descuento (%s%%)"
 #. translators: Receipt label for the order number or order reference.
 #. translators: Short WCPOS UI label; keep concise.
 #: includes/Services/Receipt_Data_Schema.php:206
-#: includes/Services/Receipt_I18n_Labels.php:108
+#: includes/Services/Receipt_I18n_Labels.php:107
 #: includes/Templates/Adapters/Html_Output_Adapter.php:36
 msgid "Order"
 msgstr "Orden"
@@ -2394,7 +2405,7 @@ msgstr "Moneda"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt section heading for a note/message supplied by or about the customer.
 #: includes/Services/Receipt_Data_Schema.php:222
-#: includes/Services/Receipt_I18n_Labels.php:263
+#: includes/Services/Receipt_I18n_Labels.php:262
 msgid "Customer Note"
 msgstr "Nota del Cliente"
 
@@ -2482,7 +2493,7 @@ msgstr "URL del logo"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt label for the store business opening hours.
 #: includes/Services/Receipt_Data_Schema.php:292
-#: includes/Services/Receipt_I18n_Labels.php:310
+#: includes/Services/Receipt_I18n_Labels.php:309
 msgid "Opening Hours"
 msgstr "Horario de atención"
 
@@ -2518,20 +2529,20 @@ msgstr "Pie de impresa"
 
 #. translators: Label for a receipt data field in the template editor.
 #: includes/Services/Receipt_Data_Schema.php:331
-#: includes/Services/Receipt_Data_Schema.php:1562
+#: includes/Services/Receipt_Data_Schema.php:1553
 msgid "Cashier ID"
 msgstr "ID del cajero"
 
 #. translators: Label for a receipt data field in the template editor.
 #: includes/Services/Receipt_Data_Schema.php:335
-#: includes/Services/Receipt_Data_Schema.php:1566
+#: includes/Services/Receipt_Data_Schema.php:1557
 msgid "Cashier Name"
 msgstr "Nombre del cajero"
 
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt label for the customer name or customer details.
 #: includes/Services/Receipt_Data_Schema.php:340
-#: includes/Services/Receipt_I18n_Labels.php:115
+#: includes/Services/Receipt_I18n_Labels.php:114
 #: templates/receipt.php:207
 msgid "Customer"
 msgstr "Cliente"
@@ -2554,7 +2565,7 @@ msgstr "Nombre de pila del cliente"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt/invoice address heading for the billing address.
 #: includes/Services/Receipt_Data_Schema.php:359
-#: includes/Services/Receipt_I18n_Labels.php:197
+#: includes/Services/Receipt_I18n_Labels.php:196
 msgid "Billing Address"
 msgstr "Dirección de facturación"
 
@@ -2566,18 +2577,18 @@ msgstr "Dirección de envío"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt section label for multiple customer tax/VAT/GST identification numbers.
 #: includes/Services/Receipt_Data_Schema.php:368
-#: includes/Services/Receipt_I18n_Labels.php:117
+#: includes/Services/Receipt_I18n_Labels.php:116
 msgid "Customer Tax IDs"
 msgstr "RFC del cliente"
 
 #. translators: Label for a receipt data field in the template editor.
 #: includes/Services/Receipt_Data_Schema.php:373
 #: includes/Services/Receipt_Data_Schema.php:395
-#: includes/Services/Receipt_Data_Schema.php:1573
-#: includes/Services/Receipt_Data_Schema.php:1952
+#: includes/Services/Receipt_Data_Schema.php:1564
+#: includes/Services/Receipt_Data_Schema.php:1943
 #: includes/Services/Receipt_I18n_Labels.php:78
 #: includes/Services/Reports_Registry.php:257
-#: templates/closure.php:96
+#: templates/closure.php:93
 msgid "Type"
 msgstr "Tipo"
 
@@ -2585,8 +2596,8 @@ msgstr "Tipo"
 #: includes/Services/Receipt_Data_Schema.php:377
 #: includes/Services/Receipt_Data_Schema.php:399
 #: includes/Services/Receipt_Data_Schema.php:1269
-#: includes/Services/Receipt_Data_Schema.php:1530
-#: includes/Services/Receipt_Data_Schema.php:1862
+#: includes/Services/Receipt_Data_Schema.php:1529
+#: includes/Services/Receipt_Data_Schema.php:1853
 msgid "Value"
 msgstr "Valor"
 
@@ -2601,7 +2612,7 @@ msgstr "País"
 #: includes/Services/Receipt_Data_Schema.php:385
 #: includes/Services/Receipt_Data_Schema.php:407
 #: includes/Services/Receipt_Data_Schema.php:1265
-#: includes/Services/Receipt_Data_Schema.php:1838
+#: includes/Services/Receipt_Data_Schema.php:1829
 msgid "Label"
 msgstr "Etiqueta"
 
@@ -2654,7 +2665,7 @@ msgstr "Clave del artículo"
 #. translators: Receipt table column heading for product SKU/reference code.
 #: includes/Services/Receipt_Data_Schema.php:450
 #: includes/Services/Receipt_Data_Schema.php:1012
-#: includes/Services/Receipt_I18n_Labels.php:201
+#: includes/Services/Receipt_I18n_Labels.php:200
 msgid "SKU"
 msgstr "SKU"
 
@@ -2788,7 +2799,7 @@ msgstr "Subtotal por unidad (sin impuestos)"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt table column heading for unit price.
 #: includes/Services/Receipt_Data_Schema.php:572
-#: includes/Services/Receipt_I18n_Labels.php:203
+#: includes/Services/Receipt_I18n_Labels.php:202
 msgid "Unit Price"
 msgstr "Precio unitario"
 
@@ -2806,8 +2817,8 @@ msgstr "Precio unitario (sin imp)"
 #. translators: Receipt total-row label for the order subtotal before final total adjustments.
 #: includes/Services/Receipt_Data_Schema.php:584
 #: includes/Services/Receipt_Data_Schema.php:735
-#: includes/Services/Receipt_Data_Schema.php:1971
-#: includes/Services/Receipt_I18n_Labels.php:227
+#: includes/Services/Receipt_Data_Schema.php:1962
+#: includes/Services/Receipt_I18n_Labels.php:226
 msgid "Subtotal"
 msgstr "Subtotal"
 
@@ -2859,7 +2870,7 @@ msgstr "Total línea (sin imp)"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt total-row label for the total amount refunded to the customer.
 #: includes/Services/Receipt_Data_Schema.php:620
-#: includes/Services/Receipt_I18n_Labels.php:258
+#: includes/Services/Receipt_I18n_Labels.php:257
 msgid "Total Refunded"
 msgstr "Total reembolsado"
 
@@ -2895,8 +2906,8 @@ msgstr "Etiqueta de recargo"
 #: includes/Services/Receipt_Data_Schema.php:680
 #: includes/Services/Receipt_Data_Schema.php:718
 #: includes/Services/Receipt_Data_Schema.php:797
-#: includes/Services/Receipt_Data_Schema.php:1614
-#: includes/Services/Receipt_I18n_Labels.php:229
+#: includes/Services/Receipt_Data_Schema.php:1605
+#: includes/Services/Receipt_I18n_Labels.php:228
 #: templates/receipt.php:229
 msgid "Total"
 msgstr "Total"
@@ -2969,7 +2980,7 @@ msgstr "Tipo de cupón"
 
 #. translators: Label for a receipt data field in the template editor.
 #: includes/Services/Receipt_Data_Schema.php:731
-#: includes/Services/Receipt_Data_Schema.php:1884
+#: includes/Services/Receipt_Data_Schema.php:1875
 msgid "Totals"
 msgstr "Totales"
 
@@ -3031,7 +3042,7 @@ msgstr "Total de impuestos"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt total-row label for the order total including tax/VAT/GST.
 #: includes/Services/Receipt_Data_Schema.php:801
-#: includes/Services/Receipt_I18n_Labels.php:232
+#: includes/Services/Receipt_I18n_Labels.php:231
 msgid "Total (incl. tax)"
 msgstr "Total (con impuestos)"
 
@@ -3053,7 +3064,7 @@ msgstr "Total del reembolso"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt total-row label for total after subtracting refunds.
 #: includes/Services/Receipt_Data_Schema.php:821
-#: includes/Services/Receipt_I18n_Labels.php:260
+#: includes/Services/Receipt_I18n_Labels.php:259
 #: templates/receipt.php:316
 msgid "Net Total"
 msgstr "Total neto"
@@ -3111,7 +3122,7 @@ msgstr "Incluye resumen de impuestos"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt section heading for the tax/VAT/GST breakdown.
 #: includes/Services/Receipt_Data_Schema.php:873
-#: includes/Services/Receipt_I18n_Labels.php:241
+#: includes/Services/Receipt_I18n_Labels.php:240
 msgid "Tax Summary"
 msgstr "Resumen de impuestos"
 
@@ -3143,7 +3154,7 @@ msgstr "Monto gravable (excl.)"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt tax summary label for tax/VAT/GST amount, not a tax rate percentage.
 #: includes/Services/Receipt_Data_Schema.php:898
-#: includes/Services/Receipt_I18n_Labels.php:243
+#: includes/Services/Receipt_I18n_Labels.php:242
 msgid "Tax Amount"
 msgstr "Importe del impuesto"
 
@@ -3172,20 +3183,20 @@ msgstr "Método de pago"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Generic receipt column/field label for a monetary amount.
 #: includes/Services/Receipt_Data_Schema.php:920
-#: includes/Services/Receipt_Data_Schema.php:1528
-#: includes/Services/Receipt_Data_Schema.php:1532
-#: includes/Services/Receipt_Data_Schema.php:1668
-#: includes/Services/Receipt_I18n_Labels.php:257
+#: includes/Services/Receipt_Data_Schema.php:1527
+#: includes/Services/Receipt_Data_Schema.php:1531
+#: includes/Services/Receipt_Data_Schema.php:1659
+#: includes/Services/Receipt_I18n_Labels.php:256
 #: includes/Services/Reports_Registry.php:260
-#: templates/closure.php:96
+#: templates/closure.php:93
 msgid "Amount"
 msgstr "Monto"
 
 #. translators: Template-editor field label for the money received from the customer at checkout; use the target-language equivalent of "Received", not procurement tender/bid language.
 #. translators: Standalone receipt/payment label meaning money received from the customer at checkout. Use the target-language equivalent of "Received" as a concise label; do not use wording that means "Amount paid/deposited", and do not use procurement tender/bid language.
 #: includes/Services/Receipt_Data_Schema.php:924
-#: includes/Services/Receipt_Data_Schema.php:1676
-#: includes/Services/Receipt_I18n_Labels.php:237
+#: includes/Services/Receipt_Data_Schema.php:1667
+#: includes/Services/Receipt_I18n_Labels.php:236
 #: templates/receipt.php:363
 msgid "Tendered"
 msgstr "Recibido"
@@ -3202,7 +3213,7 @@ msgstr "ID de la transacción"
 #: includes/Services/Receipt_I18n_Labels.php:84
 #: includes/Services/Reports_Registry.php:241
 #: templates/closure.php:42
-#: templates/closure.php:110
+#: templates/closure.php:107
 msgid "Refunds"
 msgstr "Reembolsos"
 
@@ -3355,7 +3366,7 @@ msgstr "Impuestos del envío reembolsado"
 #. translators: Receipt section in the template editor.
 #. translators: Fiscal receipt label preceding the software name and version that produced the receipt.
 #: includes/Services/Receipt_Data_Schema.php:1097
-#: includes/Services/Receipt_I18n_Labels.php:304
+#: includes/Services/Receipt_I18n_Labels.php:303
 msgid "Software"
 msgstr "Software"
 
@@ -3387,7 +3398,7 @@ msgstr "Plataforma"
 #. translators: Receipt section in the template editor.
 #. translators: Fiscal receipt label for the till (register) that rang the sale.
 #: includes/Services/Receipt_Data_Schema.php:1127
-#: includes/Services/Receipt_I18n_Labels.php:297
+#: includes/Services/Receipt_I18n_Labels.php:296
 #: includes/Services/Register_Store.php:150
 #: includes/Services/Register_Store.php:305
 #: includes/Services/Reports_Registry.php:189
@@ -3415,7 +3426,7 @@ msgstr "Fiscal"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Fiscal receipt label for document type/category.
 #: includes/Services/Receipt_Data_Schema.php:1146
-#: includes/Services/Receipt_I18n_Labels.php:293
+#: includes/Services/Receipt_I18n_Labels.php:292
 msgid "Document Type"
 msgstr "Tipo de documento"
 
@@ -3442,7 +3453,7 @@ msgstr "Contador de ventas"
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt label preceding the identity of the sale corrected by a refund.
 #: includes/Services/Receipt_Data_Schema.php:1176
-#: includes/Services/Receipt_I18n_Labels.php:300
+#: includes/Services/Receipt_I18n_Labels.php:299
 #: templates/receipt.php:190
 msgid "Corrects"
 msgstr "Corrige"
@@ -3568,12 +3579,12 @@ msgid "Printed Number"
 msgstr "Número impreso"
 
 #: includes/Services/Receipt_Data_Schema.php:1319
-#: includes/Services/Receipt_Data_Schema.php:1902
+#: includes/Services/Receipt_Data_Schema.php:1893
 msgid "Session ID"
 msgstr "ID de sesión"
 
 #: includes/Services/Receipt_Data_Schema.php:1320
-#: includes/Services/Receipt_Data_Schema.php:1898
+#: includes/Services/Receipt_Data_Schema.php:1889
 msgid "Business Day"
 msgstr "Día de operación"
 
@@ -3675,7 +3686,7 @@ msgstr "Nota sobre la diferencia"
 
 #: includes/Services/Receipt_Data_Schema.php:1345
 #: includes/Services/Receipt_I18n_Labels.php:83
-#: templates/closure.php:109
+#: templates/closure.php:106
 msgid "Transactions"
 msgstr "Transacciones"
 
@@ -3754,28 +3765,28 @@ msgstr "Métodos de pago"
 
 #: includes/Services/Receipt_Data_Schema.php:1387
 #: includes/Services/Receipt_I18n_Labels.php:75
-#: templates/closure.php:73
+#: templates/closure.php:70
 msgid "Tender"
 msgstr "Método de pago"
 
 #: includes/Services/Receipt_Data_Schema.php:1391
 #: includes/Services/Receipt_I18n_Labels.php:71
-#: templates/closure.php:73
-#: templates/closure.php:84
+#: templates/closure.php:70
+#: templates/closure.php:81
 msgid "Expected"
 msgstr "Esperado"
 
 #: includes/Services/Receipt_Data_Schema.php:1395
 #: includes/Services/Receipt_I18n_Labels.php:72
-#: templates/closure.php:73
-#: templates/closure.php:83
+#: templates/closure.php:70
+#: templates/closure.php:80
 msgid "Counted"
 msgstr "Contado"
 
 #: includes/Services/Receipt_Data_Schema.php:1399
 #: includes/Services/Receipt_I18n_Labels.php:73
-#: templates/closure.php:73
-#: templates/closure.php:85
+#: templates/closure.php:70
+#: templates/closure.php:82
 msgid "Variance"
 msgstr "Diferencia"
 
@@ -3808,16 +3819,13 @@ msgid "Denominations"
 msgstr "Denominaciones"
 
 #: includes/Services/Receipt_Data_Schema.php:1411
-#: includes/Services/Receipt_Data_Schema.php:1557
-#: includes/Services/Receipt_I18n_Labels.php:87
-#: templates/closure.php:119
+#: includes/Services/Receipt_Data_Schema.php:1548
+#: includes/Services/Receipt_I18n_Labels.php:86
+#: templates/closure.php:116
 msgid "Cashiers"
 msgstr "Cajeros"
 
 #: includes/Services/Receipt_Data_Schema.php:1422
-#: includes/Services/Receipt_Data_Schema.php:1520
-#: includes/Services/Receipt_I18n_Labels.php:85
-#: templates/closure.php:65
 msgid "Corrections"
 msgstr "Correcciones"
 
@@ -3846,15 +3854,15 @@ msgid "Approver Name"
 msgstr "Nombre del aprobador"
 
 #: includes/Services/Receipt_Data_Schema.php:1450
-#: includes/Services/Receipt_Data_Schema.php:1575
+#: includes/Services/Receipt_Data_Schema.php:1566
 #: includes/Services/Receipt_I18n_Labels.php:79
 #: includes/Services/Reports_Registry.php:258
-#: templates/closure.php:96
+#: templates/closure.php:93
 msgid "Reason"
 msgstr "Motivo"
 
 #: includes/Services/Receipt_Data_Schema.php:1454
-#: includes/Services/Receipt_Data_Schema.php:1576
+#: includes/Services/Receipt_Data_Schema.php:1567
 msgid "Created (UTC)"
 msgstr "Creado (UTC)"
 
@@ -3920,354 +3928,346 @@ msgstr "Clave del método de pago"
 msgid "Sales"
 msgstr "Ventas"
 
-#: includes/Services/Receipt_Data_Schema.php:1523
+#: includes/Services/Receipt_Data_Schema.php:1522
 msgid "Tax Rate"
 msgstr "Tasa de impuesto"
 
-#: includes/Services/Receipt_Data_Schema.php:1524
-#: includes/Services/Receipt_I18n_Labels.php:90
+#: includes/Services/Receipt_Data_Schema.php:1523
+#: includes/Services/Receipt_I18n_Labels.php:89
 #: includes/Services/Reports_Registry.php:242
 #: templates/closure.php:46
 msgid "Net"
 msgstr "Neto"
 
-#: includes/Services/Receipt_Data_Schema.php:1526
-#: includes/Services/Receipt_I18n_Labels.php:91
+#: includes/Services/Receipt_Data_Schema.php:1525
+#: includes/Services/Receipt_I18n_Labels.php:90
 #: includes/Services/Reports_Registry.php:240
 #: templates/closure.php:48
 msgid "Gross"
 msgstr "Bruto"
 
-#: includes/Services/Receipt_Data_Schema.php:1531
+#: includes/Services/Receipt_Data_Schema.php:1530
 #: includes/Services/Receipt_I18n_Labels.php:50
 msgid "Pieces"
 msgstr "Piezas"
 
-#: includes/Services/Receipt_Data_Schema.php:1550
-msgid "Non-zero Corrections"
-msgstr "Correcciones distintas de cero"
-
-#: includes/Services/Receipt_Data_Schema.php:1554
-msgid "Any Tender Corrected"
-msgstr "Se corrigió algún método de pago"
-
-#: includes/Services/Receipt_Data_Schema.php:1574
+#: includes/Services/Receipt_Data_Schema.php:1565
 msgid "Movement Label"
 msgstr "Etiqueta del movimiento"
 
-#: includes/Services/Receipt_Data_Schema.php:1585
-#: includes/Services/Receipt_I18n_Labels.php:99
-#: templates/closure.php:101
+#: includes/Services/Receipt_Data_Schema.php:1576
+#: includes/Services/Receipt_I18n_Labels.php:98
+#: templates/closure.php:98
 msgid "Voided"
 msgstr "Anulado"
 
-#: includes/Services/Receipt_Data_Schema.php:1589
+#: includes/Services/Receipt_Data_Schema.php:1580
 msgid "Created"
 msgstr "Creado"
 
-#: includes/Services/Receipt_Data_Schema.php:1598
-#: includes/Services/Receipt_Data_Schema.php:1866
+#: includes/Services/Receipt_Data_Schema.php:1589
+#: includes/Services/Receipt_Data_Schema.php:1857
 msgid "Formatted"
 msgstr "Con formato"
 
 #. translators: Gallery template name shown in the admin Template Gallery.
-#: includes/Services/Receipt_Data_Schema.php:1606
+#: includes/Services/Receipt_Data_Schema.php:1597
 #: includes/Templates/Gallery_Registry.php:92
 msgid "Ledger"
 msgstr "Libro"
 
 #. translators: Receipt label for order/document status.
-#: includes/Services/Receipt_Data_Schema.php:1610
-#: includes/Services/Receipt_Data_Schema.php:1664
-#: includes/Services/Receipt_I18n_Labels.php:307
+#: includes/Services/Receipt_Data_Schema.php:1601
+#: includes/Services/Receipt_Data_Schema.php:1655
+#: includes/Services/Receipt_I18n_Labels.php:306
 msgid "Status"
 msgstr "Estado"
 
-#: includes/Services/Receipt_Data_Schema.php:1618
+#: includes/Services/Receipt_Data_Schema.php:1609
 msgid "Total (raw)"
 msgstr "Total (sin formato)"
 
 #. translators: Receipt payment-section heading for amounts already paid by the customer.
-#: includes/Services/Receipt_Data_Schema.php:1622
-#: includes/Services/Receipt_I18n_Labels.php:235
+#: includes/Services/Receipt_Data_Schema.php:1613
+#: includes/Services/Receipt_I18n_Labels.php:234
 #: templates/receipt.php:355
 msgid "Paid"
 msgstr "Pagado"
 
-#: includes/Services/Receipt_Data_Schema.php:1626
+#: includes/Services/Receipt_Data_Schema.php:1617
 msgid "Paid (raw)"
 msgstr "Pagado (sin formato)"
 
-#: includes/Services/Receipt_Data_Schema.php:1630
+#: includes/Services/Receipt_Data_Schema.php:1621
 msgid "Due"
 msgstr "Pendiente"
 
-#: includes/Services/Receipt_Data_Schema.php:1634
+#: includes/Services/Receipt_Data_Schema.php:1625
 msgid "Due (raw)"
 msgstr "Pendiente (sin formato)"
 
-#: includes/Services/Receipt_Data_Schema.php:1642
-#: includes/Services/Receipt_Data_Schema.php:1688
+#: includes/Services/Receipt_Data_Schema.php:1633
+#: includes/Services/Receipt_Data_Schema.php:1679
 msgid "Change (raw)"
 msgstr "Cambio (sin formato)"
 
-#: includes/Services/Receipt_Data_Schema.php:1647
+#: includes/Services/Receipt_Data_Schema.php:1638
 msgid "Ledger payments"
 msgstr "Pagos del libro"
 
-#: includes/Services/Receipt_Data_Schema.php:1652
+#: includes/Services/Receipt_Data_Schema.php:1643
 msgid "ID"
 msgstr "ID"
 
-#: includes/Services/Receipt_Data_Schema.php:1656
+#: includes/Services/Receipt_Data_Schema.php:1647
 #: includes/Services/Reports_Registry.php:244
 msgid "Method"
 msgstr "Método"
 
-#: includes/Services/Receipt_Data_Schema.php:1660
+#: includes/Services/Receipt_Data_Schema.php:1651
 msgid "Kind"
 msgstr "Tipo"
 
-#: includes/Services/Receipt_Data_Schema.php:1672
+#: includes/Services/Receipt_Data_Schema.php:1663
 msgid "Amount (raw)"
 msgstr "Monto (sin formato)"
 
-#: includes/Services/Receipt_Data_Schema.php:1680
+#: includes/Services/Receipt_Data_Schema.php:1671
 msgid "Tendered (raw)"
 msgstr "Monto entregado (sin formato)"
 
-#: includes/Services/Receipt_Data_Schema.php:1693
+#: includes/Services/Receipt_Data_Schema.php:1684
 msgid "Assets"
 msgstr "Recursos"
 
-#: includes/Services/Receipt_Data_Schema.php:1697
+#: includes/Services/Receipt_Data_Schema.php:1688
 msgid "Plugin image folder URL (example pictures)"
 msgstr "URL de la carpeta de imágenes del plugin (imágenes de ejemplo)"
 
-#: includes/Services/Receipt_Data_Schema.php:1702
+#: includes/Services/Receipt_Data_Schema.php:1693
 msgid "Payment"
 msgstr "Pago"
 
-#: includes/Services/Receipt_Data_Schema.php:1706
+#: includes/Services/Receipt_Data_Schema.php:1697
 msgid "State"
 msgstr "Estado"
 
-#: includes/Services/Receipt_Data_Schema.php:1710
+#: includes/Services/Receipt_Data_Schema.php:1701
 msgid "Message"
 msgstr "Mensaje"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1746
+#: includes/Services/Receipt_Data_Schema.php:1737
 msgid "Date & Time"
 msgstr "Fecha y hora"
 
 #. translators: Label for a receipt data field in the template editor.
 #. translators: Receipt label for the sale/order date.
-#: includes/Services/Receipt_Data_Schema.php:1750
-#: includes/Services/Receipt_I18n_Labels.php:109
+#: includes/Services/Receipt_Data_Schema.php:1741
+#: includes/Services/Receipt_I18n_Labels.php:108
 msgid "Date"
 msgstr "Fecha"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1754
+#: includes/Services/Receipt_Data_Schema.php:1745
 #: includes/Services/Receipt_I18n_Labels.php:77
 #: includes/Services/Reports_Registry.php:256
-#: templates/closure.php:96
+#: templates/closure.php:93
 msgid "Time"
 msgstr "Hora"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1758
+#: includes/Services/Receipt_Data_Schema.php:1749
 msgid "Short Date & Time"
 msgstr "Fecha y hora abreviadas"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1762
+#: includes/Services/Receipt_Data_Schema.php:1753
 msgid "Long Date & Time"
 msgstr "Fecha y hora largas"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1766
+#: includes/Services/Receipt_Data_Schema.php:1757
 msgid "Full Date & Time"
 msgstr "Fecha y hora completas"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1770
+#: includes/Services/Receipt_Data_Schema.php:1761
 msgid "Short Date"
 msgstr "Fecha abreviada"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1774
+#: includes/Services/Receipt_Data_Schema.php:1765
 msgid "Long Date"
 msgstr "Fecha larga"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1778
+#: includes/Services/Receipt_Data_Schema.php:1769
 msgid "Full Date"
 msgstr "Fecha completa"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1782
+#: includes/Services/Receipt_Data_Schema.php:1773
 msgid "YYYY-MM-DD"
 msgstr "AAAA-MM-DD"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1786
+#: includes/Services/Receipt_Data_Schema.php:1777
 msgid "DD/MM/YYYY"
 msgstr "DD/MM/AAAA"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1790
+#: includes/Services/Receipt_Data_Schema.php:1781
 msgid "MM/DD/YYYY"
 msgstr "MM/DD/AAAA"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1794
+#: includes/Services/Receipt_Data_Schema.php:1785
 msgid "Weekday Short"
 msgstr "Día de la semana breve"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1798
+#: includes/Services/Receipt_Data_Schema.php:1789
 msgid "Weekday Long"
 msgstr "Día de la semana completo"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1802
+#: includes/Services/Receipt_Data_Schema.php:1793
 msgid "Day"
 msgstr "Día"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1806
+#: includes/Services/Receipt_Data_Schema.php:1797
 msgid "Month Number"
 msgstr "Número de mes"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1810
+#: includes/Services/Receipt_Data_Schema.php:1801
 msgid "Month Short"
 msgstr "Mes breve"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1814
+#: includes/Services/Receipt_Data_Schema.php:1805
 msgid "Month Long"
 msgstr "Mes completo"
 
 #. translators: Label for a receipt data field in the template editor.
-#: includes/Services/Receipt_Data_Schema.php:1818
+#: includes/Services/Receipt_Data_Schema.php:1809
 msgid "Year"
 msgstr "Año"
 
-#: includes/Services/Receipt_Data_Schema.php:1834
+#: includes/Services/Receipt_Data_Schema.php:1825
 msgid "Key"
 msgstr "Clave"
 
-#: includes/Services/Receipt_Data_Schema.php:1843
+#: includes/Services/Receipt_Data_Schema.php:1834
 msgid "First entry"
 msgstr "Primer registro"
 
-#: includes/Services/Receipt_Data_Schema.php:1848
+#: includes/Services/Receipt_Data_Schema.php:1839
 msgid "Cells"
 msgstr "Celdas"
 
-#: includes/Services/Receipt_Data_Schema.php:1854
+#: includes/Services/Receipt_Data_Schema.php:1845
 msgid "Column label"
 msgstr "Etiqueta de columna"
 
-#: includes/Services/Receipt_Data_Schema.php:1858
+#: includes/Services/Receipt_Data_Schema.php:1849
 msgid "Repeats the row heading"
 msgstr "Repite el encabezado de la fila"
 
-#: includes/Services/Receipt_Data_Schema.php:1872
-#: includes/Services/Receipt_Data_Schema.php:1956
+#: includes/Services/Receipt_Data_Schema.php:1863
+#: includes/Services/Receipt_Data_Schema.php:1947
 msgid "Alignment"
 msgstr "Alineación"
 
-#: includes/Services/Receipt_Data_Schema.php:1879
+#: includes/Services/Receipt_Data_Schema.php:1870
 msgid "Rows"
 msgstr "Filas"
 
-#: includes/Services/Receipt_Data_Schema.php:1890
+#: includes/Services/Receipt_Data_Schema.php:1881
 msgid "Mode"
 msgstr "Modo"
 
-#: includes/Services/Receipt_Data_Schema.php:1906
+#: includes/Services/Receipt_Data_Schema.php:1897
 msgid "Session Number"
 msgstr "Número de sesión"
 
-#: includes/Services/Receipt_Data_Schema.php:1910
+#: includes/Services/Receipt_Data_Schema.php:1901
 msgid "Opened At"
 msgstr "Hora de apertura"
 
-#: includes/Services/Receipt_Data_Schema.php:1911
+#: includes/Services/Receipt_Data_Schema.php:1902
 msgid "Closed At"
 msgstr "Hora de cierre"
 
-#: includes/Services/Receipt_Data_Schema.php:1912
+#: includes/Services/Receipt_Data_Schema.php:1903
 msgid "From"
 msgstr "Desde"
 
-#: includes/Services/Receipt_Data_Schema.php:1913
+#: includes/Services/Receipt_Data_Schema.php:1904
 msgid "To"
 msgstr "Hasta"
 
-#: includes/Services/Receipt_Data_Schema.php:1922
+#: includes/Services/Receipt_Data_Schema.php:1913
 #: includes/Templates.php:598
 #: includes/Templates/Gallery_Registry.php:590
 msgid "Report"
 msgstr "Reporte"
 
-#: includes/Services/Receipt_Data_Schema.php:1927
+#: includes/Services/Receipt_Data_Schema.php:1918
 msgid "Title"
 msgstr "Título"
 
-#: includes/Services/Receipt_Data_Schema.php:1931
+#: includes/Services/Receipt_Data_Schema.php:1922
 msgid "Subtitle"
 msgstr "Subtítulo"
 
-#: includes/Services/Receipt_Data_Schema.php:1935
+#: includes/Services/Receipt_Data_Schema.php:1926
 msgid "Scope"
 msgstr "Alcance"
 
-#: includes/Services/Receipt_Data_Schema.php:1941
+#: includes/Services/Receipt_Data_Schema.php:1932
 msgid "Group By"
 msgstr "Agrupar por"
 
-#: includes/Services/Receipt_Data_Schema.php:1947
+#: includes/Services/Receipt_Data_Schema.php:1938
 msgid "Columns"
 msgstr "Columnas"
 
-#: includes/Services/Receipt_Data_Schema.php:1962
+#: includes/Services/Receipt_Data_Schema.php:1953
 msgid "Column Count"
 msgstr "Cantidad de columnas"
 
-#: includes/Services/Receipt_Data_Schema.php:1968
+#: includes/Services/Receipt_Data_Schema.php:1959
 msgid "Groups"
 msgstr "Grupos"
 
-#: includes/Services/Receipt_Data_Schema.php:1977
+#: includes/Services/Receipt_Data_Schema.php:1968
 msgid "Count"
 msgstr "Cantidad"
 
-#: includes/Services/Receipt_Data_Schema.php:1981
+#: includes/Services/Receipt_Data_Schema.php:1972
 msgid "Has Groups"
 msgstr "Tiene grupos"
 
-#: includes/Services/Receipt_Data_Schema.php:1985
+#: includes/Services/Receipt_Data_Schema.php:1976
 msgid "Has Rows"
 msgstr "Tiene filas"
 
-#: includes/Services/Receipt_Data_Schema.php:1989
+#: includes/Services/Receipt_Data_Schema.php:1980
 msgid "Generated At"
 msgstr "Generado el"
 
-#: includes/Services/Receipt_Data_Schema.php:1994
+#: includes/Services/Receipt_Data_Schema.php:1985
 msgid "Is Partial"
 msgstr "Es parcial"
 
-#: includes/Services/Receipt_Data_Schema.php:1998
+#: includes/Services/Receipt_Data_Schema.php:1989
 msgid "Partial Reason"
 msgstr "Motivo del reporte parcial"
 
-#: includes/Services/Receipt_Data_Schema.php:2004
+#: includes/Services/Receipt_Data_Schema.php:1995
 msgid "Is Report Document"
 msgstr "Es documento de reporte"
 
@@ -4339,114 +4339,114 @@ msgid "Approver"
 msgstr "Aprobador"
 
 #: includes/Services/Receipt_I18n_Labels.php:70
-#: templates/closure.php:80
+#: templates/closure.php:77
 msgid "Opening float"
 msgstr "Fondo inicial"
 
 #: includes/Services/Receipt_I18n_Labels.php:76
 #: includes/Services/Reports_Registry.php:221
-#: templates/closure.php:95
+#: templates/closure.php:92
 msgid "Cash movements"
 msgstr "Movimientos de efectivo"
 
 #: includes/Services/Receipt_I18n_Labels.php:81
-#: templates/closure.php:127
+#: templates/closure.php:124
 msgid "Period sales"
 msgstr "Ventas del periodo"
 
 #: includes/Services/Receipt_I18n_Labels.php:82
-#: templates/closure.php:128
+#: templates/closure.php:125
 msgid "Period refunds"
 msgstr "Reembolsos del periodo"
 
-#: includes/Services/Receipt_I18n_Labels.php:86
+#: includes/Services/Receipt_I18n_Labels.php:85
 #: includes/Services/Reports_Registry.php:187
 #: templates/closure.php:40
 msgid "Payment method"
 msgstr "Método de pago"
 
-#: includes/Services/Receipt_I18n_Labels.php:88
+#: includes/Services/Receipt_I18n_Labels.php:87
 msgid "Tax rates"
 msgstr "Tasas de impuestos"
 
-#: includes/Services/Receipt_I18n_Labels.php:89
+#: includes/Services/Receipt_I18n_Labels.php:88
 #: includes/Services/Reports_Registry.php:190
 #: templates/closure.php:45
 msgid "Tax rate"
 msgstr "Tasa de impuesto"
 
-#: includes/Services/Receipt_I18n_Labels.php:92
+#: includes/Services/Receipt_I18n_Labels.php:91
 msgid "Perpetual totals"
 msgstr "Totales acumulados"
 
-#: includes/Services/Receipt_I18n_Labels.php:93
-#: templates/closure.php:129
+#: includes/Services/Receipt_I18n_Labels.php:92
+#: templates/closure.php:126
 msgid "Perpetual sales"
 msgstr "Ventas acumuladas"
 
-#: includes/Services/Receipt_I18n_Labels.php:94
-#: templates/closure.php:130
+#: includes/Services/Receipt_I18n_Labels.php:93
+#: templates/closure.php:127
 msgid "Perpetual refunds"
 msgstr "Reembolsos acumulados"
 
-#: includes/Services/Receipt_I18n_Labels.php:95
+#: includes/Services/Receipt_I18n_Labels.php:94
 msgid "sales not yet on the server"
 msgstr "ventas sin sincronizar"
 
-#: includes/Services/Receipt_I18n_Labels.php:96
+#: includes/Services/Receipt_I18n_Labels.php:95
 msgid "Short"
 msgstr "Faltante"
 
-#: includes/Services/Receipt_I18n_Labels.php:97
+#: includes/Services/Receipt_I18n_Labels.php:96
 msgid "Over"
 msgstr "Sobrante"
 
-#: includes/Services/Receipt_I18n_Labels.php:98
+#: includes/Services/Receipt_I18n_Labels.php:97
 msgid "Exact"
 msgstr "Exacto"
 
-#: includes/Services/Receipt_I18n_Labels.php:100
+#: includes/Services/Receipt_I18n_Labels.php:99
 msgid "Paid in"
 msgstr "Entrada de efectivo"
 
-#: includes/Services/Receipt_I18n_Labels.php:101
+#: includes/Services/Receipt_I18n_Labels.php:100
 msgid "Paid out"
 msgstr "Salida de efectivo"
 
-#: includes/Services/Receipt_I18n_Labels.php:102
+#: includes/Services/Receipt_I18n_Labels.php:101
 msgid "No sale"
 msgstr "Sin venta"
 
 #. translators: Fiscal receipt heading for a void document (a sale cancelled before completion).
-#: includes/Services/Receipt_I18n_Labels.php:103
-#: includes/Services/Receipt_I18n_Labels.php:302
+#: includes/Services/Receipt_I18n_Labels.php:102
+#: includes/Services/Receipt_I18n_Labels.php:301
 msgid "Void"
 msgstr "Anulación"
 
-#: includes/Services/Receipt_I18n_Labels.php:105
+#: includes/Services/Receipt_I18n_Labels.php:104
 msgid "Generated"
 msgstr "Generado"
 
 #. translators: Receipt label for an invoice number.
-#: includes/Services/Receipt_I18n_Labels.php:110
+#: includes/Services/Receipt_I18n_Labels.php:109
 msgid "Invoice No."
 msgstr "No. de factura"
 
 #. translators: Receipt label for a reference code, transaction reference, or document reference.
-#: includes/Services/Receipt_I18n_Labels.php:111
+#: includes/Services/Receipt_I18n_Labels.php:110
 msgid "Reference"
 msgstr "Referencia"
 
 #. translators: Receipt label for one customer tax/VAT/GST identification number.
-#: includes/Services/Receipt_I18n_Labels.php:116
+#: includes/Services/Receipt_I18n_Labels.php:115
 msgid "Customer Tax ID"
 msgstr "RFC del cliente"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number.
 #. translators: Tax identification type label.
+#: includes/Services/Receipt_I18n_Labels.php:117
 #: includes/Services/Receipt_I18n_Labels.php:118
 #: includes/Services/Receipt_I18n_Labels.php:119
-#: includes/Services/Receipt_I18n_Labels.php:120
 #: includes/Services/Tax_Id_Types.php:242
 msgid "VAT Number"
 msgstr "Número de IVA"
@@ -4455,9 +4455,9 @@ msgstr "Número de IVA"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:121
-#: includes/Services/Receipt_I18n_Labels.php:141
-#: includes/Services/Receipt_I18n_Labels.php:170
+#: includes/Services/Receipt_I18n_Labels.php:120
+#: includes/Services/Receipt_I18n_Labels.php:140
+#: includes/Services/Receipt_I18n_Labels.php:169
 #: includes/Services/Tax_Id_Types.php:245
 msgid "ABN"
 msgstr "ABN"
@@ -4466,9 +4466,9 @@ msgstr "ABN"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:122
-#: includes/Services/Receipt_I18n_Labels.php:142
-#: includes/Services/Receipt_I18n_Labels.php:171
+#: includes/Services/Receipt_I18n_Labels.php:121
+#: includes/Services/Receipt_I18n_Labels.php:141
+#: includes/Services/Receipt_I18n_Labels.php:170
 #: includes/Services/Tax_Id_Types.php:248
 msgid "CPF"
 msgstr "CPF"
@@ -4477,9 +4477,9 @@ msgstr "CPF"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:123
-#: includes/Services/Receipt_I18n_Labels.php:143
-#: includes/Services/Receipt_I18n_Labels.php:172
+#: includes/Services/Receipt_I18n_Labels.php:122
+#: includes/Services/Receipt_I18n_Labels.php:142
+#: includes/Services/Receipt_I18n_Labels.php:171
 #: includes/Services/Tax_Id_Types.php:251
 msgid "CNPJ"
 msgstr "CNPJ"
@@ -4488,9 +4488,9 @@ msgstr "CNPJ"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:124
-#: includes/Services/Receipt_I18n_Labels.php:144
-#: includes/Services/Receipt_I18n_Labels.php:173
+#: includes/Services/Receipt_I18n_Labels.php:123
+#: includes/Services/Receipt_I18n_Labels.php:143
+#: includes/Services/Receipt_I18n_Labels.php:172
 #: includes/Services/Tax_Id_Types.php:254
 msgid "GSTIN"
 msgstr "GSTIN"
@@ -4499,16 +4499,16 @@ msgstr "GSTIN"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:125
-#: includes/Services/Receipt_I18n_Labels.php:145
-#: includes/Services/Receipt_I18n_Labels.php:174
+#: includes/Services/Receipt_I18n_Labels.php:124
+#: includes/Services/Receipt_I18n_Labels.php:144
+#: includes/Services/Receipt_I18n_Labels.php:173
 #: includes/Services/Tax_Id_Types.php:257
 msgid "Codice Fiscale"
 msgstr "Codice Fiscale"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:126
+#: includes/Services/Receipt_I18n_Labels.php:125
 #: includes/Services/Tax_Id_Types.php:260
 msgid "Partita IVA"
 msgstr "Partita IVA"
@@ -4517,9 +4517,9 @@ msgstr "Partita IVA"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:127
-#: includes/Services/Receipt_I18n_Labels.php:147
-#: includes/Services/Receipt_I18n_Labels.php:176
+#: includes/Services/Receipt_I18n_Labels.php:126
+#: includes/Services/Receipt_I18n_Labels.php:146
+#: includes/Services/Receipt_I18n_Labels.php:175
 #: includes/Services/Tax_Id_Types.php:263
 msgid "NIF"
 msgstr "NIF"
@@ -4528,16 +4528,16 @@ msgstr "NIF"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:128
-#: includes/Services/Receipt_I18n_Labels.php:148
-#: includes/Services/Receipt_I18n_Labels.php:177
+#: includes/Services/Receipt_I18n_Labels.php:127
+#: includes/Services/Receipt_I18n_Labels.php:147
+#: includes/Services/Receipt_I18n_Labels.php:176
 #: includes/Services/Tax_Id_Types.php:266
 msgid "CUIT"
 msgstr "CUIT"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:129
+#: includes/Services/Receipt_I18n_Labels.php:128
 #: includes/Services/Tax_Id_Types.php:269
 msgid "GST/HST"
 msgstr "GST/HST"
@@ -4546,53 +4546,53 @@ msgstr "GST/HST"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:130
-#: includes/Services/Receipt_I18n_Labels.php:150
-#: includes/Services/Receipt_I18n_Labels.php:179
+#: includes/Services/Receipt_I18n_Labels.php:129
+#: includes/Services/Receipt_I18n_Labels.php:149
+#: includes/Services/Receipt_I18n_Labels.php:178
 #: includes/Services/Tax_Id_Types.php:272
 msgid "EIN"
 msgstr "EIN"
 
 #. translators: Receipt section label for store tax/VAT/GST/business identification numbers.
-#: includes/Services/Receipt_I18n_Labels.php:134
+#: includes/Services/Receipt_I18n_Labels.php:133
 msgid "Tax IDs"
 msgstr "IDs fiscales"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
-#: includes/Services/Receipt_I18n_Labels.php:138
-#: includes/Services/Receipt_I18n_Labels.php:167
+#: includes/Services/Receipt_I18n_Labels.php:137
+#: includes/Services/Receipt_I18n_Labels.php:166
 msgid "VAT ID"
 msgstr "ID de IVA"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
+#: includes/Services/Receipt_I18n_Labels.php:138
 #: includes/Services/Receipt_I18n_Labels.php:139
-#: includes/Services/Receipt_I18n_Labels.php:140
+#: includes/Services/Receipt_I18n_Labels.php:167
 #: includes/Services/Receipt_I18n_Labels.php:168
-#: includes/Services/Receipt_I18n_Labels.php:169
 msgid "VAT No."
 msgstr "No. de IVA"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
-#: includes/Services/Receipt_I18n_Labels.php:146
-#: includes/Services/Receipt_I18n_Labels.php:175
+#: includes/Services/Receipt_I18n_Labels.php:145
+#: includes/Services/Receipt_I18n_Labels.php:174
 msgid "P.IVA"
 msgstr "P.IVA"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
-#: includes/Services/Receipt_I18n_Labels.php:149
-#: includes/Services/Receipt_I18n_Labels.php:178
+#: includes/Services/Receipt_I18n_Labels.php:148
+#: includes/Services/Receipt_I18n_Labels.php:177
 msgid "GST/HST No."
 msgstr "No. de GST/HST"
 
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:151
-#: includes/Services/Receipt_I18n_Labels.php:180
+#: includes/Services/Receipt_I18n_Labels.php:150
+#: includes/Services/Receipt_I18n_Labels.php:179
 #: includes/Services/Tax_Id_Types.php:275
 msgid "USt-IdNr."
 msgstr "USt-IdNr."
@@ -4600,8 +4600,8 @@ msgstr "USt-IdNr."
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:152
-#: includes/Services/Receipt_I18n_Labels.php:181
+#: includes/Services/Receipt_I18n_Labels.php:151
+#: includes/Services/Receipt_I18n_Labels.php:180
 #: includes/Services/Tax_Id_Types.php:278
 msgid "Steuernummer"
 msgstr "Steuernummer"
@@ -4609,8 +4609,8 @@ msgstr "Steuernummer"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:153
-#: includes/Services/Receipt_I18n_Labels.php:182
+#: includes/Services/Receipt_I18n_Labels.php:152
+#: includes/Services/Receipt_I18n_Labels.php:181
 #: includes/Services/Tax_Id_Types.php:281
 msgid "HRB"
 msgstr "HRB"
@@ -4618,8 +4618,8 @@ msgstr "HRB"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:154
-#: includes/Services/Receipt_I18n_Labels.php:183
+#: includes/Services/Receipt_I18n_Labels.php:153
+#: includes/Services/Receipt_I18n_Labels.php:182
 #: includes/Services/Tax_Id_Types.php:284
 msgid "KVK"
 msgstr "KVK"
@@ -4627,8 +4627,8 @@ msgstr "KVK"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:155
-#: includes/Services/Receipt_I18n_Labels.php:184
+#: includes/Services/Receipt_I18n_Labels.php:154
+#: includes/Services/Receipt_I18n_Labels.php:183
 #: includes/Services/Tax_Id_Types.php:287
 msgid "SIRET"
 msgstr "SIRET"
@@ -4636,8 +4636,8 @@ msgstr "SIRET"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:156
-#: includes/Services/Receipt_I18n_Labels.php:185
+#: includes/Services/Receipt_I18n_Labels.php:155
+#: includes/Services/Receipt_I18n_Labels.php:184
 #: includes/Services/Tax_Id_Types.php:290
 msgid "SIREN"
 msgstr "SIREN"
@@ -4645,8 +4645,8 @@ msgstr "SIREN"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:157
-#: includes/Services/Receipt_I18n_Labels.php:186
+#: includes/Services/Receipt_I18n_Labels.php:156
+#: includes/Services/Receipt_I18n_Labels.php:185
 #: includes/Services/Tax_Id_Types.php:293
 msgid "Company No."
 msgstr "No. de empresa"
@@ -4654,39 +4654,39 @@ msgstr "No. de empresa"
 #. translators: Receipt label for a store tax/VAT/GST/business identification number of this type.
 #. translators: Receipt label for a customer tax/VAT/GST/business identification number of this type.
 #. translators: Tax identification type label.
-#: includes/Services/Receipt_I18n_Labels.php:158
-#: includes/Services/Receipt_I18n_Labels.php:187
+#: includes/Services/Receipt_I18n_Labels.php:157
+#: includes/Services/Receipt_I18n_Labels.php:186
 #: includes/Services/Tax_Id_Types.php:296
 msgid "UID"
 msgstr "ID fiscal"
 
 #. translators: Receipt/quote label for the customer or recipient the document was prepared for.
-#: includes/Services/Receipt_I18n_Labels.php:190
+#: includes/Services/Receipt_I18n_Labels.php:189
 msgid "Prepared For"
 msgstr "Preparado para"
 
 #. translators: Receipt label for the staff member/cashier who processed the order.
-#: includes/Services/Receipt_I18n_Labels.php:191
+#: includes/Services/Receipt_I18n_Labels.php:190
 msgid "Processed by"
 msgstr "Procesado por"
 
 #. translators: Receipt/invoice address heading for the billing customer.
-#: includes/Services/Receipt_I18n_Labels.php:194
+#: includes/Services/Receipt_I18n_Labels.php:193
 msgid "Bill To"
 msgstr "Facturar a"
 
 #. translators: Receipt/invoice address heading for the shipping recipient.
-#: includes/Services/Receipt_I18n_Labels.php:195
+#: includes/Services/Receipt_I18n_Labels.php:194
 msgid "Ship To"
 msgstr "Enviar a"
 
 #. translators: Receipt/invoice address heading for the customer being billed.
-#: includes/Services/Receipt_I18n_Labels.php:196
+#: includes/Services/Receipt_I18n_Labels.php:195
 msgid "Billed To"
 msgstr "Facturado a"
 
 #. translators: Receipt table column heading for product/item name.
-#: includes/Services/Receipt_I18n_Labels.php:200
+#: includes/Services/Receipt_I18n_Labels.php:199
 #: includes/Services/Reports_Registry.php:191
 #: includes/Services/Reports_Registry.php:251
 #: templates/receipt.php:227
@@ -4694,169 +4694,169 @@ msgid "Item"
 msgstr "Artículo"
 
 #. translators: Receipt table column heading for quantity.
-#: includes/Services/Receipt_I18n_Labels.php:202
+#: includes/Services/Receipt_I18n_Labels.php:201
 #: includes/Services/Reports_Registry.php:255
 #: templates/receipt.php:228
 msgid "Qty"
 msgstr "Cant."
 
 #. translators: Receipt label for the original or regular product price.
-#: includes/Services/Receipt_I18n_Labels.php:204
+#: includes/Services/Receipt_I18n_Labels.php:203
 msgid "Regular price"
 msgstr "Precio normal"
 
 #. translators: Receipt label for the product selling price before coupons.
-#: includes/Services/Receipt_I18n_Labels.php:205
+#: includes/Services/Receipt_I18n_Labels.php:204
 msgid "Selling price"
 msgstr "Precio de venta"
 
 #. translators: Receipt label for money saved from the regular price.
-#: includes/Services/Receipt_I18n_Labels.php:206
+#: includes/Services/Receipt_I18n_Labels.php:205
 msgid "Savings"
 msgstr "Ahorro"
 
 #. translators: Receipt total-row label for coupon discounts plus savings from regular prices.
-#: includes/Services/Receipt_I18n_Labels.php:207
+#: includes/Services/Receipt_I18n_Labels.php:206
 msgid "Total saved"
 msgstr "Total ahorrado"
 
 #. translators: Receipt table column heading for unit price excluding tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:208
+#: includes/Services/Receipt_I18n_Labels.php:207
 msgid "Unit (excl.)"
 msgstr "Unit. s/IVA"
 
 #. translators: Receipt table column heading for line total excluding tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:209
+#: includes/Services/Receipt_I18n_Labels.php:208
 msgid "Total (excl.)"
 msgstr "Total s/IVA"
 
 #. translators: Packing slip label indicating an item/order has been packed.
-#: includes/Services/Receipt_I18n_Labels.php:211
+#: includes/Services/Receipt_I18n_Labels.php:210
 msgid "Packed"
 msgstr "Empacado"
 
 #. translators: Standalone label used in printed receipt templates — heading above a signature block where the warehouse picker signs/dates the slip.
-#: includes/Services/Receipt_I18n_Labels.php:212
+#: includes/Services/Receipt_I18n_Labels.php:211
 msgid "Packed By"
 msgstr "Empacado por"
 
 #. translators: Standalone label used in printed receipt templates — sublabel under a blank signature line indicating the printed name field.
-#: includes/Services/Receipt_I18n_Labels.php:213
+#: includes/Services/Receipt_I18n_Labels.php:212
 #: includes/Services/Reports_Registry.php:248
 msgid "Name"
 msgstr "Nombre"
 
 #. translators: Short receipt table header for product/item name. Keep very short, ideally 3–8 characters.
-#: includes/Services/Receipt_I18n_Labels.php:216
+#: includes/Services/Receipt_I18n_Labels.php:215
 msgctxt "short receipt table header"
 msgid "Item"
 msgstr "Artículo"
 
 #. translators: Short receipt table header for SKU/reference/product code. Keep very short.
-#: includes/Services/Receipt_I18n_Labels.php:217
+#: includes/Services/Receipt_I18n_Labels.php:216
 msgctxt "short receipt table header"
 msgid "SKU"
 msgstr "SKU"
 
 #. translators: Short receipt table header for quantity. Keep very short.
-#: includes/Services/Receipt_I18n_Labels.php:218
+#: includes/Services/Receipt_I18n_Labels.php:217
 msgctxt "short receipt table header"
 msgid "Qty"
 msgstr "Cant."
 
 #. translators: Short receipt table header for unit price excluding tax/VAT/GST. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:219
+#: includes/Services/Receipt_I18n_Labels.php:218
 msgctxt "short receipt table header"
 msgid "Unit excl."
 msgstr "Unit. s/IVA"
 
 #. translators: Short receipt table header for tax/VAT/GST rate percentage, not tax amount. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:220
+#: includes/Services/Receipt_I18n_Labels.php:219
 msgctxt "short receipt table header: tax rate percentage"
 msgid "Tax %"
 msgstr "IVA %"
 
 #. translators: Short receipt table header for tax/VAT/GST amount, not tax rate. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:221
+#: includes/Services/Receipt_I18n_Labels.php:220
 msgctxt "short receipt table header: tax amount"
 msgid "Tax"
 msgstr "IVA"
 
 #. translators: Short receipt table header for line total including tax/VAT/GST. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:222
+#: includes/Services/Receipt_I18n_Labels.php:221
 msgctxt "short receipt table header"
 msgid "Total incl."
 msgstr "Total c/IVA"
 
 #. translators: Short receipt table header for taxable amount excluding tax/VAT/GST. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:223
+#: includes/Services/Receipt_I18n_Labels.php:222
 msgctxt "short receipt table header"
 msgid "Taxable excl."
 msgstr "Gravable s/IVA"
 
 #. translators: Short receipt table header for taxable amount including tax/VAT/GST. Keep compact for narrow receipt columns.
-#: includes/Services/Receipt_I18n_Labels.php:224
+#: includes/Services/Receipt_I18n_Labels.php:223
 msgctxt "short receipt table header"
 msgid "Taxable incl."
 msgstr "Gravable c/IVA"
 
 #. translators: Receipt total-row label for the subtotal excluding tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:228
+#: includes/Services/Receipt_I18n_Labels.php:227
 msgid "Subtotal (excl. tax)"
 msgstr "Subtotal (sin impuesto)"
 
 #. translators: Receipt total-row label for the total tax/VAT/GST amount.
-#: includes/Services/Receipt_I18n_Labels.php:230
+#: includes/Services/Receipt_I18n_Labels.php:229
 msgid "Total Tax"
 msgstr "Total IVA"
 
 #. translators: Standalone label used in printed receipt templates for tax amounts already included in displayed prices.
-#: includes/Services/Receipt_I18n_Labels.php:231
+#: includes/Services/Receipt_I18n_Labels.php:230
 msgid "Tax included"
 msgstr "Impuestos incluidos"
 
 #. translators: Receipt total-row label for the grand total including tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:233
+#: includes/Services/Receipt_I18n_Labels.php:232
 msgid "Grand Total (incl. tax)"
 msgstr "Total general (con IVA)"
 
 #. translators: Receipt label prefix shown before a payment method, for example "Paid via Cash".
-#: includes/Services/Receipt_I18n_Labels.php:236
+#: includes/Services/Receipt_I18n_Labels.php:235
 msgid "Paid via"
 msgstr "Pagado con"
 
 #. translators: Receipt tax summary label for taxable amount excluding tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:242
+#: includes/Services/Receipt_I18n_Labels.php:241
 msgid "Taxable (excl.)"
 msgstr "Gravable (s/IVA)"
 
 #. translators: Receipt tax summary label for taxable amount including tax/VAT/GST.
-#: includes/Services/Receipt_I18n_Labels.php:244
+#: includes/Services/Receipt_I18n_Labels.php:243
 msgid "Taxable (incl.)"
 msgstr "Gravable (c/IVA)"
 
 #. translators: Document title printed at the top of an invoice template.
 #. translators: Receipt template post type or template option label.
 #. translators: Gallery template name shown in the admin Template Gallery.
-#: includes/Services/Receipt_I18n_Labels.php:247
+#: includes/Services/Receipt_I18n_Labels.php:246
 #: includes/Templates.php:1433
 #: includes/Templates/Gallery_Registry.php:421
 msgid "Invoice"
 msgstr "Factura"
 
 #. translators: Document title printed at the top of a tax invoice/VAT invoice template.
-#: includes/Services/Receipt_I18n_Labels.php:248
+#: includes/Services/Receipt_I18n_Labels.php:247
 msgid "Tax Invoice"
 msgstr "Factura fiscal"
 
 #. translators: Document title for a quotation/estimate, not a receipt or completed purchase.
-#: includes/Services/Receipt_I18n_Labels.php:249
+#: includes/Services/Receipt_I18n_Labels.php:248
 msgid "Quote"
 msgstr "Cotización"
 
 #. translators: Document title printed at the top of a completed sale receipt.
 #. translators: Receipt template post type or template option label.
-#: includes/Services/Receipt_I18n_Labels.php:250
+#: includes/Services/Receipt_I18n_Labels.php:249
 #: includes/Storefront_Receipts.php:140
 #: includes/Templates.php:1432
 #: templates/receipt.php:184
@@ -4872,7 +4872,7 @@ msgstr "Recibo"
 #. translators: Document title for a gift receipt that usually hides prices.
 #. translators: Receipt template post type or template option label.
 #. translators: Gallery template name shown in the admin Template Gallery.
-#: includes/Services/Receipt_I18n_Labels.php:251
+#: includes/Services/Receipt_I18n_Labels.php:250
 #: includes/Templates.php:1434
 #: includes/Templates/Gallery_Registry.php:408
 msgid "Gift Receipt"
@@ -4880,311 +4880,311 @@ msgstr "Recibo para regalo"
 
 #. translators: Document title for a credit note/refund document.
 #. translators: Receipt template post type or template option label.
-#: includes/Services/Receipt_I18n_Labels.php:252
+#: includes/Services/Receipt_I18n_Labels.php:251
 #: includes/Templates.php:1435
 msgid "Credit Note"
 msgstr "Nota de Crédito"
 
 #. translators: Document title for a packing slip used to pick/pack shipped items.
 #. translators: Gallery template name shown in the admin Template Gallery.
-#: includes/Services/Receipt_I18n_Labels.php:253
+#: includes/Services/Receipt_I18n_Labels.php:252
 #: includes/Templates/Gallery_Registry.php:459
 msgid "Packing Slip"
 msgstr "Lista de empaque"
 
 #. translators: Receipt section heading for products returned/refunded from the order.
-#: includes/Services/Receipt_I18n_Labels.php:256
+#: includes/Services/Receipt_I18n_Labels.php:255
 #: templates/receipt.php:325
 msgid "Returned Items"
 msgstr "Artículos devueltos"
 
 #. translators: Receipt label for an amount refunded to the customer.
-#: includes/Services/Receipt_I18n_Labels.php:259
+#: includes/Services/Receipt_I18n_Labels.php:258
 #: includes/Services/Reports_Registry.php:247
 msgid "Refunded"
 msgstr "Reembolsado"
 
 #. translators: Receipt section heading for sale terms and conditions text.
-#: includes/Services/Receipt_I18n_Labels.php:264
+#: includes/Services/Receipt_I18n_Labels.php:263
 msgid "Terms & Conditions"
 msgstr "Términos y condiciones"
 
 #. translators: Receipt section heading for a short merchant message to the customer.
-#: includes/Services/Receipt_I18n_Labels.php:265
+#: includes/Services/Receipt_I18n_Labels.php:264
 msgid "A message for you"
 msgstr "Un mensaje para ti"
 
 #. translators: Standalone label used in printed receipt templates — column heading for invoice meta (issued date, cashier, currency).
-#: includes/Services/Receipt_I18n_Labels.php:266
+#: includes/Services/Receipt_I18n_Labels.php:265
 msgid "Details"
 msgstr "Detalles"
 
 #. translators: Standalone label used in printed receipt templates — date the invoice was issued.
-#: includes/Services/Receipt_I18n_Labels.php:267
+#: includes/Services/Receipt_I18n_Labels.php:266
 msgid "Issued"
 msgstr "Emitida"
 
 #. translators: Standalone label used in printed receipt templates — large amount-due heading on unpaid invoices.
-#: includes/Services/Receipt_I18n_Labels.php:271
+#: includes/Services/Receipt_I18n_Labels.php:270
 msgid "Amount due"
 msgstr "Importe pendiente"
 
 #. translators: Standalone label used in printed receipt templates — section heading for payment instructions on unpaid invoices.
-#: includes/Services/Receipt_I18n_Labels.php:272
+#: includes/Services/Receipt_I18n_Labels.php:271
 msgid "How to pay"
 msgstr "Cómo pagar"
 
 #. translators: Standalone label used in printed receipt templates — subheading for the bank-transfer column under "How to pay".
-#: includes/Services/Receipt_I18n_Labels.php:273
+#: includes/Services/Receipt_I18n_Labels.php:272
 msgid "Bank transfer"
 msgstr "Transferencia bancaria"
 
 #. translators: Standalone label used in printed receipt templates — subheading for the online-payment column under "How to pay".
-#: includes/Services/Receipt_I18n_Labels.php:274
+#: includes/Services/Receipt_I18n_Labels.php:273
 msgid "Pay online"
 msgstr "Pagar en línea"
 
 #. translators: Standalone label used in printed receipt templates — instruction shown next to a pay-now QR code, followed by the payment URL.
-#: includes/Services/Receipt_I18n_Labels.php:275
+#: includes/Services/Receipt_I18n_Labels.php:274
 msgid "Scan the QR code, or visit:"
 msgstr "Escanea el código QR o visita:"
 
 #. translators: Standalone label used in printed receipt templates — bank-transfer field label for the account name.
-#: includes/Services/Receipt_I18n_Labels.php:276
+#: includes/Services/Receipt_I18n_Labels.php:275
 msgid "Account"
 msgstr "Cuenta"
 
 #. translators: Short receipt footer message thanking the customer.
-#: includes/Services/Receipt_I18n_Labels.php:279
+#: includes/Services/Receipt_I18n_Labels.php:278
 msgid "Thank you!"
 msgstr "¡Gracias!"
 
 #. translators: Receipt footer message thanking the customer for shopping at the store.
-#: includes/Services/Receipt_I18n_Labels.php:281
+#: includes/Services/Receipt_I18n_Labels.php:280
 msgid "Thank you for shopping with us!"
 msgstr "¡Gracias por comprar con nosotros!"
 
 #. translators: Receipt footer message thanking the customer for their business.
-#: includes/Services/Receipt_I18n_Labels.php:282
+#: includes/Services/Receipt_I18n_Labels.php:281
 msgid "Thank you for your business."
 msgstr "Gracias por su preferencia."
 
 #. translators: Gift receipt footer explaining the return/exchange period.
-#: includes/Services/Receipt_I18n_Labels.php:283
+#: includes/Services/Receipt_I18n_Labels.php:282
 msgid "Items may be returned or exchanged within 30 days with this receipt."
 msgstr ""
 "Los artículos se pueden devolver o cambiar dentro de los 30 días con este recibo."
 
 #. translators: Quote document footer explaining validity period and that the quote is not a receipt.
-#: includes/Services/Receipt_I18n_Labels.php:284
+#: includes/Services/Receipt_I18n_Labels.php:283
 msgid ""
 "This quote is valid for 30 days from the date of issue. Prices are subject to change after the validity period. This is not a receipt or confirmation of purchase."
 msgstr ""
 "Esta cotización es válida por 30 días a partir de la fecha de emisión. Los precios están sujetos a cambios después del periodo de vigencia. Esto no es un recibo ni una confirmación de compra."
 
 #. translators: Quote document notice clarifying it is not a completed-sale receipt.
-#: includes/Services/Receipt_I18n_Labels.php:285
+#: includes/Services/Receipt_I18n_Labels.php:284
 msgid "This is a quote, not a receipt"
 msgstr "Esto es una cotización, no un recibo"
 
 #. translators: Receipt footer asking the customer to keep the receipt for returns/records.
-#: includes/Services/Receipt_I18n_Labels.php:286
+#: includes/Services/Receipt_I18n_Labels.php:285
 msgid "Please retain this receipt for your records."
 msgstr "Conserve este recibo para sus registros."
 
 #. translators: Kitchen ticket document label for food/drink preparation; keep concise and uppercase if natural in the target language.
-#: includes/Services/Receipt_I18n_Labels.php:289
+#: includes/Services/Receipt_I18n_Labels.php:288
 msgid "KITCHEN"
 msgstr "Cocina"
 
 #. translators: Receipt label for a customer or staff signature line.
-#: includes/Services/Receipt_I18n_Labels.php:292
+#: includes/Services/Receipt_I18n_Labels.php:291
 msgid "Signature"
 msgstr "Firma"
 
 #. translators: Fiscal receipt label for a printed copy of a document.
-#: includes/Services/Receipt_I18n_Labels.php:294
+#: includes/Services/Receipt_I18n_Labels.php:293
 msgid "COPY"
 msgstr "COPIA"
 
 #. translators: Fiscal receipt label for copy number/sequence.
-#: includes/Services/Receipt_I18n_Labels.php:295
+#: includes/Services/Receipt_I18n_Labels.php:294
 msgid "Copy No."
 msgstr "Copia No."
 
 #. translators: Fiscal receipt label marking a document printed again after the original.
-#: includes/Services/Receipt_I18n_Labels.php:296
+#: includes/Services/Receipt_I18n_Labels.php:295
 msgid "Reprint"
 msgstr "Reimprimir"
 
 #. translators: Fiscal receipt label for the time the sale was rung at the till, in the till's own zone.
-#: includes/Services/Receipt_I18n_Labels.php:298
+#: includes/Services/Receipt_I18n_Labels.php:297
 msgid "Sale time"
 msgstr "Hora de venta"
 
 #. translators: Fiscal receipt heading for a refund document (credit note).
-#: includes/Services/Receipt_I18n_Labels.php:299
+#: includes/Services/Receipt_I18n_Labels.php:298
 msgid "Refund"
 msgstr "Reembolso"
 
 #. translators: Refund receipt payment-section heading identifying where money was returned.
-#: includes/Services/Receipt_I18n_Labels.php:301
+#: includes/Services/Receipt_I18n_Labels.php:300
 #: templates/receipt.php:355
 msgid "Refunded to"
 msgstr "Reembolsado a"
 
 #. translators: Fiscal receipt heading for a cancellation document (a completed sale later cancelled).
-#: includes/Services/Receipt_I18n_Labels.php:303
+#: includes/Services/Receipt_I18n_Labels.php:302
 msgid "Cancelled"
 msgstr "Cancelado"
 
 #. translators: Receipt status value meaning the order/document is completed.
-#: includes/Services/Receipt_I18n_Labels.php:308
+#: includes/Services/Receipt_I18n_Labels.php:307
 msgid "Completed"
 msgstr "Completado"
 
 #. translators: Receipt status value meaning the document has been printed.
-#: includes/Services/Receipt_I18n_Labels.php:309
+#: includes/Services/Receipt_I18n_Labels.php:308
 msgid "Printed"
 msgstr "Impreso"
 
 #. translators: Customer-facing display label welcoming the customer.
-#: includes/Services/Receipt_I18n_Labels.php:313
+#: includes/Services/Receipt_I18n_Labels.php:312
 msgid "Welcome"
 msgstr "Te damos la bienvenida"
 
 #. translators: Customer-facing display label used before the first name, as in "Hi {first name}!".
-#: includes/Services/Receipt_I18n_Labels.php:317
+#: includes/Services/Receipt_I18n_Labels.php:316
 msgid "Hi"
 msgstr "Hola"
 
 #. translators: Customer-facing display label heading the item list.
-#: includes/Services/Receipt_I18n_Labels.php:321
+#: includes/Services/Receipt_I18n_Labels.php:320
 msgid "Your items"
 msgstr "Tus artículos"
 
 #. translators: Customer-facing display label for an empty item list.
-#: includes/Services/Receipt_I18n_Labels.php:325
+#: includes/Services/Receipt_I18n_Labels.php:324
 msgid "Your items will appear here"
 msgstr "Tus artículos aparecerán aquí"
 
 #. translators: Customer-facing display label before the savings amount, as in "You saved $15.00".
-#: includes/Services/Receipt_I18n_Labels.php:329
+#: includes/Services/Receipt_I18n_Labels.php:328
 msgid "You saved"
 msgstr "Ahorraste"
 
 #. translators: Customer-facing display label for the amount already paid.
-#: includes/Services/Receipt_I18n_Labels.php:333
+#: includes/Services/Receipt_I18n_Labels.php:332
 msgid "Paid so far"
 msgstr "Pagado hasta ahora"
 
 #. translators: Customer-facing display label prompting card presentation.
-#: includes/Services/Receipt_I18n_Labels.php:337
+#: includes/Services/Receipt_I18n_Labels.php:336
 msgid "Please present your card"
 msgstr "Presenta tu tarjeta"
 
 #. translators: Customer-facing display label for an approved payment.
-#: includes/Services/Receipt_I18n_Labels.php:341
+#: includes/Services/Receipt_I18n_Labels.php:340
 msgid "Approved"
 msgstr "Aprobado"
 
 #. translators: Customer-facing display label for a declined payment.
-#: includes/Services/Receipt_I18n_Labels.php:345
+#: includes/Services/Receipt_I18n_Labels.php:344
 msgid "Declined"
 msgstr "Rechazado"
 
 #. translators: Customer-facing display label after a declined payment.
-#: includes/Services/Receipt_I18n_Labels.php:349
+#: includes/Services/Receipt_I18n_Labels.php:348
 msgid "Please try another card or ask staff"
 msgstr "Prueba con otra tarjeta o pide ayuda al personal"
 
 #. translators: Customer-facing display label confirming full payment.
-#: includes/Services/Receipt_I18n_Labels.php:353
+#: includes/Services/Receipt_I18n_Labels.php:352
 msgid "Paid in full"
 msgstr "Pagado por completo"
 
 #. translators: %s: store tax identification number
-#: includes/Services/Receipt_I18n_Labels.php:379
+#: includes/Services/Receipt_I18n_Labels.php:378
 #, php-format
 msgid "Tax ID: %s"
 msgstr "RFC: %s"
 
 #. translators: %s: store phone number
-#: includes/Services/Receipt_I18n_Labels.php:384
+#: includes/Services/Receipt_I18n_Labels.php:383
 #, php-format
 msgid "Phone: %s"
 msgstr "Teléfono: %s"
 
 #. translators: %s: store email address
-#: includes/Services/Receipt_I18n_Labels.php:389
+#: includes/Services/Receipt_I18n_Labels.php:388
 #, php-format
 msgid "Email: %s"
 msgstr "Correo: %s"
 
 #. translators: %s: payment method name
-#: includes/Services/Receipt_I18n_Labels.php:394
+#: includes/Services/Receipt_I18n_Labels.php:393
 #, php-format
 msgid "Paid via %s"
 msgstr "Pagado con %s"
 
 #. translators: %s: payment method name
-#: includes/Services/Receipt_I18n_Labels.php:399
+#: includes/Services/Receipt_I18n_Labels.php:398
 #, php-format
 msgid "Refunded via %s"
 msgstr "Reembolsado con %s"
 
 #. translators: %s: cashier name
-#: includes/Services/Receipt_I18n_Labels.php:404
+#: includes/Services/Receipt_I18n_Labels.php:403
 #, php-format
 msgid "Served by %s"
 msgstr "Atendido por %s"
 
 #. translators: %s: customer name
-#: includes/Services/Receipt_I18n_Labels.php:409
+#: includes/Services/Receipt_I18n_Labels.php:408
 #, php-format
 msgid "Customer: %s"
 msgstr "Cliente: %s"
 
 #. translators: %s: customer name
-#: includes/Services/Receipt_I18n_Labels.php:414
+#: includes/Services/Receipt_I18n_Labels.php:413
 #, php-format
 msgid "Thank you, %s!"
 msgstr "¡Gracias, %s!"
 
 #. translators: %s: payment transaction ID
 #. translators: %s: order number with # prefix
-#: includes/Services/Receipt_I18n_Labels.php:419
-#: includes/Services/Receipt_I18n_Labels.php:424
+#: includes/Services/Receipt_I18n_Labels.php:418
+#: includes/Services/Receipt_I18n_Labels.php:423
 #, php-format
 msgid "Ref: %s"
 msgstr "Ref.: %s"
 
 #. translators: %s: order number with # prefix
-#: includes/Services/Receipt_I18n_Labels.php:429
+#: includes/Services/Receipt_I18n_Labels.php:428
 #, php-format
 msgid "Order %s"
 msgstr "Pedido %s"
 
 #. translators: %s: product SKU
-#: includes/Services/Receipt_I18n_Labels.php:434
+#: includes/Services/Receipt_I18n_Labels.php:433
 #, php-format
 msgid "SKU: %s"
 msgstr "SKU: %s"
 
 #. translators: %s: line subtotal amount
-#: includes/Services/Receipt_I18n_Labels.php:439
+#: includes/Services/Receipt_I18n_Labels.php:438
 #, php-format
 msgid "Subtotal: %s"
 msgstr "Subtotal: %s"
 
 #. translators: %s: discount amount with minus sign
-#: includes/Services/Receipt_I18n_Labels.php:444
+#: includes/Services/Receipt_I18n_Labels.php:443
 #, php-format
 msgid "Discount: %s"
 msgstr "Descuento: %s"
 
 #. translators: %s: taxable amount
-#: includes/Services/Receipt_I18n_Labels.php:449
+#: includes/Services/Receipt_I18n_Labels.php:448
 #, php-format
 msgid "Taxable: %s"
 msgstr "Gravable: %s"
@@ -5310,7 +5310,7 @@ msgstr "Configuraciones con id %s no encontradas"
 msgid "Can not save settings with id %s"
 msgstr "No se pueden guardar configuraciones con id %s"
 
-#: includes/Services/Settings/Access_Section.php:268
+#: includes/Services/Settings/Access_Section.php:240
 msgid "You do not have permission to update access settings."
 msgstr "No tienes permiso para actualizar los ajustes de acceso."
 
@@ -5368,12 +5368,6 @@ msgstr ""
 msgid "WP Overnight %s PDF could not be generated."
 msgstr "No se pudo generar el PDF de %s de WP Overnight."
 
-#: includes/Services/Unverified_Refund_Guard.php:58
-msgid ""
-"This payment was recorded by hand, so its payment provider never took it and cannot refund it. Refund it to another payment method."
-msgstr ""
-"Este pago se registró manualmente, por lo que el proveedor de pagos nunca lo recibió y no puede reembolsarlo. Haga el reembolso con otro método de pago."
-
 #: includes/Storefront_Receipts.php:38
 msgid "Download receipt (PDF)"
 msgstr "Descargar recibo (PDF)"
@@ -5386,19 +5380,19 @@ msgstr "Descargar recibo del pedido #%s"
 
 #. translators: REST API schema field label or error message.
 #: includes/Sync/Collection_Rules.php:191
-#: tests/includes/Sync/Test_Collection_Rules_Plan.php:304
+#: tests/includes/Sync/Test_Collection_Rules_Plan.php:247
 msgid "Filter orders by POS cashier."
 msgstr "Filtrar pedidos por cajero de POS."
 
 #. translators: REST API schema field label or error message.
 #: includes/Sync/Collection_Rules.php:197
-#: tests/includes/Sync/Test_Collection_Rules_Plan.php:309
+#: tests/includes/Sync/Test_Collection_Rules_Plan.php:252
 msgid "Filter orders by POS store."
 msgstr "Filtrar pedidos por tienda de POS."
 
 #. translators: REST API schema field label or error message.
 #: includes/Sync/Collection_Rules.php:202
-#: tests/includes/Sync/Test_Collection_Rules_Plan.php:314
+#: tests/includes/Sync/Test_Collection_Rules_Plan.php:257
 msgid "Filter orders by POS register."
 msgstr "Filtrar pedidos por caja del POS."
 
@@ -5415,21 +5409,6 @@ msgid ""
 "The WCPOS sync store is not installed yet (initialising or a schema install failed). Retry shortly."
 msgstr ""
 "La tienda de sincronización de WCPOS aún no está instalada (se está inicializando o falló la instalación del esquema). Vuelve a intentarlo en unos momentos."
-
-#: includes/Sync/Integrity_Digest.php:449
-msgid "WCPOS sync integrity checks"
-msgstr "Comprobaciones de integridad de sincronización de WCPOS"
-
-#: includes/Sync/Integrity_Digest.php:469
-msgid "WCPOS sync integrity checks are off on SQLite"
-msgstr ""
-"Las comprobaciones de integridad de sincronización de WCPOS están desactivadas en SQLite"
-
-#: includes/Sync/Integrity_Digest.php:470
-msgid ""
-"The POS still syncs through its change log, but the background integrity check that catches changes made outside WordPress (direct database edits, some imports) does not run on this database. SQLite is not a supported database for WCPOS."
-msgstr ""
-"El POS sigue sincronizándose mediante su registro de cambios, pero la comprobación de integridad en segundo plano, que detecta cambios realizados fuera de WordPress (ediciones directas a la base de datos y algunas importaciones), no se ejecuta en esta base de datos. SQLite no es una base de datos compatible con WCPOS."
 
 #: includes/Sync/Order_Write_Payload.php:435
 msgid "date_created_gmt cannot be more than 24 hours in the future."
@@ -6352,90 +6331,83 @@ msgid ""
 msgstr ""
 "El comprobante del cajero para la bolsa de efectivo: fondo inicial, medios de pago contados, denominaciones, movimientos, nota y líneas de firma. Sin cifras de ventas ni impuestos."
 
-#: includes/Templates/Payment.php:202
+#: includes/Templates/Payment.php:201
 msgid ""
 "Sorry, this order cannot be paid for. The order key is missing or invalid."
 msgstr ""
 "Lo sentimos, esta orden no puede ser procesada. La clave de la orden está faltando o es inválida."
 
-#. translators: Shown on the POS pay page when the cashier's session has expired.
-#: includes/Templates/Payment.php:234
-msgid ""
-"Your session has expired. Close this payment window and open it again."
-msgstr ""
-"Tu sesión ha caducado. Cierra esta ventana de pago y vuelve a abrirla."
-
-#: includes/Templates/Payment.php:257
+#: includes/Templates/Payment.php:220
 msgid ""
 "This order cannot be paid for. Please contact us if you need assistance."
 msgstr ""
 "Este pedido no se puede pagar. Por favor, contáctenos si necesita ayuda."
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:265
+#: includes/Templates/Payment.php:228
 msgid "Pay for order"
 msgstr "Pagar pedido"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:349
+#: includes/Templates/Payment.php:312
 msgid "Checkout Settings"
 msgstr "Configuración de Pago"
 
-#: includes/Templates/Payment.php:355
+#: includes/Templates/Payment.php:318
 msgid ""
 "Scripts and styles may interfere with the custom payment template, use this form to dequeue any problematic scripts."
 msgstr ""
 "Los scripts y estilos pueden interferir con la plantilla de pago personalizada, use este formulario para quitar cualquier script problemático."
 
-#: includes/Templates/Payment.php:357
+#: includes/Templates/Payment.php:320
 msgid "Disable All Styles and Scripts"
 msgstr "Desactivar Todos los Estilos y Scripts"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:360
+#: includes/Templates/Payment.php:323
 msgid "Disable wp_head"
 msgstr "Desactivar wp_head"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:365
+#: includes/Templates/Payment.php:328
 msgid "Disable wp_footer"
 msgstr "Desactivar wp_footer"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:370
+#: includes/Templates/Payment.php:333
 msgid "Disable Selected Styles"
 msgstr "Desactivar Estilos Seleccionados"
 
-#: includes/Templates/Payment.php:377
-#: includes/Templates/Payment.php:389
+#: includes/Templates/Payment.php:340
+#: includes/Templates/Payment.php:352
 msgid "always removed on the POS payment page"
 msgstr "siempre se elimina de la página de pago del POS"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:382
+#: includes/Templates/Payment.php:345
 msgid "Disable Selected Scripts"
 msgstr "Desactivar Scripts Seleccionados"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:395
+#: includes/Templates/Payment.php:358
 msgid "Submit"
 msgstr "Enviar"
 
 #. translators: Short WCPOS UI label; keep concise.
-#: includes/Templates/Payment.php:449
+#: includes/Templates/Payment.php:412
 msgid "Paying as customer"
 msgstr "Pagando como cliente"
 
-#: includes/Templates/Payment.php:550
+#: includes/Templates/Payment.php:513
 #: includes/Template_Router.php:130
 msgid "Sorry, this order is invalid and cannot be paid for."
 msgstr "Lo sentimos, este pedido es inválido y no se puede pagar."
 
-#: includes/Templates/Payment.php:554
+#: includes/Templates/Payment.php:517
 msgid "Sorry, this order has already been paid for."
 msgstr "Lo sentimos, este pedido ya ha sido pagado."
 
-#: includes/Templates/Payment.php:572
+#: includes/Templates/Payment.php:535
 msgid "You do not have permission to modify checkout settings."
 msgstr ""
 "No tiene permiso para modificar las configuraciones de la caja registradora."
@@ -6511,11 +6483,11 @@ msgstr "Intente restablecer a la plantilla de recibo predeterminada"
 msgid "Please contact the site administrator for assistance."
 msgstr "Por favor, contacte al administrador del sitio para obtener ayuda."
 
-#: includes/Templates/Received.php:88
+#: includes/Templates/Received.php:82
 msgid "Sorry, this order is invalid."
 msgstr "Lo sentimos, este pedido es inválido."
 
-#: includes/Templates/Received.php:96
+#: includes/Templates/Received.php:90
 msgid ""
 "Sorry, this order cannot be viewed. The order key is missing or invalid."
 msgstr ""
@@ -6536,7 +6508,7 @@ msgid "Closure %s"
 msgstr "Cierre %s"
 
 #. translators: 1: unsynced sales count, 2: total.
-#: templates/closure.php:139
+#: templates/closure.php:136
 #, php-format
 msgid "%1$s sales not yet on the server · %2$s"
 msgstr "%1$s ventas aún no están en el servidor · %2$s"
