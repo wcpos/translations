@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'استرداد POS #%1$d: تعذّر رد %2$s عبر %3$s — %4$s. أعده بطريقة أخرى.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'استرداد POS: أُعيد %1$s إلى العميل عبر %2$s (المرجع %3$s)، لكن WooCommerce أزال سجل الاسترداد بعد حدوث خطأ: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'أُعيد المبلغ إلى العميل، لكن WooCommerce لم يتمكن من الاحتفاظ بسجل الاسترداد. تحقّق من ملاحظات الطلب قبل المحاولة مرة أخرى.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'دفعة WCPOS %1$s: يفيد مزوّد الدفع بأنه تم تحصيل مبلغ %2$s (المرجع %3$s) بعد أن ألغى جهاز نقطة البيع هذه الدفعة. لم تُحتسب ضمن هذا الطلب: استردّ المبلغ من المزوّد أو سجّل الدفعة في الطلب.',
 		'Cancelling the payment still open on the reader' => 'جارٍ إلغاء الدفعة التي لا تزال مفتوحة على جهاز الدفع',
 		'Choose a reader.' => 'اختر قارئًا.',
 		'This reader is not allowed.' => 'هذا القارئ غير مسموح به.',

@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Pembayaran balik POS #%1$d: %2$s tidak dapat dibuat melalui %3$s — %4$s. Bayar balik dengan cara lain.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Bayaran balik POS: %1$s telah dipulangkan kepada pelanggan melalui %2$s (rujukan %3$s), tetapi WooCommerce kemudian membuang rekod bayaran balik selepas ralat: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Bayaran telah dipulangkan kepada pelanggan, tetapi WooCommerce tidak dapat menyimpan rekod bayaran balik. Semak nota pesanan sebelum mencuba lagi.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Pembayaran WCPOS %1$s: penyedia pembayaran melaporkan bahawa %2$s telah dicaj (rujukan %3$s) selepas pembayaran ini dibatalkan di kaunter. Pembayaran ini tidak dikira dalam pesanan ini: tuntut bayaran balik daripada penyedia atau rekodkan pembayaran pada pesanan.',
 		'Cancelling the payment still open on the reader' => 'Membatalkan bayaran yang masih terbuka pada pembaca kad',
 		'Choose a reader.' => 'Pilih pembaca.',
 		'This reader is not allowed.' => 'Pembaca ini tidak dibenarkan.',

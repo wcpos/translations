@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Rambursare POS #%1$d: suma %2$s nu a putut fi rambursată prin %3$s — %4$s. Ramburseaz-o prin altă metodă.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Rambursare POS: %1$s a fost returnată clientului prin %2$s (referință %3$s), dar WooCommerce a eliminat apoi înregistrarea rambursării după o eroare: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Banii au fost returnați clientului, dar WooCommerce nu a putut păstra înregistrarea rambursării. Verifică notele comenzii înainte de a încerca din nou.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Plata WCPOS %1$s: procesatorul de plăți raportează că a fost încasată suma de %2$s (referința %3$s) după ce plata a fost anulată la casă. Aceasta nu este inclusă în comanda curentă: solicitați rambursarea de la procesator sau înregistrați plata în comandă.',
 		'Cancelling the payment still open on the reader' => 'Se anulează plata încă deschisă pe cititorul de carduri',
 		'Choose a reader.' => 'Alege un cititor.',
 		'This reader is not allowed.' => 'Acest cititor nu este permis.',

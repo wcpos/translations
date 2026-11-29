@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Reembolso POS #%1$d: no se pudo devolver %2$s mediante %3$s — %4$s. Devuélvalo de otra manera.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Reembolso del POS: se devolvió %1$s al cliente mediante %2$s (referencia %3$s), pero WooCommerce eliminó el registro del reembolso después de un error: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Se devolvió el importe al cliente, pero WooCommerce no pudo conservar el registro del reembolso. Revisá las notas del pedido antes de volver a intentarlo.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Pago %1$s de WCPOS: el proveedor de pagos informa que se cobró %2$s (referencia %3$s) después de que la caja anulara este pago. No está contabilizado en este pedido: reembolsalo en el proveedor o registrá el pago en el pedido.',
 		'Cancelling the payment still open on the reader' => 'Cancelando el pago que sigue abierto en el lector',
 		'Choose a reader.' => 'Elegí un lector.',
 		'This reader is not allowed.' => 'No se permite usar este lector.',

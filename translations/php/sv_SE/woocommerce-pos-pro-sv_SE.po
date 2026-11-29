@@ -416,16 +416,16 @@ msgstr "Den här betalningen väntar inte längre på svar."
 msgid "This payment provider does not support that operation."
 msgstr "Den här betalningsleverantören stöder inte åtgärden."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Ogiltig webhook-leverantör."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Betalningsmetoden hittades inte."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "Betalningsleverantörens adapter returnerade en oanvändbar verifiering."
@@ -737,21 +737,21 @@ msgstr ""
 "Den ursprungliga betalningsmetoden är inte tillgänglig för återbetalningar."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Inget har ännu debiterats för den här beställningen, så det finns inget att återbetala."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Det här beloppet kan inte återbetalas via den ursprungliga betalningsmetoden för de registrerade betalningarna."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -759,18 +759,26 @@ msgstr ""
 "POS-återbetalning nr %1$d: %2$s kunde inte återbetalas via %3$s — %4$s. Återbetala på ett annat sätt."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "POS-återbetalning: %1$s återbetalades till kunden via %2$s (referens %3$s), men WooCommerce tog sedan bort återbetalningsposten efter ett fel: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Beloppet återbetalades till kunden, men WooCommerce kunde inte behålla återbetalningsposten. Kontrollera orderanteckningarna innan du försöker igen."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"WCPOS-betalning %1$s: betalningsleverantören rapporterar att %2$s debiterades (referens %3$s) efter att betalningen makulerats i kassan. Den har inte räknats med i den här beställningen: återbetala beloppet hos leverantören eller registrera betalningen på beställningen."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

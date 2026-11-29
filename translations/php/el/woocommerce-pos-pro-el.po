@@ -419,16 +419,16 @@ msgstr "Δεν αναμένεται πλέον απάντηση για αυτή�
 msgid "This payment provider does not support that operation."
 msgstr "Αυτός ο πάροχος πληρωμών δεν υποστηρίζει αυτήν την ενέργεια."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Μη έγκυρος πάροχος webhook."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Δεν βρέθηκε μέθοδος πληρωμής."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "Ο προσαρμογέας του παρόχου πληρωμών επέστρεψε μη αξιοποιήσιμη επαλήθευση."
@@ -744,21 +744,21 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Η αρχική πύλη πληρωμής δεν είναι διαθέσιμη για επιστροφές χρημάτων."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Δεν έχει εισπραχθεί ακόμη κανένα ποσό για αυτή την παραγγελία, επομένως δεν υπάρχει ποσό προς επιστροφή."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Οι καταγεγραμμένες πληρωμές δεν επιτρέπουν την επιστροφή αυτού του ποσού μέσω της αρχικής μεθόδου πληρωμής."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -766,18 +766,26 @@ msgstr ""
 "Επιστροφή χρημάτων POS #%1$d: Δεν ήταν δυνατή η επιστροφή του ποσού %2$s μέσω %3$s — %4$s. Επιστρέψτε το με άλλο τρόπο."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "Επιστροφή χρημάτων POS: το ποσό %1$s επιστράφηκε στον πελάτη μέσω %2$s (αναφορά %3$s), αλλά στη συνέχεια το WooCommerce αφαίρεσε την εγγραφή επιστροφής λόγω σφάλματος: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Το ποσό επιστράφηκε στον πελάτη, αλλά το WooCommerce δεν μπόρεσε να διατηρήσει την εγγραφή επιστροφής χρημάτων. Ελέγξτε τις σημειώσεις της παραγγελίας πριν δοκιμάσετε ξανά."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"Πληρωμή WCPOS %1$s: ο πάροχος πληρωμών αναφέρει ότι χρεώθηκε το ποσό %2$s (αναφορά %3$s), αφού το ταμείο ακύρωσε αυτή την πληρωμή. Δεν έχει συνυπολογιστεί σε αυτή την παραγγελία: επιστρέψτε το ποσό μέσω του παρόχου ή καταχωρίστε την πληρωμή στην παραγγελία."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

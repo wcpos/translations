@@ -417,16 +417,16 @@ msgstr "Deze betaling wacht niet meer op een antwoord."
 msgid "This payment provider does not support that operation."
 msgstr "Deze betaaldienstverlener ondersteunt deze bewerking niet."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Ongeldige webhookprovider."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Betaalmethode niet gevonden."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "De adapter van de betaaldienstverlener heeft een onbruikbaar verificatieresultaat geretourneerd."
@@ -743,21 +743,21 @@ msgstr ""
 "De oorspronkelijke betaalgateway is niet beschikbaar voor terugbetalingen."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Er is nog niets geïncasseerd voor deze bestelling, dus er valt niets terug te betalen."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Met de geregistreerde betalingen kan dit bedrag niet via de oorspronkelijke betaalmethode worden terugbetaald."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -765,18 +765,26 @@ msgstr ""
 "POS-terugbetaling #%1$d: %2$s kon niet via %3$s worden verwerkt — %4$s. Betaal het bedrag op een andere manier terug."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "POS-terugbetaling: %1$s is via %2$s terugbetaald aan de klant (referentie %3$s), maar WooCommerce heeft de terugbetalingsregistratie daarna verwijderd vanwege een fout: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Het bedrag is terugbetaald aan de klant, maar WooCommerce kon de terugbetalingsregistratie niet bewaren. Controleer de bestelnotities voordat je het opnieuw probeert."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"WCPOS-betaling %1$s: de betalingsprovider meldt dat %2$s is afgeschreven (referentie %3$s) nadat deze betaling bij de kassa was geannuleerd. De betaling is niet meegerekend in deze bestelling: vraag een terugbetaling aan bij de provider of registreer de betaling bij de bestelling."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

@@ -416,16 +416,16 @@ msgstr "Khoản thanh toán này không còn chờ phản hồi nữa."
 msgid "This payment provider does not support that operation."
 msgstr "Nhà cung cấp thanh toán này không hỗ trợ thao tác đó."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Nhà cung cấp webhook không hợp lệ."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Không tìm thấy phương thức thanh toán."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "Bộ chuyển đổi của nhà cung cấp thanh toán đã trả về kết quả xác minh không thể sử dụng."
@@ -741,21 +741,21 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Cổng thanh toán gốc không khả dụng để hoàn tiền."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Đơn hàng này chưa ghi nhận khoản thanh toán nào, nên không có gì để hoàn tiền."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Các khoản thanh toán đã ghi nhận không thể hoàn lại số tiền này qua phương thức ban đầu."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -763,18 +763,26 @@ msgstr ""
 "Hoàn tiền POS #%1$d: Không thể hoàn lại %2$s qua %3$s — %4$s. Hãy hoàn tiền bằng cách khác."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "Hoàn tiền POS: %1$s đã được trả lại cho khách hàng qua %2$s (mã tham chiếu %3$s), nhưng WooCommerce đã xóa bản ghi hoàn tiền sau một lỗi: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Tiền đã được trả lại cho khách hàng nhưng WooCommerce không thể lưu bản ghi hoàn tiền. Hãy kiểm tra ghi chú đơn hàng trước khi thử lại."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"Thanh toán WCPOS %1$s: nhà cung cấp thanh toán báo đã thu %2$s (mã tham chiếu %3$s) sau khi khoản thanh toán này bị hủy tại quầy. Khoản này chưa được tính vào đơn hàng: hãy hoàn tiền qua nhà cung cấp hoặc ghi nhận khoản thanh toán trong đơn hàng."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

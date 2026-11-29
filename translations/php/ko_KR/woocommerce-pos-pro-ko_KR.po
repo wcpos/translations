@@ -412,16 +412,16 @@ msgstr "이 결제는 더 이상 응답을 기다리고 있지 않습니다."
 msgid "This payment provider does not support that operation."
 msgstr "이 결제 제공업체는 해당 작업을 지원하지 않습니다."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "유효하지 않은 웹훅 제공업체입니다."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "결제 수단을 찾을 수 없습니다."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr "결제 제공업체 어댑터가 사용할 수 없는 검증 결과를 반환했습니다."
 
@@ -721,37 +721,45 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "원래 결제 게이트웨이는 환불에 사용할 수 없습니다."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr "이 주문에 대해 아직 결제된 금액이 없어 환불할 금액이 없습니다."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr "기록된 결제로는 원래 결제 수단을 통해 이 금액을 환불할 수 없습니다."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
 msgstr "POS 환불 #%1$d: %3$s에서 %2$s 환불에 실패했습니다 — %4$s. 다른 방법으로 환불하십시오."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "POS 환불: %1$s이(가) %2$s을(를) 통해 고객에게 반환되었습니다(참조 번호 %3$s). 하지만 오류가 발생한 후 WooCommerce에서 환불 기록을 삭제했습니다: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "환불 금액은 고객에게 반환되었지만 WooCommerce에서 환불 기록을 보관하지 못했습니다. 다시 시도하기 전에 주문 메모를 확인하세요."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"WCPOS 결제 %1$s: 결제 대행사가 계산대에서 이 결제를 취소한 후 %2$s이(가) 청구되었다고 보고했습니다(참조 번호 %3$s). 이 금액은 이 주문에 포함되지 않았습니다. 결제 대행사에서 환불하거나 주문에 결제를 기록하세요."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

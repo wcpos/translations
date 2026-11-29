@@ -418,16 +418,16 @@ msgstr "Bu ödeme artık yanıt beklemiyor."
 msgid "This payment provider does not support that operation."
 msgstr "Bu ödeme sağlayıcısı bu işlemi desteklemiyor."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Geçersiz webhook sağlayıcısı."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Ödeme yöntemi bulunamadı."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr "Ödeme sağlayıcısı adaptörü kullanılamaz bir doğrulama döndürdü."
 
@@ -736,21 +736,21 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Orijinal ödeme yöntemi iadeler için kullanılamıyor."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Bu sipariş için henüz herhangi bir tahsilat yapılmadı, bu nedenle iade edilecek bir tutar yok."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Kaydedilen ödemeler bu tutarın orijinal yöntemle iade edilmesine izin vermiyor."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -758,18 +758,26 @@ msgstr ""
 "POS iadesi #%1$d: %2$s, %3$s üzerinden iade edilemedi — %4$s. Başka bir yolla iade edin."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "POS iadesi: %1$s, %2$s aracılığıyla müşteriye iade edildi (referans %3$s), ancak WooCommerce bir hatanın ardından iade kaydını kaldırdı: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Tutar müşteriye iade edildi ancak WooCommerce iade kaydını saklayamadı. Yeniden denemeden önce sipariş notlarını kontrol edin."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"WCPOS ödemesi %1$s: ödeme sağlayıcısı, ödeme kasada iptal edildikten sonra %2$s tutarının tahsil edildiğini bildiriyor (referans %3$s). Bu tutar bu siparişe eklenmedi: sağlayıcıdan iade alın veya ödemeyi siparişe kaydedin."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

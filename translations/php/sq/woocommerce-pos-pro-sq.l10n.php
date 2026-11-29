@@ -166,6 +166,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Rimbursimi POS #%1$d: %2$s nuk mund të ktheheshin përmes %3$s — %4$s. Kthejini në një mënyrë tjetër.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Rimbursim POS: %1$s iu kthye klientit përmes %2$s (referenca %3$s), por WooCommerce e hoqi më pas regjistrimin e rimbursimit pas një gabimi: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Paratë iu kthyen klientit, por WooCommerce nuk mundi ta ruante regjistrimin e rimbursimit. Kontrolloni shënimet e porosisë përpara se të provoni sërish.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Pagesa WCPOS %1$s: ofruesi i pagesave njofton se është arkëtuar %2$s (referenca %3$s) pasi kjo pagesë u anulua në arkë. Nuk është llogaritur në këtë porosi: kërkoni rimbursim te ofruesi ose regjistrojeni pagesën në porosi.',
 		'Cancelling the payment still open on the reader' => 'Po anulohet pagesa që është ende e hapur në lexues',
 		'Choose a reader.' => 'Zgjidhni një lexues.',
 		'This reader is not allowed.' => 'Ky lexues nuk lejohet.',

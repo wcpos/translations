@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Hoàn tiền POS #%1$d: Không thể hoàn lại %2$s qua %3$s — %4$s. Hãy hoàn tiền bằng cách khác.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Hoàn tiền POS: %1$s đã được trả lại cho khách hàng qua %2$s (mã tham chiếu %3$s), nhưng WooCommerce đã xóa bản ghi hoàn tiền sau một lỗi: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Tiền đã được trả lại cho khách hàng nhưng WooCommerce không thể lưu bản ghi hoàn tiền. Hãy kiểm tra ghi chú đơn hàng trước khi thử lại.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Thanh toán WCPOS %1$s: nhà cung cấp thanh toán báo đã thu %2$s (mã tham chiếu %3$s) sau khi khoản thanh toán này bị hủy tại quầy. Khoản này chưa được tính vào đơn hàng: hãy hoàn tiền qua nhà cung cấp hoặc ghi nhận khoản thanh toán trong đơn hàng.',
 		'Cancelling the payment still open on the reader' => 'Đang hủy khoản thanh toán vẫn còn mở trên thiết bị đọc',
 		'Choose a reader.' => 'Chọn đầu đọc.',
 		'This reader is not allowed.' => 'Không được phép dùng đầu đọc này.',

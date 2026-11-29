@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'بازپرداخت POS شمارهٔ %1$d: بازگرداندن %2$s از طریق %3$s ممکن نشد — %4$s. آن را به روش دیگری بازگردانید.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'بازپرداخت POS: مبلغ %1$s از طریق %2$s به مشتری بازگردانده شد (شناسه مرجع %3$s)، اما WooCommerce پس از بروز خطا، سابقه بازپرداخت را حذف کرد: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'مبلغ به مشتری بازگردانده شد، اما WooCommerce نتوانست سابقه بازپرداخت را نگه دارد. پیش از تلاش دوباره، یادداشت‌های سفارش را بررسی کنید.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'پرداخت WCPOS %1$s: ارائه‌دهنده پرداخت گزارش می‌دهد که پس از لغو این پرداخت در صندوق، مبلغ %2$s (شناسه مرجع %3$s) کسر شده است. این مبلغ در این سفارش محاسبه نشده است: آن را از ارائه‌دهنده پس بگیرید یا پرداخت را در سفارش ثبت کنید.',
 		'Cancelling the payment still open on the reader' => 'لغو پرداختی که هنوز در کارت‌خوان باز است',
 		'Choose a reader.' => 'یک کارت‌خوان انتخاب کنید.',
 		'This reader is not allowed.' => 'استفاده از این کارت‌خوان مجاز نیست.',

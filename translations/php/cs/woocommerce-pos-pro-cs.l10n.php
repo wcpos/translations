@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'Vrácení platby POS #%1$d: částku %2$s nebylo možné vrátit přes %3$s — %4$s. Vraťte ji jiným způsobem.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Vrácení platby z POS: částka %1$s byla vrácena zákazníkovi přes %2$s (reference %3$s), ale WooCommerce po chybě odstranil záznam o vrácení: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Částka byla zákazníkovi vrácena, ale WooCommerce nedokázal uchovat záznam o vrácení. Než to zkusíte znovu, zkontrolujte poznámky k objednávce.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Platba %1$s ve WCPOS: poskytovatel plateb uvádí, že po stornu této platby na pokladně byla stržena částka %2$s (reference %3$s). Tato platba se do této objednávky nezapočítává: vraťte částku u poskytovatele nebo platbu zaznamenejte v objednávce.',
 		'Cancelling the payment still open on the reader' => 'Ruší se platba, která je na čtečce stále otevřená',
 		'Choose a reader.' => 'Vyberte čtečku.',
 		'This reader is not allowed.' => 'Tato čtečka není povolena.',

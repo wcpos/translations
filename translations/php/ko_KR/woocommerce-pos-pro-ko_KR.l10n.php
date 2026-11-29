@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS 환불 #%1$d: %3$s에서 %2$s 환불에 실패했습니다 — %4$s. 다른 방법으로 환불하십시오.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS 환불: %1$s이(가) %2$s을(를) 통해 고객에게 반환되었습니다(참조 번호 %3$s). 하지만 오류가 발생한 후 WooCommerce에서 환불 기록을 삭제했습니다: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => '환불 금액은 고객에게 반환되었지만 WooCommerce에서 환불 기록을 보관하지 못했습니다. 다시 시도하기 전에 주문 메모를 확인하세요.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS 결제 %1$s: 결제 대행사가 계산대에서 이 결제를 취소한 후 %2$s이(가) 청구되었다고 보고했습니다(참조 번호 %3$s). 이 금액은 이 주문에 포함되지 않았습니다. 결제 대행사에서 환불하거나 주문에 결제를 기록하세요.',
 		'Cancelling the payment still open on the reader' => '리더기에서 아직 열려 있는 결제를 취소하는 중',
 		'Choose a reader.' => '리더를 선택하십시오.',
 		'This reader is not allowed.' => '이 리더는 허용되지 않습니다.',

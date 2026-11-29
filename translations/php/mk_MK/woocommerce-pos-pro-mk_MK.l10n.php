@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS поврат #%1$d: %2$s не може да се врати преку %3$s — %4$s. Вратете ја сумата на друг начин.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS рефундација: %1$s му беа вратени на купувачот преку %2$s (референца %3$s), но WooCommerce потоа ја отстрани евиденцијата за рефундацијата поради грешка: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Парите му беа вратени на купувачот, но WooCommerce не можеше да ја зачува евиденцијата за рефундацијата. Проверете ги белешките за нарачката пред повторен обид.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'Плаќање %1$s од WCPOS: давателот на плаќања известува дека е наплатен износ од %2$s (референца %3$s) откако касата го поништила ова плаќање. Тоа не е вклучено во нарачката: побарајте враќање на средствата од давателот или евидентирајте го плаќањето во нарачката.',
 		'Cancelling the payment still open on the reader' => 'Се откажува плаќањето што сè уште е отворено на читачот',
 		'Choose a reader.' => 'Изберете читач.',
 		'This reader is not allowed.' => 'Овој читач не е дозволен.',

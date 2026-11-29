@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS iadesi #%1$d: %2$s, %3$s üzerinden iade edilemedi — %4$s. Başka bir yolla iade edin.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS iadesi: %1$s, %2$s aracılığıyla müşteriye iade edildi (referans %3$s), ancak WooCommerce bir hatanın ardından iade kaydını kaldırdı: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Tutar müşteriye iade edildi ancak WooCommerce iade kaydını saklayamadı. Yeniden denemeden önce sipariş notlarını kontrol edin.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS ödemesi %1$s: ödeme sağlayıcısı, ödeme kasada iptal edildikten sonra %2$s tutarının tahsil edildiğini bildiriyor (referans %3$s). Bu tutar bu siparişe eklenmedi: sağlayıcıdan iade alın veya ödemeyi siparişe kaydedin.',
 		'Cancelling the payment still open on the reader' => 'Kart okuyucuda hâlâ açık olan ödeme iptal ediliyor',
 		'Choose a reader.' => 'Bir okuyucu seçin.',
 		'This reader is not allowed.' => 'Bu okuyucuya izin verilmiyor.',

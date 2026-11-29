@@ -416,16 +416,16 @@ msgstr "Tato platba již nečeká na odpověď."
 msgid "This payment provider does not support that operation."
 msgstr "Tento poskytovatel plateb tuto operaci nepodporuje."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Neplatný poskytovatel webhooku."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Platební metoda nebyla nalezena."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr "Adaptér poskytovatele plateb vrátil nepoužitelné ověření."
 
@@ -736,20 +736,20 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Původní platební brána není pro vrácení plateb dostupná."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Z této objednávky zatím nebyla přijata žádná platba, takže není co vracet."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr "Zaznamenané platby neumožňují vrátit tuto částku původním způsobem."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -757,18 +757,26 @@ msgstr ""
 "Vrácení platby POS #%1$d: částku %2$s nebylo možné vrátit přes %3$s — %4$s. Vraťte ji jiným způsobem."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "Vrácení platby z POS: částka %1$s byla vrácena zákazníkovi přes %2$s (reference %3$s), ale WooCommerce po chybě odstranil záznam o vrácení: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Částka byla zákazníkovi vrácena, ale WooCommerce nedokázal uchovat záznam o vrácení. Než to zkusíte znovu, zkontrolujte poznámky k objednávce."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"Platba %1$s ve WCPOS: poskytovatel plateb uvádí, že po stornu této platby na pokladně byla stržena částka %2$s (reference %3$s). Tato platba se do této objednávky nezapočítává: vraťte částku u poskytovatele nebo platbu zaznamenejte v objednávce."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

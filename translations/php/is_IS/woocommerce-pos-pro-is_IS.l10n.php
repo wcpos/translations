@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS-endurgreiðsla #%1$d: Ekki tókst að endurgreiða %2$s með %3$s — %4$s. Endurgreiddu með öðrum hætti.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'Endurgreiðsla í POS: %1$s var endurgreitt viðskiptavininum í gegnum %2$s (tilvísun %3$s), en WooCommerce fjarlægði síðan endurgreiðslufærsluna eftir villu: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Upphæðin var endurgreidd viðskiptavininum, en WooCommerce gat ekki varðveitt endurgreiðslufærsluna. Athugaðu pantanaskýringar áður en þú reynir aftur.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS-greiðsla %1$s: greiðsluþjónustan tilkynnir að %2$s hafi verið skuldfært (tilvísun %3$s) eftir að greiðslan var ógilt í afgreiðslukassanum. Hún er ekki talin með í þessari pöntun: endurgreiðið hana hjá þjónustuaðilanum eða skráið greiðsluna á pöntunina.',
 		'Cancelling the payment still open on the reader' => 'Hætti við greiðsluna sem er enn opin á lesaranum',
 		'Choose a reader.' => 'Veldu kortalesara.',
 		'This reader is not allowed.' => 'Þessi kortalesari er ekki leyfður.',
