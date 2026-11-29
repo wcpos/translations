@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS grąžinimas #%1$d: per %3$s nepavyko grąžinti %2$s — %4$s. Grąžinkite kitu būdu.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS grąžinimas: klientui per %2$s grąžinta %1$s (nuoroda %3$s), tačiau po klaidos WooCommerce pašalino grąžinimo įrašą: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Pinigai klientui grąžinti, tačiau WooCommerce negalėjo išsaugoti grąžinimo įrašo. Prieš bandydami dar kartą, patikrinkite užsakymo pastabas.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS mokėjimas %1$s: mokėjimo teikėjas praneša, kad nuskaičiuota %2$s (nuoroda %3$s) po to, kai mokėjimas kasoje buvo anuliuotas. Suma neįtraukta į užsakymą: grąžinkite ją per teikėją arba įrašykite į užsakymą.',
 		'Cancelling the payment still open on the reader' => 'Atšaukiamas mokėjimas, kuris skaitytuve vis dar atidarytas',
 		'Choose a reader.' => 'Pasirinkite skaitytuvą.',
 		'This reader is not allowed.' => 'Šis skaitytuvas neleidžiamas.',

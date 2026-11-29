@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'ការសងប្រាក់វិញ POS #%1$d៖ មិនអាចសង %2$s តាមរយៈ %3$s បានទេ — %4$s។ សងតាមវិធីផ្សេង។',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'ការសងប្រាក់ POS៖ បានសង %1$s ទៅអតិថិជនតាមរយៈ %2$s (លេខយោង %3$s) ប៉ុន្តែ WooCommerce បានលុបកំណត់ត្រាសងប្រាក់បន្ទាប់ពីមានកំហុស៖ %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'បានសងប្រាក់ទៅអតិថិជនហើយ ប៉ុន្តែ WooCommerce មិនអាចរក្សាទុកកំណត់ត្រាសងប្រាក់បានទេ។ សូមពិនិត្យកំណត់ចំណាំការបញ្ជាទិញមុនពេលព្យាយាមម្ដងទៀត។',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'ការទូទាត់ WCPOS %1$s៖ អ្នកផ្តល់សេវារាយការណ៍ថាបានគិតប្រាក់ %2$s (លេខយោង %3$s) បន្ទាប់ពីការទូទាត់ត្រូវបានបោះបង់នៅកន្លែងគិតលុយ។ វាមិនត្រូវបានរាប់បញ្ចូលក្នុងការបញ្ជាទិញទេ៖ សងប្រាក់វិញតាមរយៈអ្នកផ្តល់សេវា ឬកត់ត្រាក្នុងការបញ្ជាទិញ។',
 		'Cancelling the payment still open on the reader' => 'កំពុងបោះបង់ការទូទាត់ដែលនៅបើកលើឧបករណ៍អាន',
 		'Choose a reader.' => 'ជ្រើសរើសឧបករណ៍អានមួយ។',
 		'This reader is not allowed.' => 'មិនអនុញ្ញាតឱ្យប្រើឧបករណ៍អាននេះទេ។',

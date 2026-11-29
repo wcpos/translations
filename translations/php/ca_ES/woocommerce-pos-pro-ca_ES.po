@@ -418,16 +418,16 @@ msgstr "Aquest pagament ja no està esperant una resposta."
 msgid "This payment provider does not support that operation."
 msgstr "Aquest proveïdor de pagament no admet aquesta operació."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Proveïdor de webhook no vàlid."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "No s'ha trobat el mètode de pagament."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "L'adaptador del proveïdor de pagaments ha retornat una verificació no utilitzable."
@@ -742,21 +742,21 @@ msgstr ""
 "La passarel·la de pagament original no està disponible per a devolucions."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Encara no s’ha cobrat cap import d’aquesta comanda, així que no hi ha res a reemborsar."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Els pagaments registrats no permeten retornar aquest import mitjançant el mètode original."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -764,18 +764,26 @@ msgstr ""
 "Reemborsament POS #%1$d: no s'ha pogut retornar %2$s mitjançant %3$s — %4$s. Retorna aquest import d'una altra manera."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "Reemborsament del POS: s'han retornat %1$s al client mitjançant %2$s (referència %3$s), però WooCommerce ha eliminat el registre del reemborsament després d'un error: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "S'ha retornat l'import al client, però WooCommerce no ha pogut conservar el registre del reemborsament. Reviseu les notes de la comanda abans de tornar-ho a provar."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"Pagament %1$s de WCPOS: el proveïdor indica que s’han cobrat %2$s (referència %3$s) després d’anul·lar aquest pagament a la caixa. No s’ha comptat en aquesta comanda: reemborseu-lo amb el proveïdor o registreu-lo a la comanda."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

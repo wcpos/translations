@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS返金 #%1$d: %2$sを%3$sで返金できませんでした — %4$s。別の方法で返金してください。',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS返金：%1$sは%2$sを通じてお客様に返金されました（参照番号：%3$s）。しかし、エラーの後、WooCommerceは返金記録を削除しました：%4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => '返金はお客様に行われましたが、WooCommerceは返金記録を保持できませんでした。再試行する前に注文メモを確認してください。',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS 決済 %1$s：決済サービスから、レジで決済を取り消した後に %2$s（参照番号 %3$s）が請求されたと報告されています。この注文には計上されていません。サービスで返金するか、注文に記録してください。',
 		'Cancelling the payment still open on the reader' => 'リーダーで処理中の支払いをキャンセルしています',
 		'Choose a reader.' => 'リーダーを選択してください。',
 		'This reader is not allowed.' => 'このリーダーは使用できません。',

@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS-refusjon #%1$d: %2$s kunne ikke refunderes via %3$s — %4$s. Refunder på en annen måte.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS-refusjon: %1$s ble tilbakebetalt til kunden via %2$s (referanse %3$s), men WooCommerce fjernet deretter refusjonsoppføringen etter en feil: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Beløpet ble tilbakebetalt til kunden, men WooCommerce kunne ikke beholde refusjonsoppføringen. Sjekk ordrenotatene før du prøver igjen.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS-betaling %1$s: Betalingsleverandøren opplyser at %2$s er belastet (referanse %3$s) etter at betalingen ble annullert i kassen. Beløpet er ikke medregnet i ordren: refunder det hos leverandøren eller registrer det på ordren.',
 		'Cancelling the payment still open on the reader' => 'Avbryter betalingen som fortsatt er åpen på kortterminalen',
 		'Choose a reader.' => 'Velg en kortleser.',
 		'This reader is not allowed.' => 'Denne kortleseren er ikke tillatt.',

@@ -416,16 +416,16 @@ msgstr "Ta płatność nie oczekuje już na odpowiedź."
 msgid "This payment provider does not support that operation."
 msgstr "Ten operator płatności nie obsługuje tej operacji."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Nieprawidłowy dostawca webhooka."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Nie znaleziono metody płatności."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "Adapter operatora płatności zwrócił wynik weryfikacji, którego nie można użyć."
@@ -735,21 +735,21 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Pierwotna bramka płatności jest niedostępna do zwrotów."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Nie pobrano jeszcze żadnej płatności za to zamówienie, więc nie ma czego zwracać."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Zarejestrowane płatności nie pozwalają zwrócić tej kwoty pierwotną metodą."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -757,18 +757,26 @@ msgstr ""
 "Zwrot POS #%1$d: kwoty %2$s nie można zwrócić za pomocą %3$s — %4$s. Zwróć ją w inny sposób."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "Zwrot POS: %1$s zwrócono klientowi przez %2$s (identyfikator %3$s), ale po błędzie WooCommerce usunął zapis zwrotu: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Pieniądze zwrócono klientowi, ale WooCommerce nie mógł zachować zapisu zwrotu. Przed ponowną próbą sprawdź notatki do zamówienia."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"Płatność WCPOS %1$s: operator informuje, że pobrano %2$s (referencja %3$s) po unieważnieniu płatności przy kasie. Kwota nie została uwzględniona w zamówieniu: zwróć ją za pośrednictwem operatora lub zarejestruj w zamówieniu."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"

@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS रिफ़ंड #%1$d: %2$s को %3$s के ज़रिए वापस नहीं किया जा सका — %4$s। किसी और तरीके से रिफ़ंड करें।',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS रिफ़ंड: %1$s ग्राहक को %2$s के ज़रिए लौटाया गया (%3$s संदर्भ), लेकिन त्रुटि के बाद WooCommerce ने रिफ़ंड रिकॉर्ड हटा दिया: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'राशि ग्राहक को लौटा दी गई, लेकिन WooCommerce रिफ़ंड रिकॉर्ड को सुरक्षित नहीं रख सका। दोबारा कोशिश करने से पहले ऑर्डर नोट्स देखें।',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS भुगतान %1$s: प्रदाता के अनुसार, काउंटर पर भुगतान रद्द होने के बाद %2$s (संदर्भ %3$s) की राशि काटी गई। इसे ऑर्डर में नहीं गिना गया है: प्रदाता के माध्यम से राशि लौटाएँ या ऑर्डर में दर्ज करें।',
 		'Cancelling the payment still open on the reader' => 'रीडर पर अभी भी खुले भुगतान को रद्द किया जा रहा है',
 		'Choose a reader.' => 'रीडर चुनें।',
 		'This reader is not allowed.' => 'इस रीडर की अनुमति नहीं है।',

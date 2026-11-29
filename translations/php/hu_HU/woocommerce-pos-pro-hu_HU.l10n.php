@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS-visszatérítés #%1$d: a(z) %2$s nem téríthető vissza a(z) %3$s használatával — %4$s. Térítse vissza más módon.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS-visszatérítés: a(z) %1$s összeg a(z) %2$s fizetési módon keresztül visszakerült a vásárlóhoz (%3$s hivatkozás), de a WooCommerce hiba után eltávolította a visszatérítés rekordját: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Az összeget visszautaltuk a vásárlónak, de a WooCommerce nem tudta megőrizni a visszatérítés rekordját. Újrapróbálkozás előtt ellenőrizze a rendelés megjegyzéseit.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS-fizetés %1$s: A szolgáltató szerint %2$s összeget vontak le (%3$s hivatkozás) azután, hogy a fizetést a pénztárnál érvénytelenítették. Az összeg nem szerepel a rendelésben: térítsd vissza a szolgáltatónál, vagy rögzítsd a rendelésben.',
 		'Cancelling the payment still open on the reader' => 'A leolvasón még nyitott fizetés megszakítása',
 		'Choose a reader.' => 'Válasszon olvasót.',
 		'This reader is not allowed.' => 'Ez az olvasó nem engedélyezett.',

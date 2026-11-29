@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS-i tagasimakse #%1$d: summat %2$s ei saanud makseviisiga %3$s tagastada — %4$s. Tagasta see muul viisil.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS-i tagasimakse: %1$s tagastati kliendile %2$s kaudu (viide %3$s), kuid WooCommerce eemaldas pärast tõrget tagasimakse kirje: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Summa tagastati kliendile, kuid WooCommerce ei saanud tagasimakse kirjet säilitada. Enne uuesti proovimist vaadake tellimuse märkmeid.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS-i makse %1$s: makseteenuse pakkuja teatab, et %2$s (viide %3$s) võeti pärast makse tühistamist kassas. Seda ei arvestata tellimuse hulka: tagasta summa pakkuja juures või kajasta see tellimusel.',
 		'Cancelling the payment still open on the reader' => 'Tühistan makset, mis on lugejas endiselt avatud',
 		'Choose a reader.' => 'Valige kaardilugeja.',
 		'This reader is not allowed.' => 'See kaardilugeja pole lubatud.',

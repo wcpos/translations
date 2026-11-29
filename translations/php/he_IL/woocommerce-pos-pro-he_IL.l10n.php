@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'החזר POS #%1$d: לא ניתן להחזיר את %2$s דרך %3$s — %4$s. החזירו את הסכום בדרך אחרת.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'החזר POS: הסכום %1$s הוחזר ללקוח דרך %2$s (אסמכתה %3$s), אך WooCommerce הסירה את רשומת ההחזר לאחר שגיאה: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'הסכום הוחזר ללקוח, אך WooCommerce לא הצליחה לשמור את רשומת ההחזר. יש לבדוק את הערות ההזמנה לפני ניסיון נוסף.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'תשלום WCPOS %1$s: הספק מדווח שחויב סכום של %2$s (אסמכתה %3$s) לאחר ביטול התשלום בקופה. הסכום לא נכלל בהזמנה: יש להחזיר אותו דרך הספק או לרשום אותו בהזמנה.',
 		'Cancelling the payment still open on the reader' => 'מבטל את התשלום שעדיין פתוח במסוף',
 		'Choose a reader.' => 'יש לבחור קורא.',
 		'This reader is not allowed.' => 'השימוש בקורא הזה אינו מותר.',

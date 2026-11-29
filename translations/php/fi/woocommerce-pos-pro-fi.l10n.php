@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'POS-palautus #%1$d: Summaa %2$s ei voitu palauttaa maksutavalla %3$s — %4$s. Palauta summa toisella tavalla.',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'POS-palautus: %1$s palautettiin asiakkaalle maksutavan %2$s kautta (viite %3$s), mutta WooCommerce poisti palautustietueen virheen jälkeen: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'Summa palautettiin asiakkaalle, mutta WooCommerce ei voinut säilyttää palautustietuetta. Tarkista tilauksen huomautukset ennen uutta yritystä.',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'WCPOS-maksu %1$s: Maksunvälittäjä ilmoittaa, että %2$s on veloitettu (viite %3$s) sen jälkeen, kun maksu mitätöitiin kassalla. Summaa ei ole laskettu tilaukseen: palauta se maksunvälittäjän kautta tai kirjaa se tilaukseen.',
 		'Cancelling the payment still open on the reader' => 'Peruutetaan maksua, joka on yhä avoinna maksupäätteessä',
 		'Choose a reader.' => 'Valitse maksupääte.',
 		'This reader is not allowed.' => 'Tätä maksupäätettä ei sallita.',

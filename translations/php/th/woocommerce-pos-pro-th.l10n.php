@@ -168,6 +168,7 @@ return array(
 		'POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way.' => 'การคืนเงิน POS #%1$d: ไม่สามารถคืนเงิน %2$s ผ่าน %3$s ได้ — %4$s โปรดคืนเงินด้วยวิธีอื่น',
 		'POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s' => 'การคืนเงิน POS: คืนเงิน %1$s ให้ลูกค้าผ่าน %2$s (ข้อมูลอ้างอิง %3$s) แต่ WooCommerce ลบรายการคืนเงินหลังเกิดข้อผิดพลาด: %4$s',
 		'The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again.' => 'คืนเงินให้ลูกค้าแล้ว แต่ WooCommerce ไม่สามารถเก็บรายการคืนเงินไว้ได้ โปรดตรวจสอบบันทึกคำสั่งซื้อก่อนลองอีกครั้ง',
+		'WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order.' => 'การชำระเงิน WCPOS %1$s: ผู้ให้บริการแจ้งว่าเรียกเก็บเงิน %2$s แล้ว (เลขอ้างอิง %3$s) หลังยกเลิกการชำระเงินที่เครื่องคิดเงิน ยอดนี้ไม่ได้รวมในคำสั่งซื้อ: คืนเงินผ่านผู้ให้บริการหรือบันทึกในคำสั่งซื้อ',
 		'Cancelling the payment still open on the reader' => 'กำลังยกเลิกการชำระเงินที่ยังเปิดอยู่บนเครื่องอ่าน',
 		'Choose a reader.' => 'เลือกเครื่องอ่าน',
 		'This reader is not allowed.' => 'ไม่อนุญาตให้ใช้เครื่องอ่านนี้',

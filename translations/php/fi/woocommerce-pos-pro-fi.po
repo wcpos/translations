@@ -416,16 +416,16 @@ msgstr "Tämä maksu ei enää odota vastausta."
 msgid "This payment provider does not support that operation."
 msgstr "Tämä maksupalveluntarjoaja ei tue kyseistä toimintoa."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:68
+#: includes/API/V2/Payments_Webhook_Controller.php:69
 msgid "Invalid webhook provider."
 msgstr "Virheellinen webhook-palveluntarjoaja."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:71
+#: includes/API/V2/Payments_Webhook_Controller.php:72
 #: includes/Payments/Server/Reader_Curation.php:58
 msgid "Payment method not found."
 msgstr "Maksutapaa ei löytynyt."
 
-#: includes/API/V2/Payments_Webhook_Controller.php:88
+#: includes/API/V2/Payments_Webhook_Controller.php:89
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 "Maksupalveluntarjoajan sovitin palautti käyttökelvottoman varmennustuloksen."
@@ -733,21 +733,21 @@ msgid "The original payment gateway is not available for refunds."
 msgstr "Alkuperäinen maksutapa ei ole käytettävissä palautuksiin."
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:298
+#: includes/Payments/Refund_Processor.php:303
 msgid ""
 "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 "Tästä tilauksesta ei ole vielä veloitettu mitään, joten palautettavaa ei ole."
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:342
+#: includes/Payments/Refund_Processor.php:346
 msgid ""
 "The recorded payments cannot return this amount through the original method."
 msgstr ""
 "Tallennetuilla maksuilla tätä summaa ei voi palauttaa alkuperäisellä maksutavalla."
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
-#: includes/Payments/Refund_Processor.php:465
+#: includes/Payments/Refund_Processor.php:492
 #, php-format
 msgid ""
 "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
@@ -755,18 +755,26 @@ msgstr ""
 "POS-palautus #%1$d: Summaa %2$s ei voitu palauttaa maksutavalla %3$s — %4$s. Palauta summa toisella tavalla."
 
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:624
+#: includes/Payments/Refund_Processor.php:652
 #, php-format
 msgid ""
 "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 "POS-palautus: %1$s palautettiin asiakkaalle maksutavan %2$s kautta (viite %3$s), mutta WooCommerce poisti palautustietueen virheen jälkeen: %4$s"
 
-#: includes/Payments/Refund_Processor.php:636
+#: includes/Payments/Refund_Processor.php:664
 msgid ""
 "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
 msgstr ""
 "Summa palautettiin asiakkaalle, mutta WooCommerce ei voinut säilyttää palautustietuetta. Tarkista tilauksen huomautukset ennen uutta yritystä."
+
+#. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
+#: includes/Payments/Server/Late_Completion.php:41
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was charged (reference %3$s) after the till voided this payment. It is not counted on this order: refund it at the provider, or record it on the order."
+msgstr ""
+"WCPOS-maksu %1$s: Maksunvälittäjä ilmoittaa, että %2$s on veloitettu (viite %3$s) sen jälkeen, kun maksu mitätöitiin kassalla. Summaa ei ole laskettu tilaukseen: palauta se maksunvälittäjän kautta tai kirjaa se tilaukseen."
 
 #: includes/Payments/Server/Order_Status_Void.php:55
 msgid "Cancelling the payment still open on the reader"
