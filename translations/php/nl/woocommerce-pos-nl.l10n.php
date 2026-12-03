@@ -236,7 +236,7 @@ return array(
 		'Sorry, you cannot update templates.' => 'Helaas kunt u sjablonen niet bijwerken.',
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Ongeldige waarde voor _woocommerce_pos_uuid in meta_data.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Collectie ‘%1$s’ wordt niet aangeboden via deze route. Ondersteund: %2$s.',
-		'Sorry, you cannot view coupon types.' => 'Je kunt helaas geen couponsoorten bekijken.',
+		'Sorry, you cannot view coupon types.' => 'Je kunt de couponsoorten niet bekijken.',
 		'Sorry, you cannot manage order payments.' => 'Je mag geen betalingen voor bestellingen beheren.',
 		'Payment must be an object.' => 'Betaling moet een object zijn.',
 		'Payment method not found.' => 'Betaalmethode niet gevonden.',
