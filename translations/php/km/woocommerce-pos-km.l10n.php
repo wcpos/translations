@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'ពាក្យបញ្ជាទូទាត់ត្រូវការកំណែការបញ្ជាទិញដែលវាត្រូវបានបង្កើតឡើង។',
 		'Another payment operation is running on this order.' => 'ប្រតិបត្តិការបង់ប្រាក់មួយទៀតកំពុងដំណើរការលើការបញ្ជាទិញនេះ។',
 		'Every ten minutes' => 'រៀងរាល់ដប់នាទី',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'ការទូទាត់ WCPOS %1$s៖ អ្នកផ្តល់សេវាទូទាត់រាយការណ៍ថា %2$s ត្រូវបានដកប្រាក់ បន្ទាប់ពីការទូទាត់នេះត្រូវបានលុបចោល។ វាមិនត្រូវបានរាប់បញ្ចូលក្នុងការបញ្ជាទិញនេះទេ៖ សងប្រាក់វិញតាមរយៈអ្នកផ្តល់សេវា ឬកត់ត្រាក្នុងការបញ្ជាទិញ — ត្រូវការការយកចិត្តទុកដាក់។',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'ការទូទាត់ WCPOS %1$s៖ មិនអាចបញ្ចប់ការត្រួតពិនិត្យយឺតលើការទូទាត់កាតដែលបានលុបចោលនេះចំនួន %2$s បានទេ។ ពិនិត្យផ្ទាំងគ្រប់គ្រងរបស់អ្នកផ្តល់សេវាទូទាត់ ដើម្បីមើលថាតើមានការគិតប្រាក់ក្រោយការលុបចោលឬអត់ — ត្រូវការការយកចិត្តទុកដាក់។',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'ការបង់ប្រាក់ WCPOS %1$s៖ ការអនុញ្ញាតសម្រាប់ %2$s បានផុតកំណត់ បន្ទាប់ពីការបញ្ជាទិញត្រូវបានសម្គាល់ថាបង់ប្រាក់រួច ប៉ុន្តែមិនដែលបានទទួលប្រាក់ឡើយ — ត្រូវពិនិត្យ។',
 		'The store refused this payment. Check the order and try again.' => 'ហាងបានបដិសេធការទូទាត់នេះ។ សូមពិនិត្យការបញ្ជាទិញ ហើយព្យាយាមម្ដងទៀត។',
 		'Could not save the pending payment confirmation.' => 'មិនអាចរក្សាទុកការបញ្ជាក់ការបង់ប្រាក់ដែលកំពុងរង់ចាំបានទេ។',

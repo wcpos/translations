@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Mokėjimo komandai reikalinga užsakymo versija, pagal kurią ji buvo sukurta.',
 		'Another payment operation is running on this order.' => 'Vykdoma kita šio užsakymo mokėjimo operacija.',
 		'Every ten minutes' => 'Kas dešimt minučių',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS mokėjimas %1$s: mokėjimo paslaugų teikėjas praneša, kad %2$s suma nuskaičiuota po šio mokėjimo atšaukimo. Ji neįtraukta į šį užsakymą: grąžinkite sumą per paslaugų teikėją arba įrašykite ją užsakyme — reikia dėmesio.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS mokėjimas %1$s: nepavyko atlikti vėlyvosios šio atšaukto %2$s kortelės mokėjimo patikros. Mokėjimo paslaugų teikėjo valdymo skydelyje patikrinkite, ar po atšaukimo buvo nuskaičiuota suma — reikia dėmesio.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS mokėjimo %1$s sumos %2$s autorizacijos galiojimas baigėsi po to, kai užsakymas buvo pažymėtas kaip apmokėtas, tačiau mokėjimo suma nebuvo nurašyta — reikia atkreipti dėmesį.',
 		'The store refused this payment. Check the order and try again.' => 'Parduotuvė atmetė šį mokėjimą. Patikrinkite užsakymą ir bandykite dar kartą.',
 		'Could not save the pending payment confirmation.' => 'Nepavyko išsaugoti laukiančio mokėjimo patvirtinimo.',

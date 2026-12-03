@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'คำสั่งชำระเงินต้องมีเวอร์ชันคำสั่งซื้อที่ใช้สร้างคำสั่งนี้',
 		'Another payment operation is running on this order.' => 'มีการดำเนินการชำระเงินอื่นกับคำสั่งซื้อนี้อยู่',
 		'Every ten minutes' => 'ทุก 10 นาที',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'การชำระเงิน WCPOS %1$s: ผู้ให้บริการชำระเงินรายงานว่าเรียกเก็บเงิน %2$s หลังจากยกเลิกการชำระเงินนี้ จำนวนดังกล่าวไม่รวมอยู่ในคำสั่งซื้อนี้: คืนเงินผ่านผู้ให้บริการหรือบันทึกในคำสั่งซื้อ — ต้องตรวจสอบ',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'การชำระเงิน WCPOS %1$s: ไม่สามารถตรวจสอบภายหลังสำหรับการชำระเงินด้วยบัตรที่ยกเลิกแล้วจำนวน %2$s ได้ โปรดตรวจสอบแดชบอร์ดของผู้ให้บริการชำระเงินว่ามีการเรียกเก็บเงินหลังจากยกเลิกหรือไม่ — ต้องตรวจสอบ',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'การชำระเงิน WCPOS %1$s: การอนุมัติยอด %2$s หมดอายุหลังทำเครื่องหมายว่าชำระคำสั่งซื้อแล้ว แต่ยังไม่ได้เรียกเก็บเงิน — ต้องตรวจสอบ',
 		'The store refused this payment. Check the order and try again.' => 'ร้านค้าปฏิเสธการชำระเงินนี้ โปรดตรวจสอบคำสั่งซื้อแล้วลองอีกครั้ง',
 		'Could not save the pending payment confirmation.' => 'บันทึกการยืนยันการชำระเงินที่รอดำเนินการไม่ได้',

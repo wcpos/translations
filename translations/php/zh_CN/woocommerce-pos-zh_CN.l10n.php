@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => '支付命令需要其创建时所依据的订单修订版本。',
 		'Another payment operation is running on this order.' => '此订单的另一项付款操作正在进行。',
 		'Every ten minutes' => '每十分钟',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS 付款 %1$s：支付服务商报告，此笔付款取消后仍收取了 %2$s。该金额未计入此订单：请通过服务商退款，或将其记入订单 — 需要处理。',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS 付款 %1$s：无法完成这笔已取消的 %2$s 银行卡付款的后续检查。请在支付服务商控制面板中检查取消后是否发生扣款 — 需要处理。',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS 付款 %1$s：订单标记为已付款后，%2$s 的授权已过期且从未捕获 — 需要处理。',
 		'The store refused this payment. Check the order and try again.' => '店铺拒绝了这笔付款。请检查订单并重试。',
 		'Could not save the pending payment confirmation.' => '无法保存待处理的付款确认。',

@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'فرمان پرداخت به نسخهٔ سفارشی نیاز دارد که بر اساس آن ساخته شده است.',
 		'Another payment operation is running on this order.' => 'عملیات پرداخت دیگری برای این سفارش در حال اجراست.',
 		'Every ten minutes' => 'هر ده دقیقه',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'پرداخت WCPOS %1$s: ارائه‌دهندهٔ پرداخت گزارش می‌دهد که %2$s پس از لغو این پرداخت دریافت شده است. این مبلغ در این سفارش محاسبه نشده است: آن را نزد ارائه‌دهنده بازپرداخت کنید یا در سفارش ثبت کنید — نیازمند رسیدگی.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'پرداخت WCPOS %1$s: بررسی دیرهنگام این پرداخت کارتی لغوشده به مبلغ %2$s انجام نشد. برای بررسی دریافت وجه پس از لغو، داشبورد ارائه‌دهندهٔ پرداخت را ببینید — نیازمند رسیدگی.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'پرداخت WCPOS %1$s: مجوز %2$s پس از علامت‌گذاری سفارش به‌عنوان پرداخت‌شده منقضی شد و هرگز دریافت نشد — نیازمند رسیدگی است.',
 		'The store refused this payment. Check the order and try again.' => 'فروشگاه این پرداخت را نپذیرفت. سفارش را بررسی کنید و دوباره تلاش کنید.',
 		'Could not save the pending payment confirmation.' => 'ذخیره تأیید پرداخت در انتظار ممکن نشد.',

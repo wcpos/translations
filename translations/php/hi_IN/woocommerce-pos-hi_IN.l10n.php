@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'भुगतान कमांड के लिए उस ऑर्डर का संशोधन आवश्यक है जिसके आधार पर इसे बनाया गया था।',
 		'Another payment operation is running on this order.' => 'इस ऑर्डर पर एक और भुगतान कार्रवाई चल रही है।',
 		'Every ten minutes' => 'हर दस मिनट में',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS भुगतान %1$s: भुगतान प्रदाता की रिपोर्ट है कि यह भुगतान रद्द होने के बाद %2$s की राशि ली गई। इसे इस ऑर्डर में नहीं जोड़ा गया है: प्रदाता से रिफ़ंड करें या ऑर्डर में दर्ज करें — ध्यान देना आवश्यक है।',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS भुगतान %1$s: %2$s के इस रद्द कार्ड भुगतान की बाद की जाँच पूरी नहीं हो सकी। रद्द होने के बाद शुल्क लगा है या नहीं, यह देखने के लिए भुगतान प्रदाता का डैशबोर्ड जाँचें — ध्यान देना आवश्यक है।',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS भुगतान %1$s: ऑर्डर को भुगतान किया हुआ चिह्नित करने के बाद %2$s का प्राधिकरण समाप्त हो गया और भुगतान कभी कैप्चर नहीं हुआ — ध्यान देना आवश्यक है।',
 		'The store refused this payment. Check the order and try again.' => 'स्टोर ने यह भुगतान अस्वीकार कर दिया। ऑर्डर जाँचें और फिर कोशिश करें।',
 		'Could not save the pending payment confirmation.' => 'लंबित भुगतान पुष्टि सहेजी नहीं जा सकी।',

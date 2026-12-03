@@ -361,6 +361,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Komanda e pagesës ka nevojë për versionin e porosisë mbi të cilin u krijua.',
 		'Another payment operation is running on this order.' => 'Një veprim tjetër pagese po kryhet për këtë porosi.',
 		'Every ten minutes' => 'Çdo dhjetë minuta',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Pagesa WCPOS %1$s: ofruesi i pagesave raporton se %2$s u arkëtua pasi kjo pagesë u anulua. Ajo nuk është llogaritur në këtë porosi: kthejeni shumën përmes ofruesit ose regjistrojeni në porosi — kërkon vëmendje.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Pagesa WCPOS %1$s: kontrolli i mëvonshëm i kësaj pagese me kartë të anuluar në vlerën prej %2$s nuk mundi të përfundonte. Kontrolloni panelin e ofruesit të pagesave për një arkëtim pas anulimit — kërkon vëmendje.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Pagesa WCPOS %1$s: autorizimi për %2$s skadoi pasi porosia u shënua si e paguar dhe nuk u arkëtua kurrë — kërkon vëmendje.',
 		'The store refused this payment. Check the order and try again.' => 'Dyqani e refuzoi këtë pagesë. Kontrolloni porosinë dhe provoni sërish.',
 		'Could not save the pending payment confirmation.' => 'Konfirmimi i pagesës në pritje nuk mund të ruhej.',

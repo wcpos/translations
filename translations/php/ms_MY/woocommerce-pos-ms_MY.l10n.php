@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Arahan pembayaran memerlukan versi pesanan yang digunakan untuk membinanya.',
 		'Another payment operation is running on this order.' => 'Operasi pembayaran lain sedang dijalankan untuk pesanan ini.',
 		'Every ten minutes' => 'Setiap sepuluh minit',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Pembayaran WCPOS %1$s: penyedia pembayaran melaporkan bahawa %2$s telah dicaj selepas pembayaran ini dibatalkan. Jumlah itu tidak dikira dalam pesanan ini: buat bayaran balik melalui penyedia atau rekodkannya pada pesanan — perlu perhatian.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Pembayaran WCPOS %1$s: semakan lewat bagi pembayaran kad yang dibatalkan ini sebanyak %2$s tidak dapat diselesaikan. Semak papan pemuka penyedia pembayaran untuk melihat sama ada caj dibuat selepas pembatalan — perlu perhatian.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Pembayaran WCPOS %1$s: kebenaran untuk %2$s tamat tempoh selepas pesanan ditandakan sebagai telah dibayar, tetapi bayaran tidak pernah diterima — tindakan diperlukan.',
 		'The store refused this payment. Check the order and try again.' => 'Kedai menolak pembayaran ini. Semak pesanan dan cuba lagi.',
 		'Could not save the pending payment confirmation.' => 'Pengesahan pembayaran yang belum selesai tidak dapat disimpan.',

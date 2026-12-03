@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Bir ödeme komutu, oluşturulduğu sipariş revizyonuna ihtiyaç duyar.',
 		'Another payment operation is running on this order.' => 'Bu siparişte başka bir ödeme işlemi sürüyor.',
 		'Every ten minutes' => 'Her on dakikada bir',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS ödemesi %1$s: ödeme sağlayıcısı, bu ödeme iptal edildikten sonra %2$s tutarının tahsil edildiğini bildiriyor. Bu tutar bu siparişe dahil edilmedi: sağlayıcı üzerinden iade edin veya siparişe kaydedin — ilgilenilmesi gerekiyor.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS ödemesi %1$s: iptal edilen %2$s tutarındaki kart ödemesinin sonradan kontrolü tamamlanamadı. İptalden sonra tahsilat olup olmadığını ödeme sağlayıcısının kontrol panelinden inceleyin — ilgilenilmesi gerekiyor.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS ödemesi %1$s: %2$s tutarındaki provizyon, sipariş ödendi olarak işaretlendikten sonra tahsil edilmeden sona erdi; ilgilenilmesi gerekiyor.',
 		'The store refused this payment. Check the order and try again.' => 'Mağaza bu ödemeyi reddetti. Siparişi kontrol edip tekrar deneyin.',
 		'Could not save the pending payment confirmation.' => 'Bekleyen ödeme onayı kaydedilemedi.',

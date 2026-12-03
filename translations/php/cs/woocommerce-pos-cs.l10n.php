@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Platební příkaz potřebuje revizi objednávky, podle které byl vytvořen.',
 		'Another payment operation is running on this order.' => 'U této objednávky již probíhá jiná platební operace.',
 		'Every ten minutes' => 'Každých deset minut',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Platba WCPOS %1$s: poskytovatel plateb hlásí, že částka %2$s byla stržena až po zrušení této platby. V této objednávce se nezapočítává: vraťte ji u poskytovatele nebo ji zaznamenejte v objednávce — vyžaduje pozornost.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Platba WCPOS %1$s: nepodařilo se dokončit pozdější kontrolu této zrušené platby kartou ve výši %2$s. Na nástěnce poskytovatele plateb ověřte, zda po zrušení nedošlo k zaúčtování — vyžaduje pozornost.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Platba WCPOS %1$s: autorizace částky %2$s vypršela poté, co byla objednávka označena jako zaplacená, a nebyla zaúčtována — vyžaduje pozornost.',
 		'The store refused this payment. Check the order and try again.' => 'Obchod tuto platbu odmítl. Zkontrolujte objednávku a zkuste to znovu.',
 		'Could not save the pending payment confirmation.' => 'Čekající potvrzení platby se nepodařilo uložit.',

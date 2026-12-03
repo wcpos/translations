@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Maksekäsk vajab selle loomisel aluseks olnud tellimuse versiooni.',
 		'Another payment operation is running on this order.' => 'Selle tellimuse juures on juba teine maksetoiming pooleli.',
 		'Every ten minutes' => 'Iga kümne minuti järel',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS-i makse %1$s: makseteenuse pakkuja teatab, et %2$s võeti pärast selle makse tühistamist. Seda pole sellel tellimusel arvestatud: tagastage summa teenusepakkuja kaudu või registreerige see tellimusel — vajab tähelepanu.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS-i makse %1$s: selle tühistatud kaardimakse (%2$s) hilisemat kontrolli ei saanud lõpule viia. Kontrollige makseteenuse pakkuja juhtpaneelilt, kas pärast tühistamist tehti makse — vajab tähelepanu.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS-i makse %1$s: summa %2$s autoriseerimine aegus pärast tellimuse märkimist makstuks ja seda ei hõivatud — vajab tähelepanu.',
 		'The store refused this payment. Check the order and try again.' => 'Pood lükkas selle makse tagasi. Kontrolli tellimust ja proovi uuesti.',
 		'Could not save the pending payment confirmation.' => 'Ootel maksekinnitust ei saanud salvestada.',

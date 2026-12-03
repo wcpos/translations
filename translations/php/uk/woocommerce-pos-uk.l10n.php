@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Для команди оплати потрібна версія замовлення, на основі якої її створено.',
 		'Another payment operation is running on this order.' => 'Для цього замовлення вже виконується інша операція з платежем.',
 		'Every ten minutes' => 'Кожні десять хвилин',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Платіж WCPOS %1$s: платіжний провайдер повідомляє, що після скасування цього платежу було списано %2$s. Цю суму не враховано в замовленні: оформіть повернення через провайдера або внесіть її в замовлення — потрібна увага.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Платіж WCPOS %1$s: не вдалося завершити відкладену перевірку скасованого карткового платежу на суму %2$s. Перевірте в панелі платіжного провайдера, чи було списання після скасування — потрібна увага.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Платіж WCPOS %1$s: термін дії авторизації на суму %2$s минув після позначення замовлення як оплаченого, а кошти так і не було списано — потрібна увага.',
 		'The store refused this payment. Check the order and try again.' => 'Магазин відхилив цей платіж. Перевірте замовлення та спробуйте ще раз.',
 		'Could not save the pending payment confirmation.' => 'Не вдалося зберегти очікуване підтвердження платежу.',

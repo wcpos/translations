@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => '결제 명령에는 생성 당시의 주문 리비전이 필요합니다.',
 		'Another payment operation is running on this order.' => '이 주문에서 다른 결제 작업을 처리 중입니다.',
 		'Every ten minutes' => '10분마다',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS 결제 %1$s: 결제 제공업체에서 이 결제가 취소된 후 %2$s 금액이 청구되었다고 보고했습니다. 이 주문에는 포함되지 않았습니다. 제공업체에서 환불하거나 주문에 기록하세요 — 확인이 필요합니다.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS 결제 %1$s: 취소된 %2$s 카드 결제의 사후 확인을 완료하지 못했습니다. 취소 후 청구가 발생했는지 결제 제공업체 대시보드에서 확인하세요 — 확인이 필요합니다.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS 결제 %1$s: 주문이 결제 완료로 표시된 후 금액 %2$s의 승인이 만료되었으며 결제 금액이 매입되지 않았습니다. 확인이 필요합니다.',
 		'The store refused this payment. Check the order and try again.' => '스토어에서 이 결제를 거부했습니다. 주문을 확인하고 다시 시도하세요.',
 		'Could not save the pending payment confirmation.' => '대기 중인 결제 확인을 저장하지 못했습니다.',

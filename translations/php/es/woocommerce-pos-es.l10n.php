@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Un comando de pago necesita la revisión del pedido a partir de la cual se creó.',
 		'Another payment operation is running on this order.' => 'Hay otra operación de pago en curso para este pedido.',
 		'Every ten minutes' => 'Cada diez minutos',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Pago de WCPOS %1$s: el proveedor de pagos informa que se cobró %2$s después de anular este pago. No se contabiliza en este pedido: reembolse el importe con el proveedor o regístrelo en el pedido — requiere atención.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Pago de WCPOS %1$s: no se pudo completar la comprobación tardía de este pago con tarjeta anulado por un importe de %2$s. Compruebe en el panel del proveedor de pagos si se realizó un cargo después de la anulación — requiere atención.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Pago %1$s de WCPOS: la autorización de %2$s caducó después de marcar el pedido como pagado y nunca se capturó; requiere atención.',
 		'The store refused this payment. Check the order and try again.' => 'La tienda ha rechazado este pago. Comprueba el pedido e inténtalo de nuevo.',
 		'Could not save the pending payment confirmation.' => 'No se ha podido guardar la confirmación del pago pendiente.',

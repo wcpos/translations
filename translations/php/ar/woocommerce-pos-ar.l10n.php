@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'يحتاج أمر الدفع إلى إصدار الطلب الذي بُني عليه.',
 		'Another payment operation is running on this order.' => 'تجري عملية دفع أخرى لهذا الطلب.',
 		'Every ten minutes' => 'كل عشر دقائق',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'دفعة WCPOS %1$s: أفاد مزوّد الدفع بأنه تم تحصيل %2$s بعد إلغاء هذه الدفعة. لم يُحتسب المبلغ في هذا الطلب: أجرِ ردّ المبلغ لدى المزوّد أو سجّله في الطلب — يلزم الانتباه.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'دفعة WCPOS %1$s: تعذّر إكمال التحقّق المتأخر من دفعة البطاقة الملغاة هذه بقيمة %2$s. تحقّق من لوحة تحكم مزوّد الدفع لمعرفة ما إذا تم تحصيل مبلغ بعد الإلغاء — يلزم الانتباه.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'دفعة WCPOS ‏%1$s: انتهى تفويض %2$s بعد تحديد الطلب كمدفوع، ولم يتم تحصيله مطلقًا — يلزم اتخاذ إجراء.',
 		'The store refused this payment. Check the order and try again.' => 'رفض المتجر هذه الدفعة. تحقّق من الطلب وحاول مرة أخرى.',
 		'Could not save the pending payment confirmation.' => 'تعذر حفظ تأكيد الدفع المعلّق.',

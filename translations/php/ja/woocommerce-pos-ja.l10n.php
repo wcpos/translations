@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => '決済コマンドには、作成時の注文リビジョンが必要です。',
 		'Another payment operation is running on this order.' => 'この注文では別の支払い処理が実行中です。',
 		'Every ten minutes' => '10分ごと',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS の支払い %1$s: 決済プロバイダーによると、この支払いの取消後に %2$s が請求されました。この注文には計上されていません。プロバイダーで返金するか、注文に記録してください — 要確認。',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS の支払い %1$s: 取消済みのカード決済 %2$s の事後確認を完了できませんでした。取消後に請求が発生していないか、決済プロバイダーのダッシュボードを確認してください — 要確認。',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOSの支払い%1$s：注文が支払い済みになった後、%2$sの承認の有効期限が切れ、キャプチャされていません。対応が必要です。',
 		'The store refused this payment. Check the order and try again.' => 'ストアでこの支払いが拒否されました。注文を確認して、もう一度お試しください。',
 		'Could not save the pending payment confirmation.' => '保留中の支払い確認を保存できませんでした。',

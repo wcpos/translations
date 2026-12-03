@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Polecenie płatności wymaga rewizji zamówienia, na podstawie której zostało utworzone.',
 		'Another payment operation is running on this order.' => 'Trwa inna operacja płatności dla tego zamówienia.',
 		'Every ten minutes' => 'Co dziesięć minut',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Płatność WCPOS %1$s: operator płatności informuje, że pobrano %2$s po unieważnieniu tej płatności. Kwota nie została uwzględniona w tym zamówieniu: zwróć ją za pośrednictwem operatora lub zarejestruj w zamówieniu — wymaga uwagi.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Płatność WCPOS %1$s: nie udało się przeprowadzić późniejszej kontroli tej unieważnionej płatności kartą na kwotę %2$s. Sprawdź w panelu operatora płatności, czy po unieważnieniu pobrano opłatę — wymaga uwagi.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Płatność WCPOS %1$s: autoryzacja na kwotę %2$s wygasła po oznaczeniu zamówienia jako opłaconego i nie została przechwycona — wymaga uwagi.',
 		'The store refused this payment. Check the order and try again.' => 'Sklep odrzucił tę płatność. Sprawdź zamówienie i spróbuj ponownie.',
 		'Could not save the pending payment confirmation.' => 'Nie można zapisać oczekującego potwierdzenia płatności.',

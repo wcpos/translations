@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'En betalingskommando kræver den ordreversion, den blev oprettet ud fra.',
 		'Another payment operation is running on this order.' => 'En anden betalingshandling er i gang for denne ordre.',
 		'Every ten minutes' => 'Hvert tiende minut',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS-betaling %1$s: Betalingsudbyderen oplyser, at %2$s blev trukket, efter denne betaling blev annulleret. Beløbet er ikke medregnet i denne ordre: refundér det hos udbyderen, eller registrér det på ordren — kræver handling.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS-betaling %1$s: Den efterfølgende kontrol af denne annullerede kortbetaling på %2$s kunne ikke gennemføres. Se betalingsudbyderens kontrolpanel efter en hævning efter annulleringen — kræver handling.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS-betaling %1$s: Godkendelsen af %2$s udløb, efter at ordren var markeret som betalt, og blev aldrig indløst — kræver opmærksomhed.',
 		'The store refused this payment. Check the order and try again.' => 'Butikken afviste denne betaling. Tjek ordren, og prøv igen.',
 		'Could not save the pending payment confirmation.' => 'Den afventende betalingsbekræftelse kunne ikke gemmes.',

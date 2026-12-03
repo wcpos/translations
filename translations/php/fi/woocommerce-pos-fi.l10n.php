@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Maksukomento tarvitsee tilauksen version, jonka pohjalta se luotiin.',
 		'Another payment operation is running on this order.' => 'Tälle tilaukselle on jo käynnissä toinen maksutoiminto.',
 		'Every ten minutes' => 'Kymmenen minuutin välein',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'WCPOS-maksu %1$s: maksupalveluntarjoaja ilmoittaa, että %2$s veloitettiin tämän maksun mitätöinnin jälkeen. Summaa ei ole laskettu tähän tilaukseen: palauta se palveluntarjoajalla tai kirjaa se tilaukseen — vaatii huomiota.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'WCPOS-maksu %1$s: tämän mitätöidyn %2$s:n korttimaksun jälkitarkistusta ei voitu tehdä. Tarkista maksupalveluntarjoajan hallintapaneelista, veloitettiinko maksu mitätöinnin jälkeen — vaatii huomiota.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'WCPOS-maksu %1$s: summan %2$s katevaraus vanheni sen jälkeen, kun tilaus merkittiin maksetuksi, eikä sitä koskaan veloitettu — vaatii huomiota.',
 		'The store refused this payment. Check the order and try again.' => 'Kauppa hylkäsi tämän maksun. Tarkista tilaus ja yritä uudelleen.',
 		'Could not save the pending payment confirmation.' => 'Odottavaa maksuvahvistusta ei voitu tallentaa.',

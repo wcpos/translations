@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'Lệnh thanh toán cần có phiên bản đơn hàng mà lệnh được tạo dựa trên đó.',
 		'Another payment operation is running on this order.' => 'Một thao tác thanh toán khác đang chạy trên đơn hàng này.',
 		'Every ten minutes' => 'Mỗi mười phút',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'Thanh toán WCPOS %1$s: nhà cung cấp thanh toán báo rằng %2$s đã được thu sau khi khoản thanh toán này bị hủy. Khoản này chưa được tính vào đơn hàng: hoàn tiền qua nhà cung cấp hoặc ghi nhận vào đơn hàng — cần chú ý.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'Thanh toán WCPOS %1$s: không thể hoàn tất bước kiểm tra muộn đối với khoản thanh toán thẻ đã hủy trị giá %2$s này. Kiểm tra trang tổng quan của nhà cung cấp thanh toán để xem có khoản thu nào sau khi hủy không — cần chú ý.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'Thanh toán WCPOS %1$s: ủy quyền cho %2$s đã hết hạn sau khi đơn hàng được đánh dấu đã thanh toán và chưa từng được thu — cần xử lý.',
 		'The store refused this payment. Check the order and try again.' => 'Cửa hàng đã từ chối khoản thanh toán này. Hãy kiểm tra đơn hàng và thử lại.',
 		'Could not save the pending payment confirmation.' => 'Không thể lưu xác nhận thanh toán đang chờ.',

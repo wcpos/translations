@@ -363,6 +363,8 @@ return array(
 		'A payment command needs the order revision it was built against.' => 'פקודת תשלום זקוקה לגרסת ההזמנה שעל בסיסה נוצרה.',
 		'Another payment operation is running on this order.' => 'פעולת תשלום אחרת מתבצעת בהזמנה הזאת.',
 		'Every ten minutes' => 'כל עשר דקות',
+		'WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention.' => 'תשלום WCPOS %1$s: ספק התשלומים מדווח שהחיוב בסך %2$s בוצע לאחר ביטול התשלום הזה. הוא לא נכלל בהזמנה: יש לבצע החזר דרך הספק או לרשום אותו בהזמנה — נדרשת בדיקה.',
+		'WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention.' => 'תשלום WCPOS %1$s: לא ניתן להשלים את הבדיקה המאוחרת של תשלום הכרטיס המבוטל הזה בסך %2$s. יש לבדוק בלוח הבקרה של ספק התשלומים אם בוצע חיוב לאחר הביטול — נדרשת בדיקה.',
 		'WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention.' => 'תשלום WCPOS %1$s: ההרשאה עבור %2$s פגה אחרי שההזמנה סומנה כשולמה, והתשלום מעולם לא חויב — נדרשת בדיקה.',
 		'The store refused this payment. Check the order and try again.' => 'החנות דחתה את התשלום הזה. יש לבדוק את ההזמנה ולנסות שוב.',
 		'Could not save the pending payment confirmation.' => 'לא ניתן היה לשמור את אישור התשלום הממתין.',
