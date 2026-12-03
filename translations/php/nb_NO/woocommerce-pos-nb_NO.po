@@ -552,14 +552,14 @@ msgstr "Betalingsgateway er ikke tilgjengelig for POS-utsjekking."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:522
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Ordre ble ikke funnet."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:526
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Beklager, du har ikke tillatelse til å redigere denne bestillingen."
 
@@ -825,11 +825,11 @@ msgid ""
 msgstr ""
 "Star CloudPRNT-skrivere krever bestillingsbaserte maljobber eller en rå payload."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Ingen reléverifisering venter."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr "Beklager, du kan ikke administrere utskriftsjobber."
 
@@ -1156,31 +1156,35 @@ msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr ""
 "Samlingen «%1$s» leveres ikke av denne ruten. Støttede samlinger: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Du kan dessverre ikke vise kupongtyper."
+
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Sorry, you cannot manage order payments."
 msgstr "Beklager, du kan ikke administrere ordrebetalinger."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:217
 msgid "Payment must be an object."
 msgstr "Betalingen må være et objekt."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:288
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
-#: includes/Payments/Contract/Ledger.php:1680
+#: includes/Payments/Contract/Ledger.php:1721
 msgid "Payment method not found."
 msgstr "Betalingsmetode ikke funnet."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:294
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Verdiene må være et objekt, og forsøks-ID-en må være en UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:299
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr "Forsøks-ID-en må angi det sendte forsøket som skal avbrytes."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:429
 msgid "Invalid payment operation parameters."
 msgstr "Ugyldige parametere for betalingsoperasjonen."
 
@@ -1194,7 +1198,7 @@ msgstr "Beklager, du kan ikke klargjøre betalingsmetoder."
 
 #: includes/API/V2/Payment_Methods_Controller.php:116
 #: includes/Payments/Contract/Gateway_Submission.php:52
-#: includes/Payments/Contract/Ledger.php:3287
+#: includes/Payments/Contract/Ledger.php:3373
 msgid "Payment capture mode is unsupported."
 msgstr "Modus for betalingsbelastning støttes ikke."
 
@@ -1471,16 +1475,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Tømmer statusen for ventende kunde"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Denne kommando-ID-en er allerede brukt med en annen forespørsel."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Dette forsøket ble avbrutt eller erstattet i kassen."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "Ordren er endret siden denne kommandoen ble opprettet. Les den inn på nytt."
@@ -1643,80 +1647,80 @@ msgstr "Velg ett av alternativene på listen."
 msgid "Check the payment fields."
 msgstr "Kontroller betalingsfeltene."
 
-#: includes/Payments/Contract/Ledger.php:560
+#: includes/Payments/Contract/Ledger.php:568
 msgid ""
 "This till asked for a reader connection the store does not allow for this payment method."
 msgstr ""
 "Denne kassen ba om en leserforbindelse som butikken ikke tillater for denne betalingsmåten."
 
-#: includes/Payments/Contract/Ledger.php:592
-#: includes/Payments/Contract/Ledger.php:800
+#: includes/Payments/Contract/Ledger.php:600
+#: includes/Payments/Contract/Ledger.php:808
 msgid "This payment was started on a different reader connection."
 msgstr "Denne betalingen ble startet via en annen leserforbindelse."
 
-#: includes/Payments/Contract/Ledger.php:617
+#: includes/Payments/Contract/Ledger.php:625
 msgid ""
 "This payment method cannot be recorded; it has to run its own payment leg."
 msgstr ""
 "Denne betalingsmetoden kan ikke registreres; den må gjennomføre sin egen betalingsdel."
 
-#: includes/Payments/Contract/Ledger.php:623
+#: includes/Payments/Contract/Ledger.php:631
 msgid "Recorded payments must be captured or authorized."
 msgstr "Registrerte betalinger må være belastet eller autorisert."
 
-#: includes/Payments/Contract/Ledger.php:631
-#: includes/Payments/Contract/Ledger.php:635
+#: includes/Payments/Contract/Ledger.php:639
+#: includes/Payments/Contract/Ledger.php:643
 msgid "Tendered amount is invalid for this payment method."
 msgstr "Mottatt beløp er ugyldig for denne betalingsmetoden."
 
-#: includes/Payments/Contract/Ledger.php:863
+#: includes/Payments/Contract/Ledger.php:871
 msgid "Payment method is disabled."
 msgstr "Betalingsmetoden er deaktivert."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1741
-#: includes/Payments/Contract/Ledger.php:1802
+#: includes/Payments/Contract/Ledger.php:879
+#: includes/Payments/Contract/Ledger.php:1782
+#: includes/Payments/Contract/Ledger.php:1843
 msgid "The order is already paid."
 msgstr "Ordren er allerede betalt."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1742
+#: includes/Payments/Contract/Ledger.php:879
+#: includes/Payments/Contract/Ledger.php:1783
 msgid "Payment amount exceeds the order balance."
 msgstr "Betalingsbeløpet overstiger det utestående ordrebeløpet."
 
-#: includes/Payments/Contract/Ledger.php:883
-#: includes/Payments/Contract/Ledger.php:1744
-#: includes/Payments/Contract/Ledger.php:1918
+#: includes/Payments/Contract/Ledger.php:891
+#: includes/Payments/Contract/Ledger.php:1785
+#: includes/Payments/Contract/Ledger.php:1959
 msgid "Another payment is already in progress on this order."
 msgstr "En annen betaling pågår allerede for denne ordren."
 
-#: includes/Payments/Contract/Ledger.php:1127
+#: includes/Payments/Contract/Ledger.php:1135
 msgid "Tip"
 msgstr "Tips"
 
 #. translators: 1: payment ID, 2: expected amount/currency, 3: confirmed amount/currency.
-#: includes/Payments/Contract/Ledger.php:1183
+#: includes/Payments/Contract/Ledger.php:1191
 #, php-format
 msgid "WCPOS payment %1$s amount mismatch: expected %2$s, confirmed %3$s."
 msgstr ""
 "WCPOS-betaling %1$s: beløpet stemmer ikke. Forventet %2$s, bekreftet %3$s."
 
-#: includes/Payments/Contract/Ledger.php:1279
+#: includes/Payments/Contract/Ledger.php:1298
 msgid "Refund must belong to this order."
 msgstr "Refusjonen må tilhøre denne ordren."
 
-#: includes/Payments/Contract/Ledger.php:1282
-#: includes/Payments/Contract/Ledger.php:1297
-#: includes/Payments/Contract/Ledger.php:1352
+#: includes/Payments/Contract/Ledger.php:1301
+#: includes/Payments/Contract/Ledger.php:1316
+#: includes/Payments/Contract/Ledger.php:1371
 msgid "Refund amount cannot be allocated to this payment."
 msgstr "Refusjonsbeløpet kan ikke tilordnes denne betalingen."
 
-#: includes/Payments/Contract/Ledger.php:1315
+#: includes/Payments/Contract/Ledger.php:1334
 msgid "The refund could not be reserved; retry."
 msgstr "Refusjonen kunne ikke reserveres; prøv igjen."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1431
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s was sent to %3$s; confirm it with the provider before retrying."
@@ -1724,90 +1728,90 @@ msgstr ""
 "WCPOS: refusjon #%1$d for %2$s ble sendt til %3$s; bekreft den med leverandøren før du prøver igjen."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1431
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s did not go through %3$s but its reservation could not be removed; check the payment before retrying."
 msgstr ""
 "WCPOS: refusjon #%1$d for %2$s gikk ikke gjennom %3$s, men reservasjonen kunne ikke fjernes; kontroller betalingen før du prøver igjen."
 
-#: includes/Payments/Contract/Ledger.php:1487
-#: includes/Payments/Contract/Ledger.php:1655
+#: includes/Payments/Contract/Ledger.php:1506
+#: includes/Payments/Contract/Ledger.php:1696
 #: includes/Payments/Contract/Settlement.php:51
 msgid "Payment id must be a UUID."
 msgstr "Betalings-ID må være en UUID."
 
-#: includes/Payments/Contract/Ledger.php:1508
-#: includes/Payments/Contract/Ledger.php:1720
+#: includes/Payments/Contract/Ledger.php:1527
+#: includes/Payments/Contract/Ledger.php:1761
 msgid "Payment id conflicts with an existing payment."
 msgstr "Betalings-ID er i konflikt med en eksisterende betaling."
 
-#: includes/Payments/Contract/Ledger.php:1550
+#: includes/Payments/Contract/Ledger.php:1569
 msgid "Refund status is invalid."
 msgstr "Statusen for refusjonen er ugyldig."
 
-#: includes/Payments/Contract/Ledger.php:1658
-#: includes/Payments/Contract/Ledger.php:1662
+#: includes/Payments/Contract/Ledger.php:1699
+#: includes/Payments/Contract/Ledger.php:1703
 msgid "Payment amount must be positive."
 msgstr "Betalingsbeløpet må være positivt."
 
-#: includes/Payments/Contract/Ledger.php:1667
+#: includes/Payments/Contract/Ledger.php:1708
 msgid "Payment currency must match the order."
 msgstr "Betalingsvalutaen må samsvare med ordren."
 
-#: includes/Payments/Contract/Ledger.php:1743
+#: includes/Payments/Contract/Ledger.php:1784
 msgid "Provider-confirmed amount or currency does not match the payment."
 msgstr ""
 "Beløp eller valuta bekreftet av leverandøren samsvarer ikke med betalingen."
 
-#: includes/Payments/Contract/Ledger.php:1849
+#: includes/Payments/Contract/Ledger.php:1890
 msgid "The order is not covered by its payments."
 msgstr "Betalingene dekker ikke ordren."
 
 #. translators: %s: payment row uuid.
-#: includes/Payments/Contract/Ledger.php:1995
+#: includes/Payments/Contract/Ledger.php:2036
 #, php-format
 msgid "WCPOS payment %s voided."
 msgstr "WCPOS-betaling %s annullert."
 
 #. translators: 1: payment row uuid, 2: void reason given by the cashier.
-#: includes/Payments/Contract/Ledger.php:1997
+#: includes/Payments/Contract/Ledger.php:2038
 #, php-format
 msgid "WCPOS payment %1$s voided: %2$s"
 msgstr "WCPOS-betaling %1$s annullert: %2$s"
 
-#: includes/Payments/Contract/Ledger.php:2038
+#: includes/Payments/Contract/Ledger.php:2079
 msgid "Tender correction is not available while a fiscal module is active."
 msgstr ""
 "Korrigering av betalingsmåte er ikke tilgjengelig mens en fiskalmodul er aktiv."
 
-#: includes/Payments/Contract/Ledger.php:2075
+#: includes/Payments/Contract/Ledger.php:2116
 msgid "This payment cannot be corrected."
 msgstr "Denne betalingen kan ikke korrigeres."
 
 #. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount.
-#: includes/Payments/Contract/Ledger.php:2140
+#: includes/Payments/Contract/Ledger.php:2181
 #, php-format
 msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s)"
 msgstr "WCPOS-betaling %1$s korrigert: %2$s til %3$s (%4$s)"
 
 #. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount, 5: reference the cashier gave.
-#: includes/Payments/Contract/Ledger.php:2142
+#: includes/Payments/Contract/Ledger.php:2183
 #, php-format
 msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s), reference %5$s"
 msgstr "WCPOS-betaling %1$s korrigert: %2$s til %3$s (%4$s), referanse %5$s"
 
 #. translators: %s: what the deferred work was for.
-#: includes/Payments/Contract/Ledger.php:2893
+#: includes/Payments/Contract/Ledger.php:2947
 #, php-format
 msgid "WCPOS: %s did not complete; reconcile manually."
 msgstr "WCPOS: %s ble ikke fullført; avstem manuelt."
 
-#: includes/Payments/Contract/Ledger.php:3282
+#: includes/Payments/Contract/Ledger.php:3368
 msgid "Payment not found."
 msgstr "Betaling ikke funnet."
 
-#: includes/Payments/Contract/Ledger.php:3292
+#: includes/Payments/Contract/Ledger.php:3378
 msgid "Payment transition is invalid."
 msgstr "Ugyldig betalingsstatusovergang."
 
@@ -1823,17 +1827,37 @@ msgstr "En betalingskommando trenger ordreversjonen den ble opprettet mot."
 msgid "Another payment operation is running on this order."
 msgstr "En annen betalingsoperasjon pågår for denne ordren."
 
-#: includes/Payments/Contract/Payments_Sweeper.php:108
+#: includes/Payments/Contract/Payments_Sweeper.php:112
 msgid "Every ten minutes"
 msgstr "Hvert tiende minutt"
 
+#. translators: 1: payment row uuid, 2: charged amount with currency.
+#: includes/Payments/Contract/Payments_Sweeper.php:201
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention."
+msgstr ""
+"WCPOS-betaling %1$s: Betalingsleverandøren melder at %2$s ble belastet etter at denne betalingen ble annullert. Beløpet er ikke medregnet i denne ordren: refunder det hos leverandøren eller registrer det på ordren — krever oppfølging."
+
+#. translators: 1: payment row uuid, 2: payment amount with currency.
+#: includes/Payments/Contract/Payments_Sweeper.php:206
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention."
+msgstr ""
+"WCPOS-betaling %1$s: Den etterfølgende kontrollen av denne annullerte kortbetalingen på %2$s kunne ikke fullføres. Sjekk betalingsleverandørens kontrollpanel for å se om det ble belastet et beløp etter annulleringen — krever oppfølging."
+
 #. translators: 1: payment row uuid, 2: leg amount with currency.
-#: includes/Payments/Contract/Payments_Sweeper.php:199
+#: includes/Payments/Contract/Payments_Sweeper.php:283
 #, php-format
 msgid ""
 "WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention."
 msgstr ""
 "WCPOS-betaling %1$s: autorisasjonen for %2$s utløp etter at ordren ble markert som betalt, og beløpet ble aldri belastet – krever oppfølging."
+
+#: includes/Payments/Contract/Payment_Veto.php:146
+msgid "The store refused this payment. Check the order and try again."
+msgstr "Butikken avviste denne betalingen. Kontroller ordren og prøv igjen."
 
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
@@ -1936,25 +1960,25 @@ msgstr "Dagsoppgjørsnummeret ligger for langt foran kassens nummersekvens."
 msgid "The closure number precedes the register sequence."
 msgstr "Dagsoppgjørsnummeret kommer før kassens nummerserie."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print er deaktivert på dette nettstedet."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "WCPOS Cloud Print krever at nettstedet bruker HTTPS. Angi en adresse som begynner med https:// som nettstedets adresse (URL) under Innstillinger > Generelt, og prøv igjen."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Kunne ikke opprette et reléverifiseringstoken."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "Reléregistrering mislyktes."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "Reléregistrering returnerte ugyldig legitimasjon."
 
@@ -5410,11 +5434,11 @@ msgid ""
 msgstr ""
 "POS synkroniseres fortsatt via endringsloggen, men integritetskontrollen i bakgrunnen, som fanger opp endringer gjort utenfor WordPress (direkte databaseendringer og enkelte importer), kjører ikke på denne databasen. SQLite støttes ikke som database av WCPOS."
 
-#: includes/Sync/Order_Write_Payload.php:435
+#: includes/Sync/Order_Write_Payload.php:437
 msgid "date_created_gmt cannot be more than 24 hours in the future."
 msgstr "date_created_gmt kan ikke være mer enn 24 timer i fremtiden."
 
-#: includes/Sync/Order_Write_Payload.php:441
+#: includes/Sync/Order_Write_Payload.php:443
 msgid "date_created_gmt must be a valid ISO 8601 UTC date."
 msgstr "date_created_gmt må være en gyldig ISO 8601 UTC-dato."
 

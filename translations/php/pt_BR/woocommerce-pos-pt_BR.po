@@ -551,14 +551,14 @@ msgstr "O gateway de pagamento não está disponível para o checkout do POS."
 #. translators: REST API schema field label or error message.
 #: includes/API/V1/Checkout_Controller.php:284
 #: includes/API/V1/Receipts_Controller.php:283
-#: includes/API/V2/Payments_Controller.php:466
+#: includes/API/V2/Payments_Controller.php:522
 #: includes/Payments/Contract/Settlement.php:92
 msgid "Order not found."
 msgstr "Pedido não encontrado."
 
 #: includes/API/V1/Checkout_Controller.php:294
 #: includes/API/V1/Orders_Controller.php:642
-#: includes/API/V2/Payments_Controller.php:470
+#: includes/API/V2/Payments_Controller.php:526
 msgid "Sorry, you are not allowed to edit this order."
 msgstr "Desculpe, você não tem permissão para editar este pedido."
 
@@ -826,11 +826,11 @@ msgid ""
 msgstr ""
 "As impressoras Star CloudPRNT exigem trabalhos de modelo baseados no pedido ou um payload bruto."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1223
+#: includes/API/V1/Print_Jobs_Controller.php:1226
 msgid "No relay verification is pending."
 msgstr "Nenhuma verificação de relé está pendente."
 
-#: includes/API/V1/Print_Jobs_Controller.php:1263
+#: includes/API/V1/Print_Jobs_Controller.php:1266
 msgid "Sorry, you cannot manage print jobs."
 msgstr ""
 "Desculpe, você não tem permissão para gerenciar trabalhos de impressão."
@@ -1158,32 +1158,36 @@ msgstr "Valor de meta_data _woocommerce_pos_uuid inválido."
 msgid "Collection \"%1$s\" is not served by this route. Supported: %2$s."
 msgstr "A coleção “%1$s” não é atendida por esta rota. Compatíveis: %2$s."
 
-#: includes/API/V2/Payments_Controller.php:141
+#: includes/API/V2/Coupon_Types_Controller.php:59
+msgid "Sorry, you cannot view coupon types."
+msgstr "Você não pode ver os tipos de cupom."
+
+#: includes/API/V2/Payments_Controller.php:197
 msgid "Sorry, you cannot manage order payments."
 msgstr "Desculpe, você não pode gerenciar pagamentos de pedidos."
 
-#: includes/API/V2/Payments_Controller.php:161
+#: includes/API/V2/Payments_Controller.php:217
 msgid "Payment must be an object."
 msgstr "O pagamento precisa ser um objeto."
 
-#: includes/API/V2/Payments_Controller.php:232
+#: includes/API/V2/Payments_Controller.php:288
 #: includes/API/V2/Payment_Methods_Controller.php:110
 #: includes/Payments/Contract/Gateway_Handler.php:59
 #: includes/Payments/Contract/Gateway_Submission.php:131
-#: includes/Payments/Contract/Ledger.php:1680
+#: includes/Payments/Contract/Ledger.php:1721
 msgid "Payment method not found."
 msgstr "Forma de pagamento não encontrada."
 
-#: includes/API/V2/Payments_Controller.php:238
+#: includes/API/V2/Payments_Controller.php:294
 msgid "Values must be an object and attempt ID a UUID."
 msgstr "Os valores devem ser um objeto e o ID da tentativa deve ser um UUID."
 
-#: includes/API/V2/Payments_Controller.php:243
+#: includes/API/V2/Payments_Controller.php:299
 msgid "Attempt ID must name the sent attempt to cancel."
 msgstr ""
 "O ID da tentativa deve identificar a tentativa enviada a ser cancelada."
 
-#: includes/API/V2/Payments_Controller.php:373
+#: includes/API/V2/Payments_Controller.php:429
 msgid "Invalid payment operation parameters."
 msgstr "Parâmetros de operação de pagamento inválidos."
 
@@ -1197,7 +1201,7 @@ msgstr "Desculpe, você não pode inicializar formas de pagamento."
 
 #: includes/API/V2/Payment_Methods_Controller.php:116
 #: includes/Payments/Contract/Gateway_Submission.php:52
-#: includes/Payments/Contract/Ledger.php:3287
+#: includes/Payments/Contract/Ledger.php:3373
 msgid "Payment capture mode is unsupported."
 msgstr "Modo de captura de pagamento sem suporte."
 
@@ -1477,16 +1481,16 @@ msgstr ""
 msgid "Clearing the awaiting-customer state"
 msgstr "Limpando o estado de espera do cliente"
 
-#: includes/Payments/Contract/Command_Log.php:105
+#: includes/Payments/Contract/Command_Log.php:106
 msgid "This command ID was already used with a different request."
 msgstr "Este ID de comando já foi usado em outra solicitação."
 
-#: includes/Payments/Contract/Command_Log.php:250
+#: includes/Payments/Contract/Command_Log.php:257
 #: includes/Payments/Contract/Gateway_Submission.php:109
 msgid "This attempt was cancelled or superseded at the till."
 msgstr "Esta tentativa foi cancelada ou substituída no caixa."
 
-#: includes/Payments/Contract/Command_Log.php:276
+#: includes/Payments/Contract/Command_Log.php:283
 msgid "The order changed since this command was built; read it again."
 msgstr ""
 "O pedido foi alterado desde que este comando foi criado. Leia-o novamente."
@@ -1651,80 +1655,80 @@ msgstr "Escolha uma das opções listadas."
 msgid "Check the payment fields."
 msgstr "Verifique os campos de pagamento."
 
-#: includes/Payments/Contract/Ledger.php:560
+#: includes/Payments/Contract/Ledger.php:568
 msgid ""
 "This till asked for a reader connection the store does not allow for this payment method."
 msgstr ""
 "Este caixa solicitou uma conexão com um leitor que a loja não permite para este método de pagamento."
 
-#: includes/Payments/Contract/Ledger.php:592
-#: includes/Payments/Contract/Ledger.php:800
+#: includes/Payments/Contract/Ledger.php:600
+#: includes/Payments/Contract/Ledger.php:808
 msgid "This payment was started on a different reader connection."
 msgstr "Este pagamento foi iniciado por outra conexão com o leitor."
 
-#: includes/Payments/Contract/Ledger.php:617
+#: includes/Payments/Contract/Ledger.php:625
 msgid ""
 "This payment method cannot be recorded; it has to run its own payment leg."
 msgstr ""
 "Este pagamento não pode ser registrado; ele precisa seguir seu próprio fluxo de pagamento."
 
-#: includes/Payments/Contract/Ledger.php:623
+#: includes/Payments/Contract/Ledger.php:631
 msgid "Recorded payments must be captured or authorized."
 msgstr "Pagamentos registrados precisam ser capturados ou autorizados."
 
-#: includes/Payments/Contract/Ledger.php:631
-#: includes/Payments/Contract/Ledger.php:635
+#: includes/Payments/Contract/Ledger.php:639
+#: includes/Payments/Contract/Ledger.php:643
 msgid "Tendered amount is invalid for this payment method."
 msgstr "O valor recebido é inválido para esta forma de pagamento."
 
-#: includes/Payments/Contract/Ledger.php:863
+#: includes/Payments/Contract/Ledger.php:871
 msgid "Payment method is disabled."
 msgstr "A forma de pagamento está desativada."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1741
-#: includes/Payments/Contract/Ledger.php:1802
+#: includes/Payments/Contract/Ledger.php:879
+#: includes/Payments/Contract/Ledger.php:1782
+#: includes/Payments/Contract/Ledger.php:1843
 msgid "The order is already paid."
 msgstr "O pedido já foi pago."
 
-#: includes/Payments/Contract/Ledger.php:871
-#: includes/Payments/Contract/Ledger.php:1742
+#: includes/Payments/Contract/Ledger.php:879
+#: includes/Payments/Contract/Ledger.php:1783
 msgid "Payment amount exceeds the order balance."
 msgstr "O valor do pagamento excede o saldo do pedido."
 
-#: includes/Payments/Contract/Ledger.php:883
-#: includes/Payments/Contract/Ledger.php:1744
-#: includes/Payments/Contract/Ledger.php:1918
+#: includes/Payments/Contract/Ledger.php:891
+#: includes/Payments/Contract/Ledger.php:1785
+#: includes/Payments/Contract/Ledger.php:1959
 msgid "Another payment is already in progress on this order."
 msgstr "Já há outro pagamento em andamento neste pedido."
 
-#: includes/Payments/Contract/Ledger.php:1127
+#: includes/Payments/Contract/Ledger.php:1135
 msgid "Tip"
 msgstr "Gorjeta"
 
 #. translators: 1: payment ID, 2: expected amount/currency, 3: confirmed amount/currency.
-#: includes/Payments/Contract/Ledger.php:1183
+#: includes/Payments/Contract/Ledger.php:1191
 #, php-format
 msgid "WCPOS payment %1$s amount mismatch: expected %2$s, confirmed %3$s."
 msgstr ""
 "Valor divergente no pagamento %1$s do WCPOS: esperado %2$s, confirmado %3$s."
 
-#: includes/Payments/Contract/Ledger.php:1279
+#: includes/Payments/Contract/Ledger.php:1298
 msgid "Refund must belong to this order."
 msgstr "O reembolso precisa pertencer a este pedido."
 
-#: includes/Payments/Contract/Ledger.php:1282
-#: includes/Payments/Contract/Ledger.php:1297
-#: includes/Payments/Contract/Ledger.php:1352
+#: includes/Payments/Contract/Ledger.php:1301
+#: includes/Payments/Contract/Ledger.php:1316
+#: includes/Payments/Contract/Ledger.php:1371
 msgid "Refund amount cannot be allocated to this payment."
 msgstr "Não é possível alocar o valor do reembolso a este pagamento."
 
-#: includes/Payments/Contract/Ledger.php:1315
+#: includes/Payments/Contract/Ledger.php:1334
 msgid "The refund could not be reserved; retry."
 msgstr "Não foi possível reservar o reembolso; tente novamente."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1431
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s was sent to %3$s; confirm it with the provider before retrying."
@@ -1732,91 +1736,91 @@ msgstr ""
 "WCPOS: o reembolso #%1$d de %2$s foi enviado para %3$s; confirme com o provedor antes de tentar novamente."
 
 #. translators: 1: refund ID, 2: amount with currency, 3: payment method ID
-#: includes/Payments/Contract/Ledger.php:1412
+#: includes/Payments/Contract/Ledger.php:1431
 #, php-format
 msgid ""
 "WCPOS: refund #%1$d for %2$s did not go through %3$s but its reservation could not be removed; check the payment before retrying."
 msgstr ""
 "WCPOS: o reembolso #%1$d de %2$s não foi processado por %3$s, mas não foi possível remover a reserva; verifique o pagamento antes de tentar novamente."
 
-#: includes/Payments/Contract/Ledger.php:1487
-#: includes/Payments/Contract/Ledger.php:1655
+#: includes/Payments/Contract/Ledger.php:1506
+#: includes/Payments/Contract/Ledger.php:1696
 #: includes/Payments/Contract/Settlement.php:51
 msgid "Payment id must be a UUID."
 msgstr "O ID do pagamento precisa ser um UUID."
 
-#: includes/Payments/Contract/Ledger.php:1508
-#: includes/Payments/Contract/Ledger.php:1720
+#: includes/Payments/Contract/Ledger.php:1527
+#: includes/Payments/Contract/Ledger.php:1761
 msgid "Payment id conflicts with an existing payment."
 msgstr "O ID do pagamento entra em conflito com um pagamento existente."
 
-#: includes/Payments/Contract/Ledger.php:1550
+#: includes/Payments/Contract/Ledger.php:1569
 msgid "Refund status is invalid."
 msgstr "O status do reembolso é inválido."
 
-#: includes/Payments/Contract/Ledger.php:1658
-#: includes/Payments/Contract/Ledger.php:1662
+#: includes/Payments/Contract/Ledger.php:1699
+#: includes/Payments/Contract/Ledger.php:1703
 msgid "Payment amount must be positive."
 msgstr "O valor do pagamento precisa ser positivo."
 
-#: includes/Payments/Contract/Ledger.php:1667
+#: includes/Payments/Contract/Ledger.php:1708
 msgid "Payment currency must match the order."
 msgstr "A moeda do pagamento precisa ser a mesma do pedido."
 
-#: includes/Payments/Contract/Ledger.php:1743
+#: includes/Payments/Contract/Ledger.php:1784
 msgid "Provider-confirmed amount or currency does not match the payment."
 msgstr ""
 "O valor ou a moeda confirmados pelo provedor não correspondem ao pagamento."
 
-#: includes/Payments/Contract/Ledger.php:1849
+#: includes/Payments/Contract/Ledger.php:1890
 msgid "The order is not covered by its payments."
 msgstr "Os pagamentos não cobrem o valor do pedido."
 
 #. translators: %s: payment row uuid.
-#: includes/Payments/Contract/Ledger.php:1995
+#: includes/Payments/Contract/Ledger.php:2036
 #, php-format
 msgid "WCPOS payment %s voided."
 msgstr "Pagamento %s do WCPOS anulado."
 
 #. translators: 1: payment row uuid, 2: void reason given by the cashier.
-#: includes/Payments/Contract/Ledger.php:1997
+#: includes/Payments/Contract/Ledger.php:2038
 #, php-format
 msgid "WCPOS payment %1$s voided: %2$s"
 msgstr "Pagamento %1$s do WCPOS anulado: %2$s"
 
-#: includes/Payments/Contract/Ledger.php:2038
+#: includes/Payments/Contract/Ledger.php:2079
 msgid "Tender correction is not available while a fiscal module is active."
 msgstr ""
 "A correção do método de pagamento não está disponível enquanto um módulo fiscal estiver ativo."
 
-#: includes/Payments/Contract/Ledger.php:2075
+#: includes/Payments/Contract/Ledger.php:2116
 msgid "This payment cannot be corrected."
 msgstr "Este pagamento não pode ser corrigido."
 
 #. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount.
-#: includes/Payments/Contract/Ledger.php:2140
+#: includes/Payments/Contract/Ledger.php:2181
 #, php-format
 msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s)"
 msgstr "Pagamento WCPOS %1$s corrigido: %2$s para %3$s (%4$s)"
 
 #. translators: 1: payment row uuid, 2: old payment method title, 3: new payment method title, 4: amount, 5: reference the cashier gave.
-#: includes/Payments/Contract/Ledger.php:2142
+#: includes/Payments/Contract/Ledger.php:2183
 #, php-format
 msgid "WCPOS payment %1$s corrected: %2$s to %3$s (%4$s), reference %5$s"
 msgstr ""
 "Pagamento WCPOS %1$s corrigido: %2$s para %3$s (%4$s), referência %5$s"
 
 #. translators: %s: what the deferred work was for.
-#: includes/Payments/Contract/Ledger.php:2893
+#: includes/Payments/Contract/Ledger.php:2947
 #, php-format
 msgid "WCPOS: %s did not complete; reconcile manually."
 msgstr "WCPOS: %s não foi concluído; reconcilie manualmente."
 
-#: includes/Payments/Contract/Ledger.php:3282
+#: includes/Payments/Contract/Ledger.php:3368
 msgid "Payment not found."
 msgstr "Pagamento não encontrado."
 
-#: includes/Payments/Contract/Ledger.php:3292
+#: includes/Payments/Contract/Ledger.php:3378
 msgid "Payment transition is invalid."
 msgstr "Transição de pagamento inválida."
 
@@ -1833,17 +1837,37 @@ msgstr ""
 msgid "Another payment operation is running on this order."
 msgstr "Outra operação de pagamento está em andamento neste pedido."
 
-#: includes/Payments/Contract/Payments_Sweeper.php:108
+#: includes/Payments/Contract/Payments_Sweeper.php:112
 msgid "Every ten minutes"
 msgstr "A cada dez minutos"
 
+#. translators: 1: payment row uuid, 2: charged amount with currency.
+#: includes/Payments/Contract/Payments_Sweeper.php:201
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the payment provider reports %2$s was captured after this payment was voided. It is not counted on this order: refund it at the provider, or record it on the order — needs attention."
+msgstr ""
+"Pagamento WCPOS %1$s: o provedor de pagamentos informa que %2$s foi cobrado após o cancelamento deste pagamento. O valor não foi contabilizado neste pedido: solicite o reembolso ao provedor ou registre-o no pedido — requer atenção."
+
+#. translators: 1: payment row uuid, 2: payment amount with currency.
+#: includes/Payments/Contract/Payments_Sweeper.php:206
+#, php-format
+msgid ""
+"WCPOS payment %1$s: the late check on this voided card payment for %2$s could not be completed. Check the payment provider dashboard for a charge after the void — needs attention."
+msgstr ""
+"Pagamento WCPOS %1$s: não foi possível concluir a verificação posterior deste pagamento com cartão cancelado no valor de %2$s. Verifique no painel do provedor de pagamentos se houve uma cobrança após o cancelamento — requer atenção."
+
 #. translators: 1: payment row uuid, 2: leg amount with currency.
-#: includes/Payments/Contract/Payments_Sweeper.php:199
+#: includes/Payments/Contract/Payments_Sweeper.php:283
 #, php-format
 msgid ""
 "WCPOS payment %1$s: the authorization for %2$s expired after the order was marked paid and was never captured — needs attention."
 msgstr ""
 "Pagamento %1$s do WCPOS: a autorização de %2$s expirou depois que o pedido foi marcado como pago e não foi capturada — requer atenção."
+
+#: includes/Payments/Contract/Payment_Veto.php:146
+msgid "The store refused this payment. Check the order and try again."
+msgstr "A loja recusou este pagamento. Verifique o pedido e tente novamente."
 
 #: includes/Payments/Contract/Settlement.php:196
 msgid "Could not save the pending payment confirmation."
@@ -1947,25 +1971,25 @@ msgstr "O número de fechamento está muito à frente da sequência do caixa."
 msgid "The closure number precedes the register sequence."
 msgstr "O número do fechamento é anterior à sequência do caixa."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:80
+#: includes/Services/Cloud_Print_Relay_Service.php:89
 msgid "WCPOS Cloud Print is disabled on this site."
 msgstr "WCPOS Cloud Print está desativado neste site."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:90
+#: includes/Services/Cloud_Print_Relay_Service.php:99
 msgid ""
 "WCPOS Cloud Print needs your site to use HTTPS. Set the Site Address (URL) in Settings > General to an https:// address, then try again."
 msgstr ""
 "O WCPOS Cloud Print exige que seu site use HTTPS. Defina o endereço do site (URL) em Configurações > Geral como um endereço https:// e tente novamente."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:97
+#: includes/Services/Cloud_Print_Relay_Service.php:107
 msgid "Could not create a relay verification token."
 msgstr "Não foi possível criar um token de verificação de retransmissão."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:123
+#: includes/Services/Cloud_Print_Relay_Service.php:142
 msgid "Relay registration failed."
 msgstr "O registro do relé falhou."
 
-#: includes/Services/Cloud_Print_Relay_Service.php:130
+#: includes/Services/Cloud_Print_Relay_Service.php:149
 msgid "Relay registration returned invalid credentials."
 msgstr "O registro de retransmissão retornou credenciais inválidas."
 
@@ -5430,11 +5454,11 @@ msgid ""
 msgstr ""
 "O POS continua sincronizando pelo registro de alterações, mas a verificação de integridade em segundo plano, que detecta alterações feitas fora do WordPress (edições diretas no banco de dados e algumas importações), não é executada neste banco de dados. O SQLite não é um banco de dados compatível com o WCPOS."
 
-#: includes/Sync/Order_Write_Payload.php:435
+#: includes/Sync/Order_Write_Payload.php:437
 msgid "date_created_gmt cannot be more than 24 hours in the future."
 msgstr "date_created_gmt não pode estar mais de 24 horas no futuro."
 
-#: includes/Sync/Order_Write_Payload.php:441
+#: includes/Sync/Order_Write_Payload.php:443
 msgid "date_created_gmt must be a valid ISO 8601 UTC date."
 msgstr "date_created_gmt deve ser uma data UTC válida em ISO 8601."
 
