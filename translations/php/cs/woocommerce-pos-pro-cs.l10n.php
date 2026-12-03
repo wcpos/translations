@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Rušení — čekání na potvrzení terminálu…',
 		'Payment cancelled' => 'Platba zrušena',
 		'The terminal declined or cancelled the payment.' => 'Terminál platbu zamítl nebo zrušil.',
+		'The payment wasn\'t sent to the terminal.' => 'Platba nebyla odeslána do terminálu.',
 		'Card declined.' => 'Karta byla zamítnuta.',
 		'Timed out — payment cancelled' => 'Vypršel časový limit — platba zrušena',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Částka potvrzená terminálem nesouhlasí. Zkontrolujte terminál a objednávku.',

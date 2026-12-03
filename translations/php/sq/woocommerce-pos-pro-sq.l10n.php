@@ -120,6 +120,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Po anulohet — në pritje të konfirmimit nga terminali…',
 		'Payment cancelled' => 'Pagesa u anulua',
 		'The terminal declined or cancelled the payment.' => 'Terminali e refuzoi ose e anuloi pagesën.',
+		'The payment wasn\'t sent to the terminal.' => 'Pagesa nuk u dërgua te terminali.',
 		'Card declined.' => 'Karta u refuzua.',
 		'Timed out — payment cancelled' => 'Koha mbaroi — pagesa u anulua',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Shuma e konfirmuar nga terminali nuk përputhej. Kontrolloni terminalin dhe porosinë.',

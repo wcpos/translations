@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'កំពុងបោះបង់ — រង់ចាំការបញ្ជាក់ពីស្ថានីយ…',
 		'Payment cancelled' => 'ការទូទាត់ត្រូវបានបោះបង់',
 		'The terminal declined or cancelled the payment.' => 'ស្ថានីយបានបដិសេធ ឬបោះបង់ការទូទាត់។',
+		'The payment wasn\'t sent to the terminal.' => 'មិនបានផ្ញើការទូទាត់ទៅកាន់ស្ថានីយទេ។',
 		'Card declined.' => 'កាតត្រូវបានបដិសេធ។',
 		'Timed out — payment cancelled' => 'អស់ពេល — ការទូទាត់ត្រូវបានបោះបង់',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'ចំនួនទឹកប្រាក់ដែលស្ថានីយបានបញ្ជាក់មិនត្រូវគ្នាទេ។ សូមពិនិត្យស្ថានីយ និងការបញ្ជាទិញ។',

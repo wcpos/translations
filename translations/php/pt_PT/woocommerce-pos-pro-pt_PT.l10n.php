@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'A cancelar — à espera da confirmação do terminal…',
 		'Payment cancelled' => 'Pagamento cancelado',
 		'The terminal declined or cancelled the payment.' => 'O terminal recusou ou cancelou o pagamento.',
+		'The payment wasn\'t sent to the terminal.' => 'O pagamento não foi enviado para o terminal.',
 		'Card declined.' => 'Cartão recusado.',
 		'Timed out — payment cancelled' => 'Tempo esgotado — pagamento cancelado',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'O montante confirmado pelo terminal não corresponde. Verifique o terminal e a encomenda.',

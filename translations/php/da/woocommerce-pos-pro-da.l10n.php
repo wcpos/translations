@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Annullerer — venter på bekræftelse fra terminalen…',
 		'Payment cancelled' => 'Betaling annulleret',
 		'The terminal declined or cancelled the payment.' => 'Terminalen afviste eller annullerede betalingen.',
+		'The payment wasn\'t sent to the terminal.' => 'Betalingen blev ikke sendt til terminalen.',
 		'Card declined.' => 'Kortet blev afvist.',
 		'Timed out — payment cancelled' => 'Tiden udløb — betaling annulleret',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Beløbet, som terminalen bekræftede, stemmer ikke. Kontrollér terminalen og ordren.',

@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'S’està cancel·lant — s’espera la confirmació del terminal…',
 		'Payment cancelled' => 'Pagament cancel·lat',
 		'The terminal declined or cancelled the payment.' => 'El terminal ha rebutjat o cancel·lat el pagament.',
+		'The payment wasn\'t sent to the terminal.' => 'El pagament no s\'ha enviat al terminal.',
 		'Card declined.' => 'S’ha rebutjat la targeta.',
 		'Timed out — payment cancelled' => 'Temps esgotat — pagament cancel·lat',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'L’import confirmat pel terminal no coincideix. Comprova el terminal i la comanda.',

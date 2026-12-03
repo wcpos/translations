@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Megszakítás — várakozás a terminál megerősítésére…',
 		'Payment cancelled' => 'Fizetés megszakítva',
 		'The terminal declined or cancelled the payment.' => 'A terminál elutasította vagy megszakította a fizetést.',
+		'The payment wasn\'t sent to the terminal.' => 'A fizetés nem lett elküldve a terminálra.',
 		'Card declined.' => 'A kártyát elutasították.',
 		'Timed out — payment cancelled' => 'Lejárt az idő — fizetés megszakítva',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'A terminál által megerősített összeg nem egyezik. Ellenőrizze a terminált és a rendelést.',

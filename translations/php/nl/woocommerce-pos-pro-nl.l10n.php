@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Annuleren — wachten op bevestiging van de betaalterminal…',
 		'Payment cancelled' => 'Betaling geannuleerd',
 		'The terminal declined or cancelled the payment.' => 'De betaalterminal heeft de betaling geweigerd of geannuleerd.',
+		'The payment wasn\'t sent to the terminal.' => 'De betaling is niet naar de terminal verzonden.',
 		'Card declined.' => 'Kaart geweigerd.',
 		'Timed out — payment cancelled' => 'Time-out — betaling geannuleerd',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Het bedrag dat de betaalterminal heeft bevestigd, komt niet overeen. Controleer de betaalterminal en de bestelling.',

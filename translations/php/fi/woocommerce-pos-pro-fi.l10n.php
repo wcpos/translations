@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Peruutetaan — odotetaan päätteen vahvistusta…',
 		'Payment cancelled' => 'Maksu peruutettu',
 		'The terminal declined or cancelled the payment.' => 'Pääte hylkäsi tai peruutti maksun.',
+		'The payment wasn\'t sent to the terminal.' => 'Maksua ei lähetetty maksupäätteeseen.',
 		'Card declined.' => 'Kortti hylättiin.',
 		'Timed out — payment cancelled' => 'Aikakatkaisu — maksu peruutettu',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Päätteen vahvistama summa ei täsmää. Tarkista pääte ja tilaus.',

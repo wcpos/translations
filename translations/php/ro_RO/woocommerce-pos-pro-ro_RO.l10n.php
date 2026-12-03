@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Se anulează — se așteaptă confirmarea terminalului…',
 		'Payment cancelled' => 'Plată anulată',
 		'The terminal declined or cancelled the payment.' => 'Terminalul a refuzat sau a anulat plata.',
+		'The payment wasn\'t sent to the terminal.' => 'Plata nu a fost trimisă la terminal.',
 		'Card declined.' => 'Card refuzat.',
 		'Timed out — payment cancelled' => 'Timp expirat — plata a fost anulată',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Suma confirmată de terminal nu corespunde. Verificați terminalul și comanda.',

@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Avbryter — väntar på bekräftelse från terminalen…',
 		'Payment cancelled' => 'Betalningen avbröts',
 		'The terminal declined or cancelled the payment.' => 'Terminalen nekade eller avbröt betalningen.',
+		'The payment wasn\'t sent to the terminal.' => 'Betalningen skickades inte till terminalen.',
 		'Card declined.' => 'Kortet nekades.',
 		'Timed out — payment cancelled' => 'Tidsgränsen överskreds — betalningen avbröts',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Beloppet som terminalen bekräftade stämmer inte. Kontrollera terminalen och ordern.',

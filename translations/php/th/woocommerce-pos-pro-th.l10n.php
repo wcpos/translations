@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'กำลังยกเลิก — รอเครื่องยืนยัน…',
 		'Payment cancelled' => 'ยกเลิกการชำระเงินแล้ว',
 		'The terminal declined or cancelled the payment.' => 'เครื่องปฏิเสธหรือยกเลิกการชำระเงิน',
+		'The payment wasn\'t sent to the terminal.' => 'ไม่ได้ส่งการชำระเงินไปยังเครื่องรับชำระเงิน',
 		'Card declined.' => 'บัตรถูกปฏิเสธ',
 		'Timed out — payment cancelled' => 'หมดเวลา — ยกเลิกการชำระเงินแล้ว',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'ยอดเงินที่เครื่องยืนยันไม่ตรงกัน โปรดตรวจสอบเครื่องและคำสั่งซื้อ',

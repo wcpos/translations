@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Tühistatakse – oodatakse terminali kinnitust…',
 		'Payment cancelled' => 'Makse tühistati',
 		'The terminal declined or cancelled the payment.' => 'Terminal lükkas makse tagasi või tühistas selle.',
+		'The payment wasn\'t sent to the terminal.' => 'Makse ei saadetud terminali.',
 		'Card declined.' => 'Kaart lükati tagasi.',
 		'Timed out — payment cancelled' => 'Aeg sai täis – makse tühistati',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Terminali kinnitatud summa ei ühti. Kontrollige terminali ja tellimust.',

@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Ακύρωση — αναμονή επιβεβαίωσης από το τερματικό…',
 		'Payment cancelled' => 'Η πληρωμή ακυρώθηκε',
 		'The terminal declined or cancelled the payment.' => 'Το τερματικό απέρριψε ή ακύρωσε την πληρωμή.',
+		'The payment wasn\'t sent to the terminal.' => 'Η πληρωμή δεν στάλθηκε στο τερματικό.',
 		'Card declined.' => 'Η κάρτα απορρίφθηκε.',
 		'Timed out — payment cancelled' => 'Έληξε ο χρόνος αναμονής — η πληρωμή ακυρώθηκε',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Το ποσό που επιβεβαίωσε το τερματικό δεν συμφωνεί. Ελέγξτε το τερματικό και την παραγγελία.',

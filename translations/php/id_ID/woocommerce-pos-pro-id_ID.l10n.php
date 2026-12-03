@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Membatalkan — menunggu konfirmasi terminal…',
 		'Payment cancelled' => 'Pembayaran dibatalkan',
 		'The terminal declined or cancelled the payment.' => 'Terminal menolak atau membatalkan pembayaran.',
+		'The payment wasn\'t sent to the terminal.' => 'Pembayaran tidak dikirim ke terminal.',
 		'Card declined.' => 'Kartu ditolak.',
 		'Timed out — payment cancelled' => 'Waktu habis — pembayaran dibatalkan',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Jumlah yang dikonfirmasi terminal tidak cocok. Periksa terminal dan pesanan.',

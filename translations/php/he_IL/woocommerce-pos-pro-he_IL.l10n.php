@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'מתבטל — ממתינים לאישור מהמסוף…',
 		'Payment cancelled' => 'התשלום בוטל',
 		'The terminal declined or cancelled the payment.' => 'המסוף דחה או ביטל את התשלום.',
+		'The payment wasn\'t sent to the terminal.' => 'התשלום לא נשלח למסוף.',
 		'Card declined.' => 'הכרטיס נדחה.',
 		'Timed out — payment cancelled' => 'תם הזמן הקצוב — התשלום בוטל',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'הסכום שאושר במסוף אינו תואם. יש לבדוק את המסוף ואת ההזמנה.',

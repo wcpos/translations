@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'रद्द किया जा रहा है — टर्मिनल की पुष्टि का इंतज़ार…',
 		'Payment cancelled' => 'भुगतान रद्द किया गया',
 		'The terminal declined or cancelled the payment.' => 'टर्मिनल ने भुगतान अस्वीकार या रद्द कर दिया।',
+		'The payment wasn\'t sent to the terminal.' => 'भुगतान टर्मिनल पर नहीं भेजा गया।',
 		'Card declined.' => 'कार्ड अस्वीकार किया गया।',
 		'Timed out — payment cancelled' => 'समय सीमा समाप्त — भुगतान रद्द किया गया',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'टर्मिनल द्वारा पुष्टि की गई राशि मेल नहीं खाती। टर्मिनल और ऑर्डर जाँचें।',

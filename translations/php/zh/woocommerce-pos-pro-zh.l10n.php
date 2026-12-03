@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => '正在取消 — 等待终端确认…',
 		'Payment cancelled' => '付款已取消',
 		'The terminal declined or cancelled the payment.' => '终端已拒绝或取消付款。',
+		'The payment wasn\'t sent to the terminal.' => '付款未发送到终端。',
 		'Card declined.' => '银行卡被拒绝。',
 		'Timed out — payment cancelled' => '已超时 — 付款已取消',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => '终端确认的金额不匹配。请检查终端和订单。',

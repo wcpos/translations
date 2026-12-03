@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Atšaukiama — laukiama terminalo patvirtinimo…',
 		'Payment cancelled' => 'Mokėjimas atšauktas',
 		'The terminal declined or cancelled the payment.' => 'Terminalas atmetė arba atšaukė mokėjimą.',
+		'The payment wasn\'t sent to the terminal.' => 'Mokėjimas nebuvo išsiųstas į terminalą.',
 		'Card declined.' => 'Kortelė atmesta.',
 		'Timed out — payment cancelled' => 'Baigėsi laikas — mokėjimas atšauktas',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Terminalo patvirtinta suma nesutampa. Patikrinkite terminalą ir užsakymą.',

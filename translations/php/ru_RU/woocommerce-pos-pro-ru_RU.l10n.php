@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Отмена — ожидаем подтверждения от терминала…',
 		'Payment cancelled' => 'Платёж отменён',
 		'The terminal declined or cancelled the payment.' => 'Терминал отклонил или отменил платёж.',
+		'The payment wasn\'t sent to the terminal.' => 'Платёж не был отправлен на терминал.',
 		'Card declined.' => 'Карта отклонена.',
 		'Timed out — payment cancelled' => 'Время ожидания истекло — платёж отменён',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Сумма, подтверждённая терминалом, не совпадает. Проверьте терминал и заказ.',

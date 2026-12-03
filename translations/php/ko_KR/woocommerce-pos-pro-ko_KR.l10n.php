@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => '취소하는 중 — 단말기 확인을 기다리는 중…',
 		'Payment cancelled' => '결제가 취소되었습니다',
 		'The terminal declined or cancelled the payment.' => '단말기에서 결제가 거부되거나 취소되었습니다.',
+		'The payment wasn\'t sent to the terminal.' => '결제가 단말기로 전송되지 않았습니다.',
 		'Card declined.' => '카드가 거부되었습니다.',
 		'Timed out — payment cancelled' => '시간 초과로 결제가 취소되었습니다',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => '단말기에서 확인한 금액이 일치하지 않습니다. 단말기와 주문을 확인하십시오.',

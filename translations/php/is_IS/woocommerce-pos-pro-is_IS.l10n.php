@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Hætti við — bíð eftir staðfestingu frá posanum…',
 		'Payment cancelled' => 'Greiðslu hætt við',
 		'The terminal declined or cancelled the payment.' => 'Posinn hafnaði eða hætti við greiðsluna.',
+		'The payment wasn\'t sent to the terminal.' => 'Greiðslan var ekki send í posa.',
 		'Card declined.' => 'Kortinu var hafnað.',
 		'Timed out — payment cancelled' => 'Tíminn rann út — greiðslu hætt við',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Upphæðin sem posinn staðfesti stemmir ekki. Athugaðu posann og pöntunina.',

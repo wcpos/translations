@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'Đang hủy — chờ thiết bị đầu cuối xác nhận…',
 		'Payment cancelled' => 'Đã hủy thanh toán',
 		'The terminal declined or cancelled the payment.' => 'Thiết bị đầu cuối đã từ chối hoặc hủy thanh toán.',
+		'The payment wasn\'t sent to the terminal.' => 'Khoản thanh toán chưa được gửi đến thiết bị đầu cuối.',
 		'Card declined.' => 'Thẻ bị từ chối.',
 		'Timed out — payment cancelled' => 'Hết thời gian chờ — đã hủy thanh toán',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Số tiền thiết bị đầu cuối xác nhận không khớp. Hãy kiểm tra thiết bị và đơn hàng.',

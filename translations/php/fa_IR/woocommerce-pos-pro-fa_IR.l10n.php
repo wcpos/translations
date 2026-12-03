@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'در حال لغو — منتظر تأیید پایانه…',
 		'Payment cancelled' => 'پرداخت لغو شد',
 		'The terminal declined or cancelled the payment.' => 'پایانه پرداخت را رد یا لغو کرد.',
+		'The payment wasn\'t sent to the terminal.' => 'پرداخت به پایانه ارسال نشد.',
 		'Card declined.' => 'کارت رد شد.',
 		'Timed out — payment cancelled' => 'زمان تمام شد — پرداخت لغو شد',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'مبلغ تأییدشده در پایانه مطابقت ندارد. پایانه و سفارش را بررسی کنید.',

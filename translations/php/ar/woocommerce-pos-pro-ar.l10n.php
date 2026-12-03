@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'جارٍ الإلغاء — بانتظار تأكيد الطرفية…',
 		'Payment cancelled' => 'أُلغيت عملية الدفع',
 		'The terminal declined or cancelled the payment.' => 'رفضت الطرفية الدفعة أو ألغتها.',
+		'The payment wasn\'t sent to the terminal.' => 'لم يُرسل الدفع إلى الجهاز الطرفي.',
 		'Card declined.' => 'رُفضت البطاقة.',
 		'Timed out — payment cancelled' => 'انتهت المهلة — أُلغيت عملية الدفع',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'المبلغ الذي أكدته الطرفية غير مطابق. تحقق من الطرفية والطلب.',

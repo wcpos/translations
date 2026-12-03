@@ -122,6 +122,7 @@ return array(
 		'Cancelling — waiting for the terminal to confirm…' => 'İptal ediliyor — terminalin onayı bekleniyor…',
 		'Payment cancelled' => 'Ödeme iptal edildi',
 		'The terminal declined or cancelled the payment.' => 'Terminal ödemeyi reddetti veya iptal etti.',
+		'The payment wasn\'t sent to the terminal.' => 'Ödeme terminale gönderilmedi.',
 		'Card declined.' => 'Kart reddedildi.',
 		'Timed out — payment cancelled' => 'Zaman aşımına uğradı — ödeme iptal edildi',
 		'The amount confirmed by the terminal did not match. Check the terminal and the order.' => 'Terminalin onayladığı tutar eşleşmiyor. Terminali ve siparişi kontrol edin.',
