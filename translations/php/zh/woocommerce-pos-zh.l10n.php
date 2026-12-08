@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => '订单状态由 %s 设置；收银台未收取任何款项。',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - 未完成 <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - 部分付款 <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '仅记录了 %s 的退款。未向支付服务提供商发送任何内容：请在 WCPOS 之外向客户退款。',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '仅记录了退款。未向支付服务提供商发送任何内容：请在 WCPOS 之外向客户退款。',
 		'This payment capture mode does not support that operation.' => '此付款捕获模式不支持该操作。',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS 付款尝试 %1$s：结果未知，%2$s 无法确认是否已收款。请向支付服务商核实付款情况；如果未扣款，请在 POS 中取消此次尝试。',
 		'Clearing the awaiting-customer state' => '正在清除等待客户状态',

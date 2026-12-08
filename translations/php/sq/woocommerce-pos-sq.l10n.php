@@ -288,6 +288,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Statusi i porosisë u caktua nga %s; nuk u mor pagesë në arkë.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - E hapur <span class="count">(%s)</span>' . "\x00" . 'POS - E hapur <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Pagesë e pjesshme <span class="count">(%s)</span>' . "\x00" . 'POS - Pagesë e pjesshme <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Rimbursimi prej %s u regjistrua vetëm. Nuk iu dërgua asgjë ofruesit të pagesave: kthejani paratë klientit jashtë WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Rimbursimi u regjistrua vetëm. Nuk iu dërgua asgjë ofruesit të pagesave: kthejani paratë klientit jashtë WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Kjo mënyrë arkëtimi e pagesës nuk e mbështet atë veprim.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Përpjekja e pagesës WCPOS %1$s: rezultati nuk dihet dhe %2$s nuk mund të thotë nëse janë marrë para. Kontrolloni pagesën te ofruesi, pastaj anuloni përpjekjen në POS nëse nuk është marrë asnjë pagesë.',
 		'Clearing the awaiting-customer state' => 'Po pastrohet gjendja e pritjes së klientit',

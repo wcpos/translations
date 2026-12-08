@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Užsakymo būseną nustatė %s; kasoje mokėjimas nebuvo priimtas.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Atidaryta <span class="count">(%s)</span>' . "\x00" . 'POS - Atidaryta <span class="count">(%s)</span>' . "\x00" . 'POS - Atidaryta <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Dalinis apmokėjimas <span class="count">(%s)</span>' . "\x00" . 'POS - Dalinis apmokėjimas <span class="count">(%s)</span>' . "\x00" . 'POS - Dalinis apmokėjimas <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s grąžinimas tik užregistruotas. Mokėjimo paslaugų teikėjui nieko neišsiųsta: grąžinkite pinigus klientui ne per WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Grąžinimas tik užregistruotas. Mokėjimo paslaugų teikėjui nieko neišsiųsta: grąžinkite pinigus klientui ne per WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Šis mokėjimo nurašymo režimas nepalaiko šios operacijos.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS mokėjimo bandymas %1$s: rezultatas nežinomas, o %2$s negali pasakyti, ar pinigai buvo nuskaičiuoti. Patikrinkite mokėjimą pas teikėją, o jei mokestis nebuvo nuskaičiuotas, atšaukite bandymą POS sistemoje.',
 		'Clearing the awaiting-customer state' => 'Kliento laukimo būsenos išvalymas',

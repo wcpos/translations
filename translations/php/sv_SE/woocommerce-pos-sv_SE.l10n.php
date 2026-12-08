@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Orderstatusen angavs av %s; ingen betalning togs emot i kassan.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Öppen <span class="count">(%s)</span>' . "\x00" . 'POS - Öppna <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Delbetalning <span class="count">(%s)</span>' . "\x00" . 'POS - Delbetalningar <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Återbetalningen på %s har endast registrerats. Inget har skickats till en betalningsleverantör: återbetala pengarna till kunden utanför WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Återbetalningen har endast registrerats. Inget har skickats till en betalningsleverantör: återbetala pengarna till kunden utanför WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Det här debiteringsläget för betalningar stöder inte åtgärden.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS-betalningsförsök %1$s: resultatet är okänt och %2$s kan inte säga om pengar har dragits. Kontrollera betalningen hos betalningsleverantören och avbryt sedan försöket i POS om inget har debiterats.',
 		'Clearing the awaiting-customer state' => 'Rensar vänteläget för kund',

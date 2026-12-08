@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Status pesanan ditetapkan oleh %s; tidak ada pembayaran yang diterima di kasir.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Terbuka <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Pembayaran Sebagian <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Pengembalian dana sebesar %s hanya dicatat. Tidak ada yang dikirim ke penyedia pembayaran: kembalikan uang kepada pelanggan di luar WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Pengembalian dana hanya dicatat. Tidak ada yang dikirim ke penyedia pembayaran: kembalikan uang kepada pelanggan di luar WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Mode penagihan pembayaran ini tidak mendukung operasi tersebut.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Percobaan pembayaran WCPOS %1$s: hasilnya tidak diketahui dan %2$s tidak dapat memastikan apakah uang telah ditarik. Periksa pembayaran dengan penyedia, lalu batalkan percobaan di POS jika tidak ada biaya yang dikenakan.',
 		'Clearing the awaiting-customer state' => 'Menghapus status menunggu pelanggan',

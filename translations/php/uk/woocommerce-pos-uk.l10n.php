@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Статус замовлення встановлено способом оплати %s; на касі оплату не приймали.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Відкрито <span class="count">(%s)</span>' . "\x00" . 'POS - Відкрито <span class="count">(%s)</span>' . "\x00" . 'POS - Відкрито <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Часткова оплата <span class="count">(%s)</span>' . "\x00" . 'POS - Часткова оплата <span class="count">(%s)</span>' . "\x00" . 'POS - Часткова оплата <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Повернення коштів на суму %s лише зареєстровано. Платіжному провайдеру нічого не надіслано: поверніть гроші клієнту поза WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Повернення коштів лише зареєстровано. Платіжному провайдеру нічого не надіслано: поверніть гроші клієнту поза WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Цей режим списання платежу не підтримує цю операцію.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Спроба оплати WCPOS %1$s: результат невідомий, і %2$s не може сказати, чи було списано кошти. Перевірте платіж у платіжного провайдера, а потім скасуйте спробу в POS, якщо кошти не списано.',
 		'Clearing the awaiting-customer state' => 'Очищення стану очікування клієнта',

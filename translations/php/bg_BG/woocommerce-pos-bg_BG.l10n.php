@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Статусът на поръчката е зададен от %s; на касата не е прието плащане.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Отворено <span class="count">(%s)</span>' . "\x00" . 'POS - Отворени <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Частично плащане <span class="count">(%s)</span>' . "\x00" . 'POS - Частични плащания <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Възстановяването на сума от %s е само регистрирано. До доставчика на плащания не е изпратено нищо: върнете парите на клиента извън WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Възстановяването на сумата е само регистрирано. До доставчика на плащания не е изпратено нищо: върнете парите на клиента извън WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Този режим на осчетоводяване не поддържа тази операция.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Опит за плащане %1$s в WCPOS: резултатът е неизвестен и %2$s не може да каже дали сумата е била таксувана. Проверете плащането при доставчика, след което отменете опита на касата, ако не е таксувана сума.',
 		'Clearing the awaiting-customer state' => 'Изчистване на състоянието „изчакване на клиент“',

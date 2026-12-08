@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => '%s stillti stöðu pöntunarinnar; engin greiðsla var móttekin í afgreiðslunni.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Opið <span class="count">(%s)</span>' . "\x00" . 'POS - Opið <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Hluta greiðsla <span class="count">(%s)</span>' . "\x00" . 'POS - Hluta greiðsla <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Endurgreiðsla að upphæð %s var aðeins skráð. Ekkert var sent til greiðsluþjónustu: endurgreiðið viðskiptavininum utan WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Endurgreiðsla var aðeins skráð. Ekkert var sent til greiðsluþjónustu: endurgreiðið viðskiptavininum utan WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Þessi innheimtuaðferð greiðslu styður ekki þá aðgerð.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS greiðslutilraun %1$s: niðurstaðan er óþekkt og %2$s getur ekki sagt til um hvort fé hafi verið tekið. Athugaðu greiðsluna hjá greiðsluþjónustunni og felldu síðan tilraunina úr gildi í POS ef ekkert var rukkað.',
 		'Clearing the awaiting-customer state' => 'Hreinsa biðstöðu viðskiptavinar',

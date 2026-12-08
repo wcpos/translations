@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Stav objednávky nastavil %s; na pokladně nebyla přijata žádná platba.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Otevřeno <span class="count">(%s)</span>' . "\x00" . 'POS - Otevřeno <span class="count">(%s)</span>' . "\x00" . 'POS - Otevřeno <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Částečná platba <span class="count">(%s)</span>' . "\x00" . 'POS - Částečná platba <span class="count">(%s)</span>' . "\x00" . 'POS - Částečná platba <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Vrácení platby ve výši %s bylo pouze zaznamenáno. Poskytovateli plateb nebylo nic odesláno: vraťte peníze zákazníkovi mimo WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Vrácení platby bylo pouze zaznamenáno. Poskytovateli plateb nebylo nic odesláno: vraťte peníze zákazníkovi mimo WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Tento režim zaúčtování platby tuto operaci nepodporuje.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Pokus o platbu %1$s ve WCPOS: výsledek není známý a %2$s nedokáže určit, zda byla částka stržena. Ověřte platbu u poskytovatele a pokud nic strženo nebylo, zrušte pokus na pokladně.',
 		'Clearing the awaiting-customer state' => 'Mazání stavu čekání na zákazníka',

@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'L’estat de la comanda l’ha establert %s; no s’ha rebut cap pagament a la caixa.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Obert <span class="count">(%s)</span>' . "\x00" . 'POS - Obert <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Pagament parcial <span class="count">(%s)</span>' . "\x00" . 'POS - Pagament parcial <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Només s\'ha registrat el reemborsament de %s. No s\'ha enviat res a cap proveïdor de pagaments: retorneu els diners al client fora de WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Només s\'ha registrat el reemborsament. No s\'ha enviat res a cap proveïdor de pagaments: retorneu els diners al client fora de WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Aquest mode de captura del pagament no admet aquesta operació.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Intent de pagament %1$s a WCPOS: el resultat és desconegut i %2$s no pot confirmar si s\'ha cobrat l\'import. Comproveu el pagament amb el proveïdor i, si no s\'ha cobrat res, cancel·leu l\'intent al punt de venda.',
 		'Clearing the awaiting-customer state' => 'S\'està esborrant l\'estat d\'espera del client',

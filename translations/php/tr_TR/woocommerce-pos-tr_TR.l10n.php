@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Sipariş durumu %s tarafından ayarlandı; kasada ödeme alınmadı.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Açık <span class="count">(%s)</span>' . "\x00" . 'POS - Açık <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Kısmi Ödeme <span class="count">(%s)</span>' . "\x00" . 'POS - Kısmi Ödeme <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s tutarındaki para iadesi yalnızca kaydedildi. Ödeme sağlayıcısına hiçbir şey gönderilmedi: müşteriye parasını WCPOS dışında iade edin.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Para iadesi yalnızca kaydedildi. Ödeme sağlayıcısına hiçbir şey gönderilmedi: müşteriye parasını WCPOS dışında iade edin.',
 		'This payment capture mode does not support that operation.' => 'Bu ödeme alma modu bu işlemi desteklemiyor.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS ödeme denemesi %1$s: sonuç bilinmiyor ve %2$s para alınıp alınmadığını belirtemiyor. Ödemeyi sağlayıcıdan kontrol edin; ücret alınmadıysa POS\'ta denemeyi iptal edin.',
 		'Clearing the awaiting-customer state' => 'Müşteri bekleme durumu temizleniyor',

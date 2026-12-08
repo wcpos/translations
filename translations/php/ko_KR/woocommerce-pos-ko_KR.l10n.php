@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => '주문 상태는 %s에 의해 설정됐고, 계산대에서는 결제를 받지 않았어요.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - 열기 <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - 부분 결제 <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s 환불은 기록만 되었습니다. 결제 서비스 제공업체로 전송된 내용은 없습니다. WCPOS 외부에서 고객에게 금액을 환불하세요.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '환불은 기록만 되었습니다. 결제 서비스 제공업체로 전송된 내용은 없습니다. WCPOS 외부에서 고객에게 금액을 환불하세요.',
 		'This payment capture mode does not support that operation.' => '이 결제 매입 방식은 해당 작업을 지원하지 않습니다.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS 결제 시도 %1$s: 결과를 알 수 없으며 %2$s에서 결제가 이루어졌는지 확인할 수 없습니다. 결제 대행업체에 결제 상태를 확인한 다음, 청구되지 않았다면 POS에서 이 시도를 취소하세요.',
 		'Clearing the awaiting-customer state' => '고객 대기 상태를 해제하고 있습니다',

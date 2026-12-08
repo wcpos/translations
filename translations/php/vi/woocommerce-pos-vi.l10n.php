@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Trạng thái đơn hàng do %s thiết lập; không nhận khoản thanh toán nào tại quầy thu ngân.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Mở <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Thanh toán một phần <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Khoản hoàn tiền %s chỉ được ghi nhận. Không có dữ liệu nào được gửi đến nhà cung cấp thanh toán: hãy hoàn tiền cho khách hàng bên ngoài WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Khoản hoàn tiền chỉ được ghi nhận. Không có dữ liệu nào được gửi đến nhà cung cấp thanh toán: hãy hoàn tiền cho khách hàng bên ngoài WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Chế độ thu tiền này không hỗ trợ thao tác đó.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Lần thử thanh toán WCPOS %1$s: chưa rõ kết quả và %2$s không thể xác nhận tiền đã được thu hay chưa. Hãy kiểm tra khoản thanh toán với nhà cung cấp, sau đó hủy lần thử tại POS nếu chưa bị trừ tiền.',
 		'Clearing the awaiting-customer state' => 'Đang xóa trạng thái chờ khách hàng',

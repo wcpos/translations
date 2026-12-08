@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'A rendelés állapotát %s állította be; a pénztárnál nem történt fizetés.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Nyitott <span class="count">(%s)</span>' . "\x00" . 'POS - Nyitott <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Részleges fizetés <span class="count">(%s)</span>' . "\x00" . 'POS - Részleges fizetés <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'A(z) %s összegű visszatérítés csak rögzítésre került. Nem történt küldés a fizetési szolgáltatónak: a pénzt a WCPOS-on kívül térítse vissza a vásárlónak.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'A visszatérítés csak rögzítésre került. Nem történt küldés a fizetési szolgáltatónak: a pénzt a WCPOS-on kívül térítse vissza a vásárlónak.',
 		'This payment capture mode does not support that operation.' => 'Ez a fizetésbeszedési mód nem támogatja ezt a műveletet.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS fizetési kísérlet (%1$s): az eredmény ismeretlen, és a(z) %2$s nem tudja megállapítani, hogy levonták-e az összeget. Ellenőrizze a fizetést a szolgáltatónál, majd ha nem történt terhelés, vonja vissza a kísérletet a POS-on.',
 		'Clearing the awaiting-customer state' => 'A vevőre várakozás állapotának törlése',

@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Η κατάσταση της παραγγελίας ορίστηκε από το %s· δεν εισπράχθηκε πληρωμή στο ταμείο.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Ανοιχτό <span class="count">(%s)</span>' . "\x00" . 'POS - Ανοιχτά <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Μερική Πληρωμή <span class="count">(%s)</span>' . "\x00" . 'POS - Μερικές Πληρωμές <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Καταγράφηκε μόνο η επιστροφή χρημάτων %s. Δεν στάλθηκε τίποτα σε πάροχο πληρωμών: επιστρέψτε τα χρήματα στον πελάτη εκτός WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Καταγράφηκε μόνο η επιστροφή χρημάτων. Δεν στάλθηκε τίποτα σε πάροχο πληρωμών: επιστρέψτε τα χρήματα στον πελάτη εκτός WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Αυτή η λειτουργία είσπραξης πληρωμής δεν υποστηρίζει αυτήν την ενέργεια.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Προσπάθεια πληρωμής %1$s στο WCPOS: το αποτέλεσμα είναι άγνωστο και το %2$s δεν μπορεί να επιβεβαιώσει αν χρεώθηκε το ποσό. Ελέγξτε την πληρωμή στον πάροχο και, αν δεν έγινε χρέωση, ακυρώστε την προσπάθεια στο ταμείο.',
 		'Clearing the awaiting-customer state' => 'Εκκαθάριση της κατάστασης αναμονής πελάτη',

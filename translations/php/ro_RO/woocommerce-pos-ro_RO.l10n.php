@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Starea comenzii a fost setată de %s; nu s-a încasat nicio plată la casă.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Deschis <span class="count">(%s)</span>' . "\x00" . 'POS - Deschis <span class="count">(%s)</span>' . "\x00" . 'POS - Deschis <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Plată parțială <span class="count">(%s)</span>' . "\x00" . 'POS - Plată parțială <span class="count">(%s)</span>' . "\x00" . 'POS - Plată parțială <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Rambursarea de %s a fost doar înregistrată. Nu s-a trimis nimic către un procesator de plăți: returnați banii clientului în afara WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Rambursarea a fost doar înregistrată. Nu s-a trimis nimic către un procesator de plăți: returnați banii clientului în afara WCPOS.',
 		'This payment capture mode does not support that operation.' => 'Acest mod de încasare a plății nu acceptă această operațiune.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Încercarea de plată WCPOS %1$s: rezultatul este necunoscut, iar %2$s nu poate confirma dacă banii au fost încasați. Verificați plata la furnizor, apoi anulați încercarea la POS dacă nu s-a perceput nicio sumă.',
 		'Clearing the awaiting-customer state' => 'Se șterge starea de așteptare a clientului',

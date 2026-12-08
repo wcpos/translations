@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Tellimuse staatuse määras %s; kassas makset ei vastu võetud.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Avatud <span class="count">(%s)</span>' . "\x00" . 'POS - Avatud <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Osaline makse <span class="count">(%s)</span>' . "\x00" . 'POS - Osaline makse <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s tagasimakse on ainult registreeritud. Maksepakkujale ei saadetud midagi: tagastage raha kliendile väljaspool WCPOS-i.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Tagasimakse on ainult registreeritud. Maksepakkujale ei saadetud midagi: tagastage raha kliendile väljaspool WCPOS-i.',
 		'This payment capture mode does not support that operation.' => 'See makse hõivamise režiim ei toeta seda toimingut.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS-i maksekatse %1$s: tulemus pole teada ja %2$s ei saa öelda, kas raha võeti. Kontrollige makset teenusepakkujalt ja tühistage katse kassas, kui raha ei võetud.',
 		'Clearing the awaiting-customer state' => 'Kliendi ootamise oleku tühjendamine',

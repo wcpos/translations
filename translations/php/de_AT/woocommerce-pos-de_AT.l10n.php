@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'Der Bestellstatus wurde von %s festgelegt; an der Kasse wurde keine Zahlung entgegengenommen.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - Offen <span class="count">(%s)</span>' . "\x00" . 'POS - Offen <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - Teilzahlung <span class="count">(%s)</span>' . "\x00" . 'POS - Teilzahlung <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Die Rückerstattung von %s wurde nur erfasst. Es wurde nichts an einen Zahlungsanbieter gesendet: Zahlen Sie dem Kunden das Geld außerhalb von WCPOS zurück.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'Die Rückerstattung wurde nur erfasst. Es wurde nichts an einen Zahlungsanbieter gesendet: Zahlen Sie dem Kunden das Geld außerhalb von WCPOS zurück.',
 		'This payment capture mode does not support that operation.' => 'Dieser Erfassungsmodus für Zahlungen unterstützt diesen Vorgang nicht.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'Zahlungsversuch %1$s in WCPOS: Das Ergebnis ist unbekannt und %2$s kann nicht feststellen, ob Geld eingezogen wurde. Prüfen Sie die Zahlung beim Anbieter und brechen Sie den Versuch an der Kasse ab, falls nichts eingezogen wurde.',
 		'Clearing the awaiting-customer state' => 'Der Status „Warten auf Kunden“ wird zurückgesetzt',

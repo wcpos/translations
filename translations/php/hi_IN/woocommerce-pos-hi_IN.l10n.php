@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'ऑर्डर की स्थिति %s ने सेट की; काउंटर पर कोई भुगतान नहीं लिया गया।',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - खुला <span class="count">(%s)</span>' . "\x00" . 'POS - खुला <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - आंशिक भुगतान <span class="count">(%s)</span>' . "\x00" . 'POS - आंशिक भुगतान <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s का रिफ़ंड केवल दर्ज किया गया। भुगतान प्रदाता को कुछ नहीं भेजा गया: WCPOS के बाहर ग्राहक को पैसे लौटाएँ।',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'रिफ़ंड केवल दर्ज किया गया। भुगतान प्रदाता को कुछ नहीं भेजा गया: WCPOS के बाहर ग्राहक को पैसे लौटाएँ।',
 		'This payment capture mode does not support that operation.' => 'भुगतान कैप्चर का यह मोड उस कार्रवाई को समर्थित नहीं करता।',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOS भुगतान प्रयास %1$s: परिणाम अज्ञात है और %2$s यह नहीं बता सकता कि पैसे लिए गए या नहीं। भुगतान की जानकारी प्रदाता से जाँचें, फिर यदि कोई शुल्क नहीं लिया गया है तो POS पर प्रयास रद्द करें।',
 		'Clearing the awaiting-customer state' => 'ग्राहक प्रतीक्षा स्थिति साफ़ की जा रही है',

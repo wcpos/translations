@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => '%s กำหนดสถานะคำสั่งซื้อแล้ว โดยไม่มีการรับชำระเงินที่จุดชำระเงิน',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - เปิด <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - ชำระเงินบางส่วน <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'บันทึกการคืนเงิน %s เท่านั้น ไม่มีการส่งข้อมูลไปยังผู้ให้บริการชำระเงิน: โปรดคืนเงินให้ลูกค้านอก WCPOS',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'บันทึกการคืนเงินเท่านั้น ไม่มีการส่งข้อมูลไปยังผู้ให้บริการชำระเงิน: โปรดคืนเงินให้ลูกค้านอก WCPOS',
 		'This payment capture mode does not support that operation.' => 'โหมดเรียกเก็บเงินนี้ไม่รองรับการดำเนินการดังกล่าว',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'การลองชำระเงิน WCPOS %1$s: ไม่ทราบผลลัพธ์ และ %2$s ไม่สามารถระบุได้ว่ามีการเรียกเก็บเงินหรือไม่ โปรดตรวจสอบการชำระเงินกับผู้ให้บริการ จากนั้นยกเลิกการลองชำระเงินใน POS หากไม่มีการเรียกเก็บเงิน',
 		'Clearing the awaiting-customer state' => 'กำลังล้างสถานะรอลูกค้า',

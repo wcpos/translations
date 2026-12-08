@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => '注文ステータスは%sによって設定されました。レジでの支払いはありません。',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - オープン <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - 一部入金 <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '%s の返金は記録されただけです。決済サービスには何も送信されていません。WCPOS 外でお客様に返金してください。',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => '返金は記録されただけです。決済サービスには何も送信されていません。WCPOS 外でお客様に返金してください。',
 		'This payment capture mode does not support that operation.' => 'この支払いキャプチャモードでは、その操作に対応していません。',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'WCPOSの決済試行%1$s：結果は不明です。%2$sでは支払いが行われたか確認できません。決済事業者に支払い状況を確認し、請求が発生していない場合はPOSでこの試行をキャンセルしてください。',
 		'Clearing the awaiting-customer state' => '顧客待ち状態を解除しています',

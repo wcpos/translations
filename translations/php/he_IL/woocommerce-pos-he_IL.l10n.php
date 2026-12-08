@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'הסטטוס של ההזמנה נקבע על ידי %s; לא התקבל תשלום בקופה.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - פתוח <span class="count">(%s)</span>' . "\x00" . 'POS - פתוחים <span class="count">(%s)</span>' . "\x00" . 'POS - פתוחים <span class="count">(%s)</span>' . "\x00" . 'POS - פתוחים <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - תשלום חלקי <span class="count">(%s)</span>' . "\x00" . 'POS - תשלום חלקי <span class="count">(%s)</span>' . "\x00" . 'POS - תשלום חלקי <span class="count">(%s)</span>' . "\x00" . 'POS - תשלום חלקי <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'ההחזר בסך %s נרשם בלבד. לא נשלח דבר לספק התשלומים: יש להחזיר את הכסף ללקוח מחוץ ל-WCPOS.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'ההחזר נרשם בלבד. לא נשלח דבר לספק התשלומים: יש להחזיר את הכסף ללקוח מחוץ ל-WCPOS.',
 		'This payment capture mode does not support that operation.' => 'מצב חיוב התשלום הזה לא תומך בפעולה הזאת.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'ניסיון התשלום %1$s ב-WCPOS: התוצאה אינה ידועה ו-%2$s אינו יכול לומר אם הכסף נגבה. יש לבדוק את התשלום מול הספק, ואז לבטל את הניסיון בקופה אם לא נגבה כסף.',
 		'Clearing the awaiting-customer state' => 'ניקוי מצב ההמתנה ללקוח',

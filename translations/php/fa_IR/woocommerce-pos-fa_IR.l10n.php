@@ -290,6 +290,8 @@ return array(
 		'Order status set by %s; no payment was taken at the till.' => 'وضعیت سفارش را %s تعیین کرد؛ هیچ پرداختی در صندوق فروش دریافت نشد.',
 		'POS - Open <span class="count">(%s)</span>' => 'POS - باز <span class="count">(%s)</span>' . "\x00" . 'POS - باز <span class="count">(%s)</span>',
 		'POS - Partial Payment <span class="count">(%s)</span>' => 'POS - پرداخت جزئی <span class="count">(%s)</span>' . "\x00" . 'POS - پرداخت جزئی <span class="count">(%s)</span>',
+		'Refund of %s recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'فقط بازپرداخت %s ثبت شد. هیچ چیزی به ارائه‌دهندهٔ پرداخت ارسال نشد: پول را خارج از WCPOS به مشتری برگردانید.',
+		'Refund recorded only. Nothing was sent to a payment provider: return the money to the customer outside WCPOS.' => 'فقط بازپرداخت ثبت شد. هیچ چیزی به ارائه‌دهندهٔ پرداخت ارسال نشد: پول را خارج از WCPOS به مشتری برگردانید.',
 		'This payment capture mode does not support that operation.' => 'این حالت دریافت وجه از آن عملیات پشتیبانی نمی‌کند.',
 		'WCPOS payment attempt %1$s: the outcome is unknown and %2$s cannot say whether money was taken. Check the payment with the provider, then cancel the attempt at the POS if nothing was charged.' => 'تلاش پرداخت %1$s در WCPOS: نتیجه نامشخص است و %2$s نمی‌تواند بگوید آیا مبلغ دریافت شده است یا نه. پرداخت را نزد ارائه‌دهنده بررسی کنید و اگر مبلغی دریافت نشده، تلاش را در صندوق لغو کنید.',
 		'Clearing the awaiting-customer state' => 'پاک کردن وضعیت انتظار برای مشتری',
