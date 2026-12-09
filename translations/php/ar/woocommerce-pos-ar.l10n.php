@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'قيمة meta_data ‏_woocommerce_pos_uuid غير صالحة.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'المجموعة «%1$s» غير متاحة عبر هذا المسار. المدعوم: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'عذرًا، لا يمكنك عرض أنواع القسائم.',
+		'The product scope query failed.' => 'فشل الاستعلام عن نطاق المنتجات.',
 		'Sorry, you cannot manage order payments.' => 'عذرًا، ليس لديك صلاحية إدارة مدفوعات الطلبات.',
 		'Payment must be an object.' => 'يجب أن تكون الدفعة كائنًا.',
 		'Payment method not found.' => 'طريقة الدفع غير موجودة.',

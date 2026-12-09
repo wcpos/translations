@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'مقدار متادیتای _woocommerce_pos_uuid نامعتبر است.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'مجموعه «%1$s» از این مسیر ارائه نمی‌شود. موارد پشتیبانی‌شده: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'متأسفیم، نمی‌توانید انواع کوپن را ببینید.',
+		'The product scope query failed.' => 'پرس‌وجوی محدودهٔ محصولات ناموفق بود.',
 		'Sorry, you cannot manage order payments.' => 'متأسفیم، اجازه مدیریت پرداخت‌های سفارش را ندارید.',
 		'Payment must be an object.' => 'پرداخت باید یک شیء باشد.',
 		'Payment method not found.' => 'روش پرداخت پیدا نشد.',

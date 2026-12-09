@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Neteisinga _woocommerce_pos_uuid meta_data reikšmė.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Šis maršrutas neteikia rinkinio „%1$s“. Palaikomi: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Atsiprašome, negalite peržiūrėti kuponų tipų.',
+		'The product scope query failed.' => 'Nepavyko pateikti produktų aprėpties užklausos.',
 		'Sorry, you cannot manage order payments.' => 'Deja, negalite tvarkyti užsakymų mokėjimų.',
 		'Payment must be an object.' => 'Mokėjimas turi būti objektas.',
 		'Payment method not found.' => 'Mokėjimo būdas nerastas.',

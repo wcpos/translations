@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Неважечка вредност на метаподатокот _woocommerce_pos_uuid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Колекцијата „%1$s“ не се испорачува преку оваа рута. Поддржани: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'За жал, не можете да ги прегледате типовите купони.',
+		'The product scope query failed.' => 'Барањето за опсегот на производите не успеа.',
 		'Sorry, you cannot manage order payments.' => 'Немате дозвола да управувате со плаќањата за нарачки.',
 		'Payment must be an object.' => 'Плаќањето мора да биде објект.',
 		'Payment method not found.' => 'Начинот на плаќање не е пронајден.',

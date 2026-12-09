@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Giá trị meta_data _woocommerce_pos_uuid không hợp lệ.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Bộ sưu tập “%1$s” không được phục vụ qua tuyến này. Được hỗ trợ: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Bạn không thể xem các loại mã giảm giá.',
+		'The product scope query failed.' => 'Truy vấn phạm vi sản phẩm không thành công.',
 		'Sorry, you cannot manage order payments.' => 'Rất tiếc, bạn không thể quản lý thanh toán đơn hàng.',
 		'Payment must be an object.' => 'Khoản thanh toán phải là một đối tượng.',
 		'Payment method not found.' => 'Không tìm thấy phương thức thanh toán.',

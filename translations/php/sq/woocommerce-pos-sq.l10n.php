@@ -235,6 +235,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Vlerë e pavlefshme për _woocommerce_pos_uuid meta_data.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Koleksioni "%1$s" nuk ofrohet nga kjo rrugë. Të mbështetur: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Ju nuk mund të shihni llojet e kuponëve.',
+		'The product scope query failed.' => 'Kërkesa për shtrirjen e produkteve dështoi.',
 		'Sorry, you cannot manage order payments.' => 'Na vjen keq, nuk mund të menaxhoni pagesat e porosive.',
 		'Payment must be an object.' => 'Pagesa duhet të jetë objekt.',
 		'Payment method not found.' => 'Mënyra e pagesës nuk u gjet.',

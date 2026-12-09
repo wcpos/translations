@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'El valor de les metadades _woocommerce_pos_uuid no és vàlid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Aquesta ruta no ofereix la col·lecció «%1$s». Col·leccions admeses: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'No podeu veure els tipus de cupó.',
+		'The product scope query failed.' => 'Ha fallat la consulta de l\'abast dels productes.',
 		'Sorry, you cannot manage order payments.' => 'Ho sentim, no pots gestionar els pagaments de les comandes.',
 		'Payment must be an object.' => 'El pagament ha de ser un objecte.',
 		'Payment method not found.' => 'No s\'ha trobat el mètode de pagament.',

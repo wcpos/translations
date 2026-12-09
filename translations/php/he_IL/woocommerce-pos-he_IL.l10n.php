@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'ערך ה-meta_data ‏_woocommerce_pos_uuid אינו חוקי.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'האוסף „%1$s” אינו מוגש בנתיב הזה. נתמכים: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'לא ניתן לצפות בסוגי קופונים.',
+		'The product scope query failed.' => 'השאילתה לגבי היקף המוצרים נכשלה.',
 		'Sorry, you cannot manage order payments.' => 'אין לך הרשאה לנהל תשלומים של הזמנות.',
 		'Payment must be an object.' => 'התשלום חייב להיות אובייקט.',
 		'Payment method not found.' => 'שיטת התשלום לא נמצאה.',

@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Érvénytelen _woocommerce_pos_uuid meta_data-érték.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'A(z) „%1$s” gyűjteményt ez az útvonal nem szolgálja ki. Támogatott: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Sajnáljuk, a kupon típusai nem tekinthetők meg.',
+		'The product scope query failed.' => 'A termékkörre vonatkozó lekérdezés nem sikerült.',
 		'Sorry, you cannot manage order payments.' => 'Sajnáljuk, nem kezelheti a rendelés fizetéseit.',
 		'Payment must be an object.' => 'A fizetésnek objektumnak kell lennie.',
 		'Payment method not found.' => 'A fizetési mód nem található.',

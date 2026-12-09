@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Μη έγκυρη τιμή meta_data _woocommerce_pos_uuid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Η συλλογή «%1$s» δεν υποστηρίζεται από αυτήν τη διαδρομή. Υποστηρίζονται: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Δεν μπορείτε να δείτε τους τύπους κουπονιών.',
+		'The product scope query failed.' => 'Το ερώτημα για το εύρος προϊόντων απέτυχε.',
 		'Sorry, you cannot manage order payments.' => 'Δεν έχετε δικαίωμα διαχείρισης των πληρωμών παραγγελιών.',
 		'Payment must be an object.' => 'Η πληρωμή πρέπει να είναι αντικείμενο.',
 		'Payment method not found.' => 'Δεν βρέθηκε η μέθοδος πληρωμής.',

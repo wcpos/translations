@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Metaandmete _woocommerce_pos_uuid väärtus on sobimatu.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Kogu „%1$s” ei kuulu selle marsruudi alla. Toetatud: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Kahjuks ei saa kupongitüüpe vaadata.',
+		'The product scope query failed.' => 'Toote ulatuse päring nurjus.',
 		'Sorry, you cannot manage order payments.' => 'Vabandust, te ei saa tellimuste makseid hallata.',
 		'Payment must be an object.' => 'Makse peab olema objekt.',
 		'Payment method not found.' => 'Makseviisi ei leitud.',

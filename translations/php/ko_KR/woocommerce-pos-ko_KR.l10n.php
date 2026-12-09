@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => '유효하지 않은 _woocommerce_pos_uuid meta_data 값입니다.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => '“%1$s” 컬렉션은 이 경로에서 제공하지 않습니다. 지원 항목: %2$s.',
 		'Sorry, you cannot view coupon types.' => '쿠폰 유형을 볼 수 없습니다.',
+		'The product scope query failed.' => '제품 범위 쿼리에 실패했습니다.',
 		'Sorry, you cannot manage order payments.' => '주문 결제를 관리할 권한이 없습니다.',
 		'Payment must be an object.' => '결제는 객체여야 합니다.',
 		'Payment method not found.' => '결제 수단을 찾을 수 없습니다.',

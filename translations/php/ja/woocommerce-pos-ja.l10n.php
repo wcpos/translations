@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => '_woocommerce_pos_uuid meta_data の値が無効です。',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'コレクション「%1$s」はこのルートでは提供されていません。対応：%2$s。',
 		'Sorry, you cannot view coupon types.' => 'クーポンの種類を表示できません。',
+		'The product scope query failed.' => '商品範囲のクエリに失敗しました。',
 		'Sorry, you cannot manage order payments.' => '注文の支払いを管理する権限がありません。',
 		'Payment must be an object.' => '支払いはオブジェクトである必要があります。',
 		'Payment method not found.' => '支払い方法が見つかりません。',

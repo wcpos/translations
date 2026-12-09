@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Geçersiz _woocommerce_pos_uuid meta_data değeri.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => '"%1$s" koleksiyonu bu rota üzerinden sunulmuyor. Desteklenenler: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Kupon türlerini görüntüleyemezsiniz.',
+		'The product scope query failed.' => 'Ürün kapsamı sorgusu başarısız oldu.',
 		'Sorry, you cannot manage order payments.' => 'Üzgünüz, sipariş ödemelerini yönetemezsiniz.',
 		'Payment must be an object.' => 'Ödeme bir nesne olmalıdır.',
 		'Payment method not found.' => 'Ödeme yöntemi bulunamadı.',

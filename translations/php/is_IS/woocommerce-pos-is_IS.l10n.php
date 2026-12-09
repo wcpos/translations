@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Ógilt gildi fyrir _woocommerce_pos_uuid í meta_data.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Þessi leið þjónar ekki safninu „%1$s“. Studd söfn: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Því miður geturðu ekki skoðað tegundir afsláttarmiða.',
+		'The product scope query failed.' => 'Fyrirspurn um umfang vara mistókst.',
 		'Sorry, you cannot manage order payments.' => 'Því miður hefurðu ekki heimild til að hafa umsjón með greiðslum pantana.',
 		'Payment must be an object.' => 'Greiðslan verður að vera hlutur.',
 		'Payment method not found.' => 'Greiðslumátinn fannst ekki.',

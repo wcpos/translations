@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Недійсне значення метаданих _woocommerce_pos_uuid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Колекція «%1$s» не обслуговується цим маршрутом. Підтримуються: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Ви не можете переглядати типи купонів.',
+		'The product scope query failed.' => 'Не вдалося виконати запит щодо обсягу товарів.',
 		'Sorry, you cannot manage order payments.' => 'Вибачте, ви не можете керувати платежами замовлення.',
 		'Payment must be an object.' => 'Платіж має бути об’єктом.',
 		'Payment method not found.' => 'Спосіб оплати не знайдено.',

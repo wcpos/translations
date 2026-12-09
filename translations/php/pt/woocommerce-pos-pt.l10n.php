@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Valor de meta_data _woocommerce_pos_uuid inválido.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'A coleção «%1$s» não é disponibilizada por esta rota. Suportadas: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Não pode ver os tipos de cupão.',
+		'The product scope query failed.' => 'A consulta do âmbito dos produtos falhou.',
 		'Sorry, you cannot manage order payments.' => 'Não tem autorização para gerir pagamentos de pedidos.',
 		'Payment must be an object.' => 'O pagamento tem de ser um objeto.',
 		'Payment method not found.' => 'Método de pagamento não encontrado.',

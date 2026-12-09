@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => '无效的 _woocommerce_pos_uuid meta_data 值。',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => '此路由不提供集合“%1$s”。支持：%2$s。',
 		'Sorry, you cannot view coupon types.' => '抱歉，您无法查看优惠券类型。',
+		'The product scope query failed.' => '产品范围查询失败。',
 		'Sorry, you cannot manage order payments.' => '抱歉，您无权管理订单付款。',
 		'Payment must be an object.' => '付款必须是对象。',
 		'Payment method not found.' => '未找到支付方式。',

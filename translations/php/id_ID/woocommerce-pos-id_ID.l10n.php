@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Nilai meta_data _woocommerce_pos_uuid tidak valid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Koleksi “%1$s” tidak dilayani oleh rute ini. Yang didukung: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Maaf, Anda tidak dapat melihat jenis kupon.',
+		'The product scope query failed.' => 'Permintaan cakupan produk gagal.',
 		'Sorry, you cannot manage order payments.' => 'Maaf, Anda tidak dapat mengelola pembayaran pesanan.',
 		'Payment must be an object.' => 'Pembayaran harus berupa objek.',
 		'Payment method not found.' => 'Metode pembayaran tidak ditemukan.',

@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'Neplatná hodnota metadat _woocommerce_pos_uuid.',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'Tato trasa neposkytuje kolekci „%1$s“. Podporováno: %2$s.',
 		'Sorry, you cannot view coupon types.' => 'Litujeme, typy kupónů si nemůžete zobrazit.',
+		'The product scope query failed.' => 'Dotaz na rozsah produktů se nezdařil.',
 		'Sorry, you cannot manage order payments.' => 'Nemáte oprávnění spravovat platby objednávek.',
 		'Payment must be an object.' => 'Platba musí být objekt.',
 		'Payment method not found.' => 'Platební metoda nebyla nalezena.',

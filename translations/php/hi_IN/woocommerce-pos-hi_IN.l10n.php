@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'अमान्य _woocommerce_pos_uuid meta_data मान।',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'कलेक्शन "%1$s" इस रूट से उपलब्ध नहीं है। समर्थित: %2$s।',
 		'Sorry, you cannot view coupon types.' => 'क्षमा करें, आप कूपन के प्रकार नहीं देख सकते।',
+		'The product scope query failed.' => 'उत्पाद दायरे की क्वेरी विफल हुई।',
 		'Sorry, you cannot manage order payments.' => 'क्षमा करें, आप ऑर्डर के भुगतान प्रबंधित नहीं कर सकते।',
 		'Payment must be an object.' => 'भुगतान एक ऑब्जेक्ट होना चाहिए।',
 		'Payment method not found.' => 'भुगतान विधि नहीं मिली।',

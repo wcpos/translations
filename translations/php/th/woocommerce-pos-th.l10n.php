@@ -237,6 +237,7 @@ return array(
 		'Invalid _woocommerce_pos_uuid meta_data value.' => 'ค่า meta_data _woocommerce_pos_uuid ไม่ถูกต้อง',
 		'Collection "%1$s" is not served by this route. Supported: %2$s.' => 'เส้นทางนี้ไม่รองรับคอลเลกชัน "%1$s" รองรับ: %2$s',
 		'Sorry, you cannot view coupon types.' => 'ขออภัย คุณไม่สามารถดูประเภทคูปองได้',
+		'The product scope query failed.' => 'การค้นหาขอบเขตผลิตภัณฑ์ล้มเหลว',
 		'Sorry, you cannot manage order payments.' => 'ขออภัย คุณจัดการการชำระเงินของคำสั่งซื้อไม่ได้',
 		'Payment must be an object.' => 'การชำระเงินต้องเป็นออบเจ็กต์',
 		'Payment method not found.' => 'ไม่พบวิธีชำระเงิน',
