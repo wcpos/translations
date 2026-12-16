@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the WCPOS Pro – Point of Sale for WooCommerce plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: WCPOS Pro 2.0.7\n"
+"Project-Id-Version: WCPOS Pro 2.1.0-beta.1\n"
 "Report-Msgid-Bugs-To: https://github.com/wcpos/woocommerce-pos-pro/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-03T22:27:27+00:00\n"
+"POT-Creation-Date: 2026-12-16T16:23:08+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: woocommerce-pos-pro\n"
@@ -65,14 +65,14 @@ msgstr ""
 
 #. translators: Store is a physical POS store/location, not the verb "to store".
 #. translators: Admin action to edit a physical retail POS location/outlet.
-#: includes/Admin/Stores/Edit_Store.php:61
-#: includes/Admin/Stores/Edit_Store.php:78
+#: includes/Admin/Stores/Edit_Store.php:53
+#: includes/Admin/Stores/Edit_Store.php:70
 #: includes/Services/Stores.php:87
 msgid "Edit Store"
 msgstr ""
 
 #. translators: Timezone option for a POS store/location that uses the website's timezone; %s is that timezone, e.g. Europe/Amsterdam.
-#: includes/Admin/Stores/Edit_Store.php:266
+#: includes/Admin/Stores/Edit_Store.php:260
 #, php-format
 msgid "Same as site (%s)"
 msgstr ""
@@ -258,10 +258,6 @@ msgstr ""
 msgid "Your WCPOS Pro license has expired"
 msgstr ""
 
-#: includes/API.php:36
-msgid "WCPOS Pro requires a newer version of the WCPOS plugin (versioned REST API). Pro REST extensions are disabled until the bundled dependency is updated."
-msgstr ""
-
 #: includes/API/V1/Display_Controller.php:282
 msgid "No display template is available."
 msgstr ""
@@ -360,24 +356,24 @@ msgstr ""
 msgid "Missing X-WCPOS-Idempotency-Key header."
 msgstr ""
 
-#: includes/API/V1/Stores.php:210
+#: includes/API/V1/Stores.php:216
 msgid "You do not have permission to manage stores."
 msgstr ""
 
 #. translators: Store is a physical POS store/location, not the verb "to store".
-#: includes/API/V1/Stores.php:233
-#: includes/API/V1/Stores.php:287
-#: includes/API/V1/Stores.php:336
+#: includes/API/V1/Stores.php:239
+#: includes/API/V1/Stores.php:293
+#: includes/API/V1/Stores.php:342
 msgid "Store not found."
 msgstr ""
 
 #. translators: Store is a physical POS store/location, not the verb "to store".
-#: includes/API/V1/Stores.php:345
+#: includes/API/V1/Stores.php:351
 msgid "This store has a till session that is still open. Close it before trashing the store."
 msgstr ""
 
 #. translators: Store is a physical POS store/location, not the verb "to store".
-#: includes/API/V1/Stores.php:356
+#: includes/API/V1/Stores.php:362
 msgid "Failed to trash store."
 msgstr ""
 
@@ -397,7 +393,7 @@ msgstr ""
 #: includes/Payments/Device/Abstract_Device_Provider_Adapter.php:68
 #: includes/Payments/Device/Device_Handler.php:229
 #: includes/Payments/Server/Abstract_Provider_Adapter.php:123
-#: includes/Payments/Server/Server_Handler.php:331
+#: includes/Payments/Server/Server_Handler.php:338
 msgid "This payment provider does not support that operation."
 msgstr ""
 
@@ -406,7 +402,7 @@ msgid "Invalid webhook provider."
 msgstr ""
 
 #: includes/API/V2/Payments_Webhook_Controller.php:72
-#: includes/Payments/Server/Reader_Curation.php:58
+#: includes/Payments/Server/Reader_Curation.php:80
 msgid "Payment method not found."
 msgstr ""
 
@@ -414,58 +410,49 @@ msgstr ""
 msgid "The payment provider adapter returned an unusable verification."
 msgstr ""
 
-#. translators: API conflict error; idempotency key is a request identifier header/token, not a keyboard key.
-#: includes/Payments/Adapters/In_Memory_Idempotency_Store.php:85
-#: includes/Payments/Idempotency_Repository.php:139
-msgid "A request with this idempotency key is already being processed."
-msgstr ""
-
-#. translators: API conflict error; idempotency key is a request identifier header/token, not a keyboard key.
-#: includes/Payments/Adapters/In_Memory_Idempotency_Store.php:135
-#: includes/Payments/Idempotency_Repository.php:131
-#: includes/Payments/Idempotency_Repository.php:180
-msgid "Idempotency key was reused with a different request."
+#: includes/API/V2/Pos_Sales_Controller.php:65
+msgid "Sorry, you cannot take stored-value payments."
 msgstr ""
 
 #: includes/Payments/Device/Device_Handler.php:245
 msgid "The provider could not confirm this payment."
 msgstr ""
 
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:65
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:88
 msgid "The terminal payment has not completed yet. Finish it on the terminal, or choose another payment method."
 msgstr ""
 
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:81
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:104
 msgid "The refund could not be matched to a WooCommerce refund."
 msgstr ""
 
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:101
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:117
 msgid "This sale has no provider reference to refund against."
 msgstr ""
 
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:108
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:133
 #: includes/Payments/OrderPay/Order_Pay_Panel.php:89
 msgid "The terminal provider reported an error."
 msgstr ""
 
 #. translators: 1: refund amount, 2: gateway title, 3: provider refund reference.
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:120
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:145
 #, php-format
 msgid "Refund of %1$s requested via %2$s; provider reference %3$s (pending)"
 msgstr ""
 
 #. translators: 1: refund amount, 2: gateway title, 3: provider refund reference.
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:122
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:147
 #, php-format
 msgid "Refunded %1$s via %2$s; provider reference %3$s"
 msgstr ""
 
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:153
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:182
 msgid "Refund amount cannot be allocated to this payment."
 msgstr ""
 
 #. translators: 1: amount not refunded, 2: the provider's message.
-#: includes/Payments/OrderPay/Order_Pay_Gateway.php:170
+#: includes/Payments/OrderPay/Order_Pay_Gateway.php:195
 #, php-format
 msgid "%1$s of this refund could not be returned to the card (%2$s). Return it another way."
 msgstr ""
@@ -695,23 +682,28 @@ msgid "Details"
 msgstr ""
 
 #. translators: Refund API validation error. original_method, cash, and manual are literal API enum values and must not be translated.
-#: includes/Payments/Refund_Processor.php:186
+#: includes/Payments/Refund_Processor.php:202
 msgid "Invalid refund destination. Allowed values: original_method, cash, manual."
 msgstr ""
 
 #. translators: Refund API error shown when the original payment gateway cannot process the refund.
-#: includes/Payments/Refund_Processor.php:216
+#: includes/Payments/Refund_Processor.php:232
 msgid "The original payment gateway is not available for refunds."
 msgstr ""
 
 #. translators: Refund API error when no payment has been captured on the order.
-#: includes/Payments/Refund_Processor.php:303
+#: includes/Payments/Refund_Processor.php:310
 msgid "Nothing has been captured on this order yet, so there is nothing to refund."
 msgstr ""
 
 #. translators: Refund API error when the recorded payments cannot return the requested amount.
-#: includes/Payments/Refund_Processor.php:346
+#: includes/Payments/Refund_Processor.php:353
 msgid "The recorded payments cannot return this amount through the original method."
+msgstr ""
+
+#. translators: Refund leg error for a leg skipped because an earlier leg of the same refund failed.
+#: includes/Payments/Refund_Processor.php:482
+msgid "Not attempted: an earlier part of this refund failed."
 msgstr ""
 
 #. translators: 1: refund id, 2: amount, 3: payment method id, 4: provider error.
@@ -720,14 +712,30 @@ msgstr ""
 msgid "POS refund #%1$d: %2$s could not be returned through %3$s — %4$s. Return it another way."
 msgstr ""
 
+#. translators: 1: refund amount, 2: payment method id, 3: the payment provider's reason.
+#: includes/Payments/Refund_Processor.php:789
+#, php-format
+msgid "POS refund of %1$s through %2$s was refused by the payment provider: %3$s. Nothing was returned to the customer."
+msgstr ""
+
 #. translators: 1: amount, 2: payment method id, 3: provider reference, 4: refund error.
-#: includes/Payments/Refund_Processor.php:652
+#: includes/Payments/Refund_Processor.php:823
 #, php-format
 msgid "POS refund: %1$s was returned to the customer through %2$s (reference %3$s), but WooCommerce then removed the refund record after an error: %4$s"
 msgstr ""
 
-#: includes/Payments/Refund_Processor.php:664
+#: includes/Payments/Refund_Processor.php:835
 msgid "The refund was returned to the customer, but WooCommerce could not keep the refund record. Check the order notes before trying again."
+msgstr ""
+
+#: includes/Payments/Refund_Processor.php:903
+msgid "an unknown cashier"
+msgstr ""
+
+#. translators: 1: refund ID, 2: formatted refund amount, 3: cashier display name
+#: includes/Payments/Refund_Processor.php:908
+#, php-format
+msgid "POS refund #%1$s of %2$s recorded by %3$s. Nothing was sent to a payment provider; return the money to the customer yourself."
 msgstr ""
 
 #. translators: 1: Payment ID, 2: charged amount and currency, 3: provider reference.
@@ -740,51 +748,55 @@ msgstr ""
 msgid "Cancelling the payment still open on the reader"
 msgstr ""
 
-#: includes/Payments/Server/Reader_Curation.php:119
+#: includes/Payments/Server/Reader_Curation.php:141
 msgid "Choose a reader."
 msgstr ""
 
-#: includes/Payments/Server/Reader_Curation.php:122
+#: includes/Payments/Server/Reader_Curation.php:144
 msgid "This reader is not allowed."
 msgstr ""
 
-#: includes/Payments/Server/Reader_Curation.php:133
+#: includes/Payments/Server/Reader_Curation.php:155
 #: includes/Payments/Server/Server_Handler.php:95
 msgid "This reader is unavailable."
 msgstr ""
 
 #. translators: 1: unconfirmed amount with currency, 2: refund record id, 3: number of days.
-#: includes/Payments/Server/Refund_Sweep.php:299
+#: includes/Payments/Server/Refund_Sweep.php:296
 #, php-format
 msgid "%1$s of refund #%2$d is still unconfirmed by the provider after %3$d days. The refund record stands; check the provider dashboard before returning the money another way."
 msgstr ""
 
 #. translators: 1: refund amount with currency, 2: gateway title, 3: provider refund reference.
-#: includes/Payments/Server/Refund_Sweep.php:356
+#: includes/Payments/Server/Refund_Sweep.php:353
 #, php-format
 msgid "Refund of %1$s via %2$s confirmed by the provider (reference %3$s)."
 msgstr ""
 
 #. translators: 1: refund amount with currency, 2: gateway title, 3: provider refund reference.
-#: includes/Payments/Server/Refund_Sweep.php:358
+#: includes/Payments/Server/Refund_Sweep.php:355
 #, php-format
 msgid "Refund of %1$s via %2$s was rejected by the provider (reference %3$s). The refund record stands: return the money another way, not with a second refund."
 msgstr ""
 
-#: includes/Payments/Server/Server_Handler.php:168
+#: includes/Payments/Server/Server_Handler.php:101
+msgid "This payment was started on a different reader."
+msgstr ""
+
+#: includes/Payments/Server/Server_Handler.php:175
 msgid "No terminal action is available."
 msgstr ""
 
-#: includes/Payments/Server/Server_Handler.php:177
+#: includes/Payments/Server/Server_Handler.php:184
 msgid "The terminal has moved on from that question."
 msgstr ""
 
-#: includes/Payments/Server/Server_Handler.php:185
+#: includes/Payments/Server/Server_Handler.php:192
 msgid "That button is not available on the terminal."
 msgstr ""
 
 #. translators: %s: the provider's failure reason.
-#: includes/Payments/Server/Server_Handler.php:290
+#: includes/Payments/Server/Server_Handler.php:297
 #, php-format
 msgid "The provider could not capture this payment: %s"
 msgstr ""
@@ -805,28 +817,28 @@ msgstr ""
 msgid "You are not allowed to download this support bundle."
 msgstr ""
 
-#: includes/Registers.php:423
+#: includes/Registers.php:409
 #: includes/Services/Meta_Register_Repository.php:145
 msgid "Register"
 msgstr ""
 
-#: includes/Registers.php:569
+#: includes/Registers.php:515
 msgid "The store must be a published store you are authorized for."
 msgstr ""
 
-#: includes/Registers.php:576
+#: includes/Registers.php:522
 msgid "Pick a store for the new register."
 msgstr ""
 
-#: includes/Registers.php:579
+#: includes/Registers.php:524
 msgid "Pick a store for the new register; the site's unassigned register already exists."
 msgstr ""
 
-#: includes/Registers.php:711
+#: includes/Registers.php:659
 msgid "The target store must be a published store you are authorized for."
 msgstr ""
 
-#: includes/Registers.php:714
+#: includes/Registers.php:662
 msgid "Close the register session before moving it to another store."
 msgstr ""
 
@@ -887,7 +899,11 @@ msgstr ""
 msgid "No Stores found in Trash."
 msgstr ""
 
-#: includes/Store_Pricing.php:588
+#: includes/Stored_Value/Smart_Coupons/Adapter.php:149
+msgid "WCPOS Pro will not take Smart Coupons store credit at the till while the WCPOS StoreApps Smart Coupons plugin is active. Deactivate that plugin to use the one built into WCPOS Pro."
+msgstr ""
+
+#: includes/Store_Pricing.php:628
 msgid "This product uses store-specific pricing, so a price or tax change must say which store it is for. The POS did not send a store — reconnect the till to its store and try again."
 msgstr ""
 
@@ -957,19 +973,29 @@ msgid "Reconnecting…"
 msgstr ""
 
 #. translators: 1: extension plugin name, 2: minimum WCPOS Pro version.
-#: includes/wcpos-pro-functions.php:111
+#: includes/wcpos-pro-functions.php:113
 #, php-format
 msgid "%1$s requires WCPOS Pro %2$s or newer."
 msgstr ""
 
-#: woocommerce-pos-pro.php:211
+#. translators: API conflict error; idempotency key is a request identifier header/token, not a keyboard key.
+#: tests/includes/Payments/Doubles/In_Memory_Idempotency_Store.php:85
+msgid "A request with this idempotency key is already being processed."
+msgstr ""
+
+#. translators: API conflict error; idempotency key is a request identifier header/token, not a keyboard key.
+#: tests/includes/Payments/Doubles/In_Memory_Idempotency_Store.php:135
+msgid "Idempotency key was reused with a different request."
+msgstr ""
+
+#: woocommerce-pos-pro.php:159
 msgid "WCPOS Pro failed to load. Please run composer install."
 msgstr ""
 
-#: woocommerce-pos-pro.php:304
+#: woocommerce-pos-pro.php:199
 msgid "WCPOS Pro"
 msgstr ""
 
-#: woocommerce-pos-pro.php:305
+#: woocommerce-pos-pro.php:200
 msgid "now includes all features from the free plugin. The standalone free plugin has been automatically deactivated. You may safely delete it from your plugins."
 msgstr ""
