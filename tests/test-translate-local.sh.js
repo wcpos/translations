@@ -235,7 +235,7 @@ if (tool === 'git') {
   const sourceHashIndex = result.calls.findIndex(c => isCall(c, 'node', 'scripts/source-hashes.js'));
   const worklistIndex = result.calls.findIndex(c => isCall(c, 'node', 'scripts/translation-worklist.js'));
   assert.ok(sourceHashIndex !== -1 && sourceHashIndex < worklistIndex);
-  assert.ok(result.calls.some(c => isCall(c, 'node', 'scripts/seed-from-lane.js', '--ref', 'origin/next')));
+  assert.ok(result.calls.some(c => isCall(c, 'node', 'scripts/seed-from-lane.js', '--ref', 'origin/next', '--base', 'origin/main')));
   const cleanupIndex = result.calls.findIndex(c => c.tool === 'node' && c.args[0] === 'scripts/cleanup-stale-keys.js');
   assert.ok(cleanupIndex !== -1);
   assert.ok(cleanupIndex > result.calls.findIndex(c => isCall(c, 'node', 'scripts/apply-translations.js')));

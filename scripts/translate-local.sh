@@ -128,7 +128,7 @@ if [ "$TOTAL" -eq 0 ]; then log "nothing to translate"; exit 0; fi
 # Promote next's identical-source translations so the lanes agree and sync-next does not conflict on them.
 PROMOTED=0
 if [ "$BASE" = main ] && [ "$DRY_RUN" -eq 0 ]; then
-  SEED_SUMMARY=$(node scripts/seed-from-lane.js --work .translate/work --ref origin/next --out .translate/promote)
+  SEED_SUMMARY=$(node scripts/seed-from-lane.js --work .translate/work --ref origin/next --base "origin/$BASE" --out .translate/promote)
   if [ "$(printf '%s' "$SEED_SUMMARY" | jq -r .seeded)" -gt 0 ]; then
     node scripts/apply-translations.js --work .translate/promote/work --results .translate/promote/results --report .translate/promote-report.json > /dev/null
     PROMOTED=$(jq -r .applied .translate/promote-report.json)
