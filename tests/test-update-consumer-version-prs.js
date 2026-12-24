@@ -17,7 +17,7 @@ const {
 const VERSION = '2026.4.47';
 const CURRENT_PINS = {
   monorepo: '{\n\t"version": "2026.11.12"\n}\n',
-  electron: "const TRANSLATION_VERSION = '2026.11.13';",
+  electron: '{\n\t"version": "2026.11.13"\n}\n',
   'woocommerce-pos': "\\define( __NAMESPACE__ . '\\TRANSLATION_VERSION', '2026.11.14' );",
   'woocommerce-pos-pro': "const TRANSLATION_VERSION = '2026.11.14';\n\\define( 'WCPOS\\WooCommercePOS\\TRANSLATION_VERSION', TRANSLATION_VERSION );",
 };
@@ -97,11 +97,7 @@ test('old monorepo TS layout no longer matches the monorepo entry', () => {
   assert.throws(() => applyVersionUpdate('monorepo', original, VERSION), /No match found for monorepo/);
 });
 
-test('old constant layouts still update for electron, woocommerce-pos and -pro', () => {
-  assert.equal(
-    applyVersionUpdate('electron', CURRENT_PINS.electron, VERSION),
-    "const TRANSLATION_VERSION = '2026.4.47';"
-  );
+test('old constant layouts still update for woocommerce-pos and -pro', () => {
   assert.equal(
     applyVersionUpdate('woocommerce-pos', CURRENT_PINS['woocommerce-pos'], VERSION),
     "\\define( __NAMESPACE__ . '\\TRANSLATION_VERSION', '2026.4.47' );"
@@ -164,10 +160,18 @@ test('dry-run plan throws on a missing pin', () => {
   }), /No match found for monorepo/);
 });
 
+test('electron entry points at translation-version.json', () => {
+  assert.equal(CONSUMER_REPOS.electron.file, 'src/main/translations/translation-version.json');
+});
+
 test('updates electron translation backend version', () => {
+  const updated = applyVersionUpdate('electron', CURRENT_PINS.electron, VERSION);
+  assert.equal(updated, '{\n\t"version": "2026.4.47"\n}\n');
+});
+
+test('old electron constant layout no longer matches the electron entry', () => {
   const original = "export const TRANSLATION_VERSION = '2026.2.10';\n";
-  const updated = applyVersionUpdate('electron', original, VERSION);
-  assert.match(updated, /TRANSLATION_VERSION = '2026\.4\.47'/);
+  assert.throws(() => applyVersionUpdate('electron', original, VERSION), /No match found for electron/);
 });
 
 test('configures gh as git credential helper for GitHub pushes', () => {

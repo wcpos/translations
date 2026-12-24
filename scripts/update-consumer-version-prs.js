@@ -25,11 +25,11 @@ const CONSUMER_REPOS = {
     repo: 'wcpos/electron',
     branch: STABLE_BRANCH,
     baseBranch: 'main',
-    file: 'src/main/translations/index.ts',
+    file: 'src/main/translations/translation-version.json',
     replacements: [
       {
-        pattern: /TRANSLATION_VERSION = '[^']+'/g,
-        replace: (_, nextVersion) => `TRANSLATION_VERSION = '${nextVersion}'`,
+        pattern: /"version": "[^"]+"/g,
+        replace: (_, nextVersion) => `"version": "${nextVersion}"`,
       },
     ],
   },
