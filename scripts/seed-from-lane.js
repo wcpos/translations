@@ -10,12 +10,13 @@ const { hashSource } = require('./source-hashes');
 const { parsePluralKey } = require('./plural-rules');
 const DEFAULT_ROOT = path.resolve(__dirname, '..');
 
-function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir }) {
+function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir, baseRef }) {
   const { sourceTextForTranslationKey } = require('./check-completeness');
   const cache = new Map();
-  const read = relativePath => {
-    if (!cache.has(relativePath)) {
-      const result = spawnSync('git', ['show', `${ref}:${relativePath}`], { cwd: rootDir, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+  const read = (relativePath, readRef = ref) => {
+    const key = `${readRef}:${relativePath}`;
+    if (!cache.has(key)) {
+      const result = spawnSync('git', ['show', key], { cwd: rootDir, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
       let value = null;
       if (result.status === 0) {
         try {
@@ -24,9 +25,9 @@ function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir }) {
           if (!(error instanceof SyntaxError)) throw error;
         }
       }
-      cache.set(relativePath, value);
+      cache.set(key, value);
     }
-    return cache.get(relativePath);
+    return cache.get(key);
   };
   for (const dir of ['work', 'results']) {
     const target = path.join(outDir, dir);
@@ -47,6 +48,7 @@ function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir }) {
       const translations = read(`translations/js/${locale}/${file}`);
       const sources = read(`source/js/${file}`);
       if (!translations || !sources) continue;
+      const baseTranslations = baseRef && read(`translations/js/${locale}/${file}`, baseRef);
       // A lane whose hash record disagrees with its own English still holds the old translation (translations#539):
       // seeding it would undo the English change and mark the locale current, so such keys are left to the model.
       const isStale = key => {
@@ -56,6 +58,7 @@ function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir }) {
       };
       const selected = Object.entries(entries).filter(([key, entry]) => Object.hasOwn(translations, key)
         && typeof translations[key] === 'string' && translations[key].trim() !== ''
+        && !(baseTranslations && Object.hasOwn(baseTranslations, key) && typeof baseTranslations[key] === 'string' && baseTranslations[key].trim() !== '')
         && sourceTextForTranslationKey(sources, key) === entry.source && !isStale(key));
       if (!selected.length) continue;
       work.js[file] = Object.fromEntries(selected);
@@ -93,7 +96,7 @@ function seedFromLane({ rootDir = DEFAULT_ROOT, workDir, ref, outDir }) {
 if (require.main === module) {
   try {
     const args = {};
-    const options = { '--root': 'rootDir', '--work': 'workDir', '--ref': 'ref', '--out': 'outDir' };
+    const options = { '--root': 'rootDir', '--work': 'workDir', '--ref': 'ref', '--out': 'outDir', '--base': 'baseRef' };
     const argv = process.argv.slice(2);
     for (let i = 0; i < argv.length; i++) {
       const option = argv[i];
