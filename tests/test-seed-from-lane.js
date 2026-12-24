@@ -175,6 +175,38 @@ try {
   assert.ok(!Object.hasOwn(staleItems, 'items_few'));
   assert.equal(staleItems.save, translations.save);
   console.log('✓ JS plural key with a stale lane hash on its base is not seeded; an unrecorded key still is');
+
+  git('checkout', '-q', '-b', 'current-hashes', 'next');
+  const localeFile = path.join(rootDir, 'translations/js/de/app/x.json');
+  write(localeFile, { ...translations, save: 'Speichern' });
+  write(path.join(rootDir, 'source/js-source-hashes.json'), { 'app/x.json': fresh });
+  git('add', '.');
+  git('-c', 'commit.gpgsign=false', 'commit', '-qm', 'New English and matching hashes with old translation');
+  for (const [baseRef, baseTranslations, shouldSeed] of [
+    ['same-text', { save: 'Speichern' }, false],
+    ['different-text', { save: 'Sichern' }, false],
+    ['missing-key', {}, true],
+    ['blank-text', { save: '  ' }, true],
+    ['missing-file', null, true],
+  ]) {
+    git('checkout', '-q', '-b', baseRef, 'next');
+    write(path.join(rootDir, 'source/js/app/x.json'), { ...sources, save: 'Save' });
+    if (baseTranslations) write(localeFile, baseTranslations);
+    else fs.unlinkSync(localeFile);
+    git('add', '.');
+    git('-c', 'commit.gpgsign=false', 'commit', '-qm', baseRef);
+    const seeded = spawnSync(process.execPath, [
+      script, '--root', rootDir, '--work', workDir, '--ref', 'current-hashes', '--base', baseRef, '--out', outDir,
+    ], { encoding: 'utf8' });
+    assert.equal(seeded.status, 0, seeded.stderr);
+    const promoted = read(path.join(outDir, 'results/de.json'));
+    const js = promoted.js['app/x.json'];
+    if (shouldSeed) assert.equal(js.save, 'Speichern', baseRef);
+    else assert.ok(!Object.hasOwn(js, 'save'), baseRef);
+    assert.equal(js.items_few, translations.items_few);
+    assert.deepEqual(promoted.php, result.php);
+    console.log(`✓ JS save with current lane hashes and ${baseRef} on base: ${shouldSeed ? 'seeded' : 'left to model'}`);
+  }
 } finally {
   fs.rmSync(temp, { recursive: true, force: true });
 }
