@@ -219,6 +219,29 @@ async function main() {
     assertContains(result.stderr, 'No source files found', 'Missing error for empty source directory');
   });
 
+  test('validator fails when no translation file is found', () => {
+    const script = path.resolve(__dirname, '../scripts/validate-translations.js');
+    const result = spawnSync('node', [script, 'no_SUCH'], { encoding: 'utf8' });
+    assertEqual(result.status, 1, 'Expected exit status 1');
+    assertContains(result.stderr, 'No translation files found', 'Missing error for unknown locale');
+  });
+
+  test('PHP extraction fails when no PHP file is found', () => {
+    const script = path.resolve(__dirname, '../scripts/extract-php-strings.js');
+    const pot = path.resolve(__dirname, '../source/php/woocommerce-pos.pot');
+    const original = fs.readFileSync(pot, 'utf8');
+    try {
+      for (const dir of [OUTPUT_DIR, path.join(OUTPUT_DIR, 'missing')]) {
+        const result = spawnSync('node', [script, '--free', dir, '--skip-pro'], { encoding: 'utf8' });
+        assertEqual(result.status, 1, `Expected exit status 1 for ${dir}`);
+        assertContains(result.stderr, 'No PHP files found', `Missing error for ${dir}`);
+        assertEqual(fs.readFileSync(pot, 'utf8'), original, `POT file changed for ${dir}`);
+      }
+    } finally {
+      fs.writeFileSync(pot, original);
+    }
+  });
+
   console.log('\nTesting file references...');
 
   test('file paths are recorded', () => {

@@ -10,7 +10,7 @@
  *   locale      Optional locale to validate (e.g. de_DE)
  *   --php-only  Only validate .l10n.php files (for CI after generation)
  *
- * Exit code 1 on any validation failure.
+ * Exit code 1 on any validation failure or when no translation files are found.
  */
 
 const fs = require('fs');
@@ -224,6 +224,11 @@ function main() {
   console.log(
     `\nTotal: ${totalFiles} files validated, ${totalErrors} error(s).`
   );
+
+  if (totalFiles === 0) {
+    console.error('No translation files found');
+    process.exit(1);
+  }
 
   if (totalErrors > 0) {
     process.exit(1);

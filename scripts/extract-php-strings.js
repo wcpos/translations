@@ -15,6 +15,7 @@
 const wpPot = require('wp-pot');
 const path = require('path');
 const fs = require('fs');
+const { globSync } = require('glob');
 
 const args = process.argv.slice(2);
 
@@ -56,6 +57,9 @@ function extractPlugin(plugin) {
     console.warn(`Warning: ${plugin.name} not found at ${srcDir}, skipping`);
     return null;
   }
+
+  const files = globSync('**/*.php', { cwd: srcDir, ignore: plugin.exclude });
+  if (files.length === 0) throw new Error(`No PHP files found in ${srcDir}`);
 
   const outputFile = path.join(OUTPUT_DIR, `${plugin.domain}.pot`);
 
@@ -99,13 +103,17 @@ function main() {
   console.log('Extracting PHP translation strings\n');
 
   let totalStrings = 0;
+  let extracted = false;
 
   for (const plugin of plugins) {
     const count = extractPlugin(plugin);
     if (count !== null) {
+      extracted = true;
       totalStrings += count;
     }
   }
+
+  if (!extracted) throw new Error('No PHP files found: no plugin source was extracted');
 
   console.log(`Total: ${totalStrings} strings across ${plugins.length} plugins`);
   console.log('Done.');
