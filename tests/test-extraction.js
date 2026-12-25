@@ -213,6 +213,12 @@ async function main() {
     assertIncludes(Object.keys(core), 'Mapped via explicit ns', 'Missing explicitly mapped string from unmapped file');
   });
 
+  test('fails when no source file is found', () => {
+    const result = spawnSync('node', [EXTRACT_SCRIPT, OUTPUT_DIR], { encoding: 'utf8' });
+    assertEqual(result.status, 1, 'Expected exit status 1');
+    assertContains(result.stderr, 'No source files found', 'Missing error for empty source directory');
+  });
+
   console.log('\nTesting file references...');
 
   test('file paths are recorded', () => {
