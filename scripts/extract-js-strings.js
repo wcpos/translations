@@ -133,6 +133,9 @@ async function main() {
   }
 
   console.log(`Found ${allFiles.length} source files to scan\n`);
+  if (allFiles.length === 0) {
+    throw new Error(`No source files found in ${MONOREPO_PATH}`);
+  }
 
   // Extract strings from all files
   const allStrings = [];
