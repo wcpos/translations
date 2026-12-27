@@ -112,6 +112,14 @@ test('type_verb matches only the percent_type key', () => {
   assert.ok(!hasConcept(matchConcepts('Type'), 'type_verb'), 'only_keys never matches without a key');
 });
 
+test('checkout matches the payment step, not the store checkout or the scanner sound', () => {
+  assert.ok(hasConcept(matchConcepts('Checkout did not finish, and the cart is still safe to retry.', undefined, 'health.logs.error_summary.CHECKOUT101'), 'checkout'));
+  assert.ok(hasConcept(matchConcepts('Checkout'), 'checkout'), 'PO path (no key) still matches');
+  for (const key of ['pos_checkout.legacy_tab', 'pos_cart.coupon_type_unsupported_store_checkout', 'settings.barcode_sound_theme_checkout']) {
+    assert.ok(!hasConcept(matchConcepts('Store checkout', undefined, key), 'checkout'), key);
+  }
+});
+
 test('exclude_keys and only_keys never let a concept match without its source_terms', () => {
   const concepts = [
     { id: 'excluded', source_terms: ['Alpha'], exclude_keys: ['^other\\.key$'], meaning: 'm' },

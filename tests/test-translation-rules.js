@@ -9,6 +9,7 @@ const {
   checkEnglishSource,
 } = require('../scripts/translation-rules');
 const { scenarios } = require('./fixtures/translate-evals.json');
+const glossary = require('../scripts/translation-glossary.json');
 
 assert.deepEqual(checkTranslation({
   locale: 'de_DE', key: 'items_one', source: '{count} {term}', translation: 'Ein {term}',
@@ -106,6 +107,20 @@ for (const [locale, source, translation, warnings] of [
 }
 assert.deepEqual(checkTranslation({ locale: 'de_DE', source: 'Cashier', translation: 'Cashier' }).warnings,
   ['"Cashier" should be translated as "Kassierer" for de_DE']);
+
+// Checkout is the payment step, so no locale may require the till word for it.
+for (const [locale, translation] of [
+  ['de_DE', 'Beim Bezahlvorgang ist ein unerwartetes Problem aufgetreten.'],
+  ['it_IT', 'Si è verificato un problema imprevisto durante il checkout.'],
+  ['nl_NL', 'Er is een onverwacht probleem opgetreden bij het afrekenen.'],
+  ['zh_CN', '结账时遇到意外问题。'],
+  ['ar', 'واجهت عملية إتمام البيع مشكلة غير متوقعة.'],
+  ['pt_BR', 'A finalização da compra encontrou um problema inesperado.'],
+  ['ja', 'チェックアウト中に予期しない問題が発生しました。'],
+]) {
+  assert.deepEqual(checkTranslation({ locale, source: 'Checkout hit an unexpected problem.', translation }).warnings, [], locale);
+}
+assert.deepEqual(Object.keys(glossary).filter(locale => Object.hasOwn(glossary[locale], 'Checkout')), ['id_ID']);
 
 for (const [source, translation, missingTerms] of [
   ['Open POS', 'POS öffnen', []],
